@@ -1,0 +1,18 @@
+{
+ "numero": 158,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\b131af7a-e6d6-4ba7-b384-980bd36e2497.png",
+ "nome": "b131af7a-e6d6-4ba7-b384-980bd36e2497.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "giro3d",
+ "modo": "foto",
+ "objetos": 1,
+ "largura": 640,
+ "altura": 584,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\158.mp4",
+ "explicacao": "cada objeto gira em 3D, um depois do outro",
+ "segundos_para_fazer": 3.3,
+ "episodio_gep": "vida:ep_ef2ad3daabce8fdd"
+}

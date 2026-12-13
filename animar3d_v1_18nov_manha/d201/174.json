@@ -1,0 +1,18 @@
+{
+ "numero": 174,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\esfera_laranja_W_sobre_xadrez.png",
+ "nome": "esfera_laranja_W_sobre_xadrez.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "flutuar",
+ "modo": "ilustracao",
+ "objetos": 25,
+ "largura": 640,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\174.mp4",
+ "explicacao": "objetos flutuam e inclinam em profundidade, com sombra",
+ "segundos_para_fazer": 27.2,
+ "episodio_gep": "vida:ep_8fef71d9324bba5c"
+}

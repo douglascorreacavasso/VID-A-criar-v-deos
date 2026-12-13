@@ -1,0 +1,26 @@
+{
+  "fps": 20,
+  "qualidade": 80,
+  "monitor": 1,
+  "regiao": {
+    "left": 0,
+    "top": 0,
+    "width": 730,
+    "height": 451
+  },
+  "webcam_ativa": false,
+  "webcam_indice": 0,
+  "webcam_pos": "inferior_direito",
+  "webcam_escala": 0.2,
+  "audio_ativo": true,
+  "audio_dispositivo": null,
+  "mostrar_cursor": true,
+  "atalhos": {
+    "iniciar_parar": "f9",
+    "pausar": "f10",
+    "regiao": "f4",
+    "webcam": "f8"
+  },
+  "remoto_porta": 50007,
+  "remoto_senha": "muda_essa_senha"
+}

@@ -1,0 +1,18 @@
+{
+ "numero": 176,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\esfera_preto_V.png",
+ "nome": "esfera_preto_V.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "onda",
+ "modo": "ilustracao",
+ "objetos": 24,
+ "largura": 640,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\176.mp4",
+ "explicacao": "uma onda passa e levanta os objetos para frente",
+ "segundos_para_fazer": 13.7,
+ "episodio_gep": "vida:ep_43d4dbb37a52c0ab"
+}
