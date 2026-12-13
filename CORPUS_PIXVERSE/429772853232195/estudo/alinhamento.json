@@ -1,0 +1,44 @@
+{
+ "pares": [
+  {
+   "pedido_s": 6.0,
+   "medido_s": 5.62,
+   "tipo": "troca",
+   "erro_s": -0.38
+  },
+  {
+   "pedido_s": 8.0,
+   "medido_s": 8.33,
+   "tipo": "troca",
+   "erro_s": 0.33
+  },
+  {
+   "pedido_s": 11.0,
+   "medido_s": 10.92,
+   "tipo": "troca",
+   "erro_s": -0.08
+  },
+  {
+   "pedido_s": 14.0,
+   "medido_s": 13.62,
+   "tipo": "troca",
+   "erro_s": -0.38
+  }
+ ],
+ "nota_tempo": 0.805,
+ "erro_medio_s": 0.29,
+ "duracao_pedida_s": 15,
+ "duracao_medida_s": 15.04,
+ "camera_pedida": [
+  "aerea",
+  "fixa"
+ ],
+ "camera_medida": [
+  "fixa"
+ ],
+ "camera_em_comum": [
+  "fixa"
+ ],
+ "eventos_medidos": 5,
+ "marcas_pedidas": 4
+}

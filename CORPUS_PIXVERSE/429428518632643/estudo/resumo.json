@@ -1,0 +1,33 @@
+{
+ "pedido_resumo": "Referências: @image1 = roupa/estilo; @image2 = rosto/identidade; @video1 = movimento. Transições: sem cortes. Som: labial, musica. 3 proibições (ex.: Do not generate or add other audio).",
+ "idioma": "en",
+ "trechos": 0,
+ "referencias": {
+  "@image1": "estilo",
+  "@image2": "identidade",
+  "@video1": "movimento"
+ },
+ "medido": {
+  "duracao_s": 29.04,
+  "proporcao": "16:9",
+  "cortes": 3,
+  "trocas_escondidas_s": [
+   0.62,
+   10.38,
+   17.88,
+   27.04,
+   28.33
+  ],
+  "cameras": [
+   "desconhecida",
+   "zoom_out",
+   "zoom_out",
+   "zoom_out"
+  ],
+  "cena_media_s": 7.26,
+  "som": true
+ },
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "pecas": 9
+}

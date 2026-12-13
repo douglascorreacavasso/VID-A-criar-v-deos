@@ -1,0 +1,70 @@
+{
+ "feito_por": "nucleo/figura_cena.py (Claude, 25/11, sem modelo)",
+ "cenas": [
+  {
+   "t0": 0,
+   "t1": 5.62,
+   "caixa": [
+    0.2917,
+    0.2812,
+    0.7778,
+    0.8776
+   ],
+   "area": 0.1768,
+   "confianca": 0.401,
+   "metodo": "contraste entre cenas"
+  },
+  {
+   "t0": 5.62,
+   "t1": 8.33,
+   "caixa": [
+    0.2222,
+    0.2891,
+    0.7222,
+    0.8385
+   ],
+   "area": 0.165,
+   "confianca": 0.349,
+   "metodo": "contraste entre cenas"
+  },
+  {
+   "t0": 8.33,
+   "t1": 10.92,
+   "caixa": [
+    0.1806,
+    0.2214,
+    0.9306,
+    0.8854
+   ],
+   "area": 0.2839,
+   "confianca": 0.476,
+   "metodo": "contraste entre cenas"
+  },
+  {
+   "t0": 10.92,
+   "t1": 13.62,
+   "caixa": [
+    0.1991,
+    0.2812,
+    0.9676,
+    0.9115
+   ],
+   "area": 0.3073,
+   "confianca": 0.475,
+   "metodo": "contraste entre cenas"
+  },
+  {
+   "t0": 13.62,
+   "t1": 15.04,
+   "caixa": [
+    0.2037,
+    0.2578,
+    1.0,
+    0.8646
+   ],
+   "area": 0.3017,
+   "confianca": 0.827,
+   "metodo": "contraste entre cenas"
+  }
+ ]
+}

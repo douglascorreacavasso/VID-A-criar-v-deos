@@ -1,0 +1,178 @@
+{
+ "idioma": "en",
+ "tamanho": 3131,
+ "formato": {
+  "proporcao": "9:16",
+  "resolucao": "1080p",
+  "duracao_s": 15
+ },
+ "referencias": {
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 2,
+   "papeis": {
+    "estilo": 1
+   },
+   "papel": "estilo"
+  },
+  "@image2": {
+   "tipo": "image",
+   "mencoes": 2,
+   "papeis": {
+    "estilo": 1
+   },
+   "papel": "estilo"
+  },
+  "@image3": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "cenario": 13
+   },
+   "papel": "cenario"
+  },
+  "@image4": {
+   "tipo": "image",
+   "mencoes": 2,
+   "papeis": {
+    "estilo": 1
+   },
+   "papel": "estilo"
+  },
+  "@image5": {
+   "tipo": "image",
+   "mencoes": 2,
+   "papeis": {
+    "estilo": 1
+   },
+   "papel": "estilo"
+  },
+  "@image6": {
+   "tipo": "image",
+   "mencoes": 4,
+   "papeis": {
+    "identidade": 12,
+    "estilo": 4
+   },
+   "papel": "identidade"
+  },
+  "@image7": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 16
+   },
+   "papel": "identidade"
+  },
+  "@video1": {
+   "tipo": "video",
+   "mencoes": 3,
+   "papeis": {
+    "movimento": 6,
+    "identidade": 3
+   },
+   "papel": "movimento"
+  }
+ },
+ "trechos": [
+  {
+   "t0": 0.0,
+   "t1": 5.0,
+   "titulo": "",
+   "refs": [
+    "@image1",
+    "@video1"
+   ],
+   "camera": [],
+   "transicao": [],
+   "som": [],
+   "texto": "@image1:\nThe model wears the complete black-and-white look. Reproduce the rolling, falling, landing, and remote-control action from @video1."
+  },
+  {
+   "t0": 6.0,
+   "t1": 7.0,
+   "titulo": "",
+   "refs": [
+    "@image4"
+   ],
+   "camera": [],
+   "transicao": [
+    "cortina"
+   ],
+   "som": [],
+   "texto": "@image4:\nA passing fan blade completely hides the transition and reveals the complete red-and-white look. She opens both hands outward and gives a restrained playful smile."
+  },
+  {
+   "t0": 8.0,
+   "t1": 10.0,
+   "titulo": "",
+   "refs": [
+    "@image2"
+   ],
+   "camera": [],
+   "transicao": [],
+   "som": [],
+   "texto": "@image2:\nThe next blade reveals the complete orange-haired theatrical look. She raises her right hand toward the hat, extends her left arm, and gently tilts her head."
+  },
+  {
+   "t0": 11.0,
+   "t1": 13.0,
+   "titulo": "",
+   "refs": [
+    "@image6"
+   ],
+   "camera": [],
+   "transicao": [],
+   "som": [],
+   "texto": "@image6:\nThe next blade reveals the complete black Gothic look on the same model. Her real face remains fully visible and recognizable. She extends one arm, slowly opens the fingers of the other hand, and turns her head slightly.  Apply refined Gothic makeup to  real face: a pale complexion, smoky charcoal-black eyeshadow, sharp black eyeliner, defined lashes, subtle cool-toned contour, and deep black-cherry lipstick. Preserve her exact facial features and identity; the makeup must not become a mask or alter her face. Her face remains fully visible and recognizable. She extends one arm, slowly"
+  },
+  {
+   "t0": 14.0,
+   "t1": 15.0,
+   "titulo": "",
+   "refs": [
+    "@image5"
+   ],
+   "camera": [],
+   "transicao": [
+    "cortina",
+    "match_cut"
+   ],
+   "som": [
+    "dialogo",
+    "musica",
+    "sfx",
+    "silencio"
+   ],
+   "texto": "@image5:\nThe final blade reveals the complete white royal look on the same model. Preserve the platinum-blonde wig, gold headpiece, pearls, and embroidered white gown. She lifts one hand toward the necklace and gently tilts her head.\n\nEvery transformation must be completely concealed by a passing fan blade. Never blend outfits, wigs, makeup, or accessories.\n\nAudio: remote click, soft fan sound, and a light whoosh at each transition. No dialogue or background music.\n\nNo facial drift, face replacement, mannequin face, hidden face, plastic skin, body deformation, extra limbs, missing accessories,"
+  }
+ ],
+ "secoes": [
+  "FACE LOCK — HIGHEST PRIORITY"
+ ],
+ "camera": {
+  "fixa": 1,
+  "aerea": 2
+ },
+ "transicao": {
+  "cortina": 5,
+  "match_cut": 2
+ },
+ "som": {
+  "musica": 1,
+  "dialogo": 1,
+  "sfx": 4,
+  "silencio": 1
+ },
+ "estilo": {
+  "terror": 3
+ },
+ "negativos": [
+  "Never use the faces, heads, bodies, poses, platforms, or backgrounds from the styling references",
+  "Do not use the reference’s hidden or mannequin-like face",
+  "Never blend outfits, wigs, makeup, or accessories",
+  "No dialogue or background music",
+  "No facial drift, face replacement, mannequin face, hidden face, plastic skin, body deformation, extra limbs, missing accessories, mixed outfits, camera movement, or background changes"
+ ],
+ "resumo": "Formato: proporcao 9:16, resolucao 1080p, duracao_s 15. Referências: @image1 = roupa/estilo; @image2 = roupa/estilo; @image3 = cenário; @image4 = roupa/estilo; @image5 = roupa/estilo; @image6 = rosto/identidade; @image7 = rosto/identidade; @video1 = movimento. Linha do tempo em 5 trechos: 0–5s [@image1,@video1] | 6–7s [@image4] | 8–10s [@image2] | 11–13s [@image6] | 14–15s [@image5]. Câmera: vista de cima, câmera parada. Transições: algo passa na frente e esconde a troca, transformação. Som: dialogo, musica, sfx, silencio. 5 proibições (ex.: Never use the faces, heads, bodies, poses, platforms, or backgrounds from the styling refe)."
+}

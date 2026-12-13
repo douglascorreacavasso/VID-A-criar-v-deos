@@ -1,0 +1,43 @@
+Faithfully follow the motion paths and timing from @video1.
+
+Format: 9:16, 1080p, 15 seconds. Fixed 90-degree overhead camera with no camera movement.
+
+Use @image3 as the permanent Gothic room.
+
+FACE LOCK — HIGHEST PRIORITY:
+Use @image7 as the woman’s permanent identity reference.
+
+Every outfit, including @image6, must use this exact model’s real face. Preserve her facial features, face shape, skin tone, and body proportions throughout.
+
+@image1, @image4, @image2, @image6, and @image5 provide styling only. Transfer their outfits, wigs, makeup, shoes, and accessories onto the model.
+
+Never use the faces, heads, bodies, poses, platforms, or backgrounds from the styling references. Makeup may be applied to the model’s face, but her facial structure must not change.
+
+For @image6, keep the model’s face clearly visible. Move any hair, veil, or shadow away from her face. Do not use the reference’s hidden or mannequin-like face.
+
+Preserve the opening action from @video1: the woman rolls off the sofa, lands flat on her back, and presses the remote. The ceiling fan remains still before the click and rotates steadily afterward.
+
+After landing, she stays on her back, head toward the top of the frame, feet toward the bottom, legs extended, and full outfit visible.
+
+Timeline:
+
+0–5s — @image1:
+The model wears the complete black-and-white look. Reproduce the rolling, falling, landing, and remote-control action from @video1.
+
+6–7s — @image4:
+A passing fan blade completely hides the transition and reveals the complete red-and-white look. She opens both hands outward and gives a restrained playful smile.
+
+8–10s — @image2:
+The next blade reveals the complete orange-haired theatrical look. She raises her right hand toward the hat, extends her left arm, and gently tilts her head.
+
+11–13s — @image6:
+The next blade reveals the complete black Gothic look on the same model. Her real face remains fully visible and recognizable. She extends one arm, slowly opens the fingers of the other hand, and turns her head slightly.  Apply refined Gothic makeup to  real face: a pale complexion, smoky charcoal-black eyeshadow, sharp black eyeliner, defined lashes, subtle cool-toned contour, and deep black-cherry lipstick. Preserve her exact facial features and identity; the makeup must not become a mask or alter her face. Her face remains fully visible and recognizable. She extends one arm, slowly opens the fingers of the other hand, and turns her head slightly.
+
+14–15s — @image5:
+The final blade reveals the complete white royal look on the same model. Preserve the platinum-blonde wig, gold headpiece, pearls, and embroidered white gown. She lifts one hand toward the necklace and gently tilts her head.
+
+Every transformation must be completely concealed by a passing fan blade. Never blend outfits, wigs, makeup, or accessories.
+
+Audio: remote click, soft fan sound, and a light whoosh at each transition. No dialogue or background music.
+
+No facial drift, face replacement, mannequin face, hidden face, plastic skin, body deformation, extra limbs, missing accessories, mixed outfits, camera movement, or background changes.

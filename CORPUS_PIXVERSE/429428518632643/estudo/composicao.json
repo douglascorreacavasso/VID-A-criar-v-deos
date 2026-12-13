@@ -1,0 +1,52 @@
+{
+ "idioma": "en",
+ "tamanho": 1847,
+ "formato": {},
+ "referencias": {
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 2,
+   "papeis": {
+    "identidade": 2,
+    "estilo": 3
+   },
+   "papel": "estilo"
+  },
+  "@image2": {
+   "tipo": "image",
+   "mencoes": 2,
+   "papeis": {
+    "identidade": 2
+   },
+   "papel": "identidade"
+  },
+  "@video1": {
+   "tipo": "video",
+   "mencoes": 3,
+   "papeis": {
+    "movimento": 28
+   },
+   "papel": "movimento"
+  }
+ },
+ "trechos": [],
+ "secoes": [],
+ "camera": {},
+ "transicao": {
+  "continua": 2
+ },
+ "som": {
+  "musica": 1,
+  "labial": 3
+ },
+ "estilo": {
+  "3d": 1,
+  "realista": 3
+ },
+ "negativos": [
+  "Do not generate or add other audio",
+  "Do not reproduce the grayscale depth-map appearance",
+  "No subtitles, text, or watermarks"
+ ],
+ "resumo": "Referências: @image1 = roupa/estilo; @image2 = rosto/identidade; @video1 = movimento. Transições: sem cortes. Som: labial, musica. 3 proibições (ex.: Do not generate or add other audio)."
+}

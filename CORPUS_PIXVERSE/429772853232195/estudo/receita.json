@@ -1,0 +1,94 @@
+[
+ {
+  "duracao": 6.0,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [
+   "@image1",
+   "@video1"
+  ],
+  "papeis": [
+   "estilo",
+   "movimento"
+  ],
+  "paleta": [
+   "#4a4349",
+   "#44282b",
+   "#211216"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "cortina",
+  "refs": [
+   "@image4"
+  ],
+  "papeis": [
+   "estilo"
+  ],
+  "paleta": [
+   "#4a4349",
+   "#44282b",
+   "#211216"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "cortina",
+  "refs": [
+   "@image2"
+  ],
+  "papeis": [
+   "estilo"
+  ],
+  "paleta": [
+   "#4a4349",
+   "#44282b",
+   "#211216"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "cortina",
+  "refs": [
+   "@image6"
+  ],
+  "papeis": [
+   "identidade"
+  ],
+  "paleta": [
+   "#4a4349",
+   "#44282b",
+   "#211216"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.04,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "cortina",
+  "refs": [
+   "@image5"
+  ],
+  "papeis": [
+   "estilo"
+  ],
+  "paleta": [
+   "#4a4349",
+   "#44282b",
+   "#211216"
+  ],
+  "texto": ""
+ }
+]

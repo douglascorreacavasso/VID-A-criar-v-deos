@@ -1,0 +1,28 @@
+{
+ "feed_id": "429772853232195",
+ "titulo": "One Fan Swipe to Your Halloween",
+ "modelo": "(não lido: a ficha deste veio da página, não do detalhe)",
+ "modo": "fusion",
+ "qual": "1080p",
+ "prop": "9:16",
+ "dur": 15,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2Fdefd5d24-edb7-4d4f-a1e5-d51283759c9f.png",
+  "M/upload%2Fc9501858-91ca-46b9-8746-5186142e2b2a.png",
+  "M/upload%2Fdb1bcf6f-fac5-407e-a194-81abdcb3ba93.png",
+  "M/upload%2Fbd25b1d0-aa17-4bee-a95a-2ee4c4fc058c.png",
+  "M/upload%2F1da7deba-b286-4f59-b38a-976d97ed51c6.png",
+  "M/upload%2Fd1ae168b-d45a-44d4-b556-1ba0c6142c66.png",
+  "M/pixverse%2Ft2i%2Fori%2F9a0af897-d17e-44c3-aac4-5866a525d2b3.png"
+ ],
+ "videos_ref": [
+  "(@video1, miniatura M/pixverse-preview%2Fvideo%2Fframe%2F5dca829f-8646-4d1d-a9bf-06410146af5f.jpg)"
+ ],
+ "audios_ref": [],
+ "video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F2ad995e0-ac0a-49a9-8523-7260112daa7b_seed0.mp4",
+ "primeiro": "M/upload%2Fa849e221-b67b-4f4b-acb9-7fd5a83cc2a9.jpg",
+ "curt": 73,
+ "nota": "ordem das fotos conferida pelo Claude olhando as imagens contra o pedido (16/11). A 1a lida antes (urso na bateria) era de outro cartão da página."
+}

@@ -1,0 +1,128 @@
+[
+ {
+  "duracao": 0.04,
+  "camera": "desconhecida",
+  "camera_medida": "desconhecida",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#372314",
+   "#120e0a",
+   "#8a4843"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.58,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#452916",
+   "#1f140d",
+   "#66482a"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 9.76,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#452916",
+   "#1f140d",
+   "#66482a"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.45,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#452916",
+   "#1f140d",
+   "#66482a"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 6.05,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#211710",
+   "#483523",
+   "#5e4b35"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 6.7,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#211710",
+   "#483523",
+   "#5e4b35"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.46,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#100c0a",
+   "#422919",
+   "#664631"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.29,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#100c0a",
+   "#422919",
+   "#664631"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.71,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#100c0a",
+   "#422919",
+   "#664631"
+  ],
+  "texto": ""
+ }
+]
