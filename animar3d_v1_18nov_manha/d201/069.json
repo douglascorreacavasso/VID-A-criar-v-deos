@@ -1,0 +1,18 @@
+{
+ "numero": 69,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\48_PROFESSOR.png",
+ "nome": "48_PROFESSOR.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "orbita",
+ "modo": "foto",
+ "objetos": 1,
+ "largura": 640,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\069.mp4",
+ "explicacao": "a câmera gira em volta e as camadas se separam",
+ "segundos_para_fazer": 4.3,
+ "episodio_gep": "vida:ep_2c958e0494c9f447"
+}

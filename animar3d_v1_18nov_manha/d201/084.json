@@ -1,0 +1,18 @@
+{
+ "numero": 84,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\Captura de tela 2026-09-17 001058.png",
+ "nome": "Captura de tela 2026-09-17 001058.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "flutuar",
+ "modo": "ilustracao",
+ "objetos": 26,
+ "largura": 640,
+ "altura": 568,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\084.mp4",
+ "explicacao": "objetos flutuam e inclinam em profundidade, com sombra",
+ "segundos_para_fazer": 19.1,
+ "episodio_gep": "vida:ep_fbfc89926f48517e"
+}
