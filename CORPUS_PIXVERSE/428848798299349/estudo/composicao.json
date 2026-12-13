@@ -1,0 +1,348 @@
+{
+ "idioma": "en",
+ "tamanho": 13395,
+ "formato": {
+  "duracao_s": 30
+ },
+ "referencias": {
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 3,
+   "papeis": {
+    "movimento": 3,
+    "identidade": 19
+   },
+   "papel": "identidade"
+  }
+ },
+ "trechos": [
+  {
+   "t0": 0.0,
+   "t1": 17.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "aerea"
+   ],
+   "transicao": [],
+   "som": [
+    "musica"
+   ],
+   "texto": "PRESENT:Minimal dark ambient score.Low cello drone, distant reversed piano texture, subtle sub-bass pulses, sparse heartbeat-like percussion.Music should feel restrained and emotional rather than horror-heavy."
+  },
+  {
+   "t0": 17.0,
+   "t1": 26.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [],
+   "transicao": [
+    "match_cut"
+   ],
+   "som": [
+    "musica"
+   ],
+   "texto": "MEMORY:At the Match Cut, smoothly transform the same musical motif into a warm version.Soft piano, warm strings, subtle acoustic texture, light environmental ambience.The melody should feel nostalgic, intimate and peaceful."
+  },
+  {
+   "t0": 26.0,
+   "t1": 30.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "aerea"
+   ],
+   "transicao": [
+    "corte"
+   ],
+   "som": [
+    "musica"
+   ],
+   "texto": "FINAL REVERSAL:At the hard cut back to reality, abruptly remove the warm harmony.Music collapses into near-silence, leaving only a low distorted version of the original piano note, distant low-frequency drone and environmental sound.Do not use a loud jump-scare sting.The emotional shock should come from contrast, sound continuity and visual composition."
+  },
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "titulo": "",
+   "refs": [
+    "@image1"
+   ],
+   "camera": [
+    "aerea",
+    "close",
+    "na_mao",
+    "plano_medio"
+   ],
+   "transicao": [],
+   "som": [
+    "musica"
+   ],
+   "texto": "Open immediately on a tense medium close-up of the girl from @Image1.\nDo not begin with a static pose.\nShe stands in the ruined street with the rifle raised, aimed slightly downward toward something outside the frame.\nHer emotional state is visibly unstable:her breathing is fast and shallow,her shoulders rise and fall,her grip on the rifle tightens,one finger trembles near the trigger guard,her jaw clenches,her lips part slightly as she tries to control her breathing.\nTears are already visible in her eyes.\nShe briefly looks down the rifle sight, then her expression changes as recognition begin"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "zoom_in",
+    "zoom_out"
+   ],
+   "transicao": [
+    "corte"
+   ],
+   "som": [],
+   "texto": "Cut to close-up of the infected orange cat crouching low on cracked pavement.\nCamera nearly at ground level.\nThe cat's body is tense, shoulders raised, claws gripping the ground.Its lips pull back, exposing teeth.It emits a low guttural hiss.\nIts head makes small unstable movements as if fighting instinct.\nInstead of remaining completely still, it briefly shifts its weight forward as if preparing to attack, then hesitates.\nCamera performs a very slow creeping push-in.\nShallow depth of field keeps the background ruined city abstract.\nBGM stays restrained.Add a faint low-frequency pulse undernea"
+  },
+  {
+   "t0": 5.0,
+   "t1": 7.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [],
+   "transicao": [
+    "cortina"
+   ],
+   "som": [],
+   "texto": "Cut back to the girl.\nStart extremely close on her eyes.\nRack focus from the rifle sight in the foreground to her wet eyes.\nHer breathing becomes more noticeable.\nShe swallows,her jaw trembles,then she slightly lowers the rifle by a few centimeters.\nShe wipes tears from her cheek using the back of one hand while still keeping hold of the rifle.\nFor half a second she almost raises the weapon again out of fear, but stops herself.\nHer face clearly shows conflicting emotions:fear,recognition,sadness,hesitation.\nCamera gently drifts sideways rather than remaining static."
+  },
+  {
+   "t0": 7.0,
+   "t1": 9.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "travelling"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "Return to the infected cat.\nMedium close-up from slightly off-center.\nThe cat initially remains defensive.\nThen it takes one small hesitant step backward.\nPause.\nAnother small step.\nIts ears flatten.\nIts growl becomes quieter.\nIts cloudy eyes remain locked on the girl.\nCamera subtly tracks backward with the cat, keeping the distance between lens and subject consistent.\nThis creates the feeling that the confrontation itself is slowly retreating."
+  },
+  {
+   "t0": 9.0,
+   "t1": 11.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "aerea",
+    "plano_geral"
+   ],
+   "transicao": [],
+   "som": [
+    "musica"
+   ],
+   "texto": "Wide shot, slightly low angle.\nReveal both characters in the same frame for the first time.\nThe ruined monument and destroyed skyline rise behind them.\nThe girl slowly crouches.\nCamera lowers with her movement using a smooth controlled descent.\nShe carefully places the rifle on the cracked pavement.\nThe weapon makes a small realistic metallic contact sound.\nShe deliberately slides it slightly away from herself.\nThen she raises both empty hands, palms visible.\nHer breathing is still unstable.\nThe cat remains several meters away.\nFog moves naturally across the space separating them.\nMusic begins"
+  },
+  {
+   "t0": 11.0,
+   "t1": 13.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "zoom_in"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "Close-up of the infected cat.\nCamera slightly below eye level.\nThe cat tilts its head.\nIts growl slowly fades.\nIts eyes move from the abandoned rifle,to the girl's open hand,then finally to her face.\nThe aggressive tension in its body decreases slightly.\nUse an extremely slow push-in.\nAllow a short emotional pause here."
+  },
+  {
+   "t0": 13.0,
+   "t1": 15.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "na_mao",
+    "travelling"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "Close-up side profile of the girl.\nHer face fills most of the frame.\nCold daylight shapes the scratches, dirt and tear tracks on her skin.\nShe takes one small, shaky breath.\nHer eyes soften.\nHer lips almost form the beginning of a smile, but the emotion is too painful and the expression disappears.\nCamera gently arcs around her face by only a few degrees.\nBackground rotates subtly through parallax.\nThe BGM introduces a fragile two-note piano motif."
+  },
+  {
+   "t0": 15.0,
+   "t1": 17.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "travelling",
+    "zoom_in"
+   ],
+   "transicao": [
+    "continua"
+   ],
+   "som": [
+    "musica"
+   ],
+   "texto": "Close tracking shot following her hand.\nThe camera moves alongside her arm as she slowly reaches toward the infected cat.\nHer fingers tremble.\nThe movement must be cautious and continuous.\nCut between her hand and the cat only through focus changes, not extra shots.\nRack focus:her fingertips → cat's cloudy eyes → fingertips again.\nThe cat does not attack.\nHer hand moves closer.\nAlmost touching the cat's head.\nHold for a fraction of a second just before contact.\nThe dark ambient music begins subtly opening harmonically."
+  },
+  {
+   "t0": 17.0,
+   "t1": 19.0,
+   "titulo": "MATCH CUT.",
+   "refs": [],
+   "camera": [],
+   "transicao": [
+    "continua",
+    "corte",
+    "match_cut"
+   ],
+   "som": [
+    "musica"
+   ],
+   "texto": "MATCH CUT.\nMaintain almost exactly the same hand position, framing, lens perspective and camera movement.\nAt the exact moment her fingers are about to touch the infected cat—\nMATCH CUT to warm daylight.\nSame gesture.Same composition.Same camera direction.\nBut now her hand is clean, healthy and unscarred.\nHer fingers gently stroke the head of the healthy orange cat.\nThe cat closes its eyes and begins purring.\nLighting becomes warm golden sunlight.\nColor saturation rises naturally.\nFog disappears.\nBackground becomes peaceful and bright.\nThe camera continues the previous movement seamlessly so th"
+  },
+  {
+   "t0": 19.0,
+   "t1": 21.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "aerea",
+    "na_mao",
+    "travelling"
+   ],
+   "transicao": [
+    "dissolver"
+   ],
+   "som": [
+    "musica",
+    "sfx"
+   ],
+   "texto": "Memory.\nThe girl has the same face but wears casual clothing:plain T-shirt,no wounds,no tactical gear,hair loose.\nShe walks through a narrow Jakarta neighborhood alley holding the healthy orange cat in her arms.\nMotorbikes pass in the distance.Laundry moves gently overhead.Neighbors and daily life remain soft in the background.\nShe looks down at the cat.\nThe cat looks back.\nShe smiles naturally.\nCamera tracks backward in front of her at walking speed.\nVery slight handheld realism but significantly smoother than present-day footage.\nWarm afternoon sunlight creates soft rim light around her hair"
+  },
+  {
+   "t0": 21.0,
+   "t1": 23.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "plano_geral"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "Memory.\nMedium-wide shot in a bright city park.\nGreen grass.Healthy trees.Modern Jakarta skyline behind them.\nThe girl kneels in the grass holding a small string toy.\nThe orange cat crouches.\nShe flicks the string sideways.\nThe cat jumps and pounces.\nShe pulls the string away at the last moment and laughs.\nCamera makes a gentle low circular move around both of them, creating natural parallax between grass, girl and skyline.\nThe camera briefly drops to the cat's level during the pounce.\nWarm strings and piano become slightly more playful."
+  },
+  {
+   "t0": 23.0,
+   "t1": 26.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "aerea",
+    "close"
+   ],
+   "transicao": [],
+   "som": [
+    "musica"
+   ],
+   "texto": "Memory.\nHouse terrace during warm late-afternoon sunlight.\nThe girl lies on her back on the tiled porch floor.\nUse a composition that will intentionally mirror the final present-day shot.\nThe orange cat climbs onto her chest.\nCamera starts from a medium overhead diagonal angle.\nSlowly descend closer.\nThe cat settles comfortably.\nClose-up:the cat begins licking her cheek.\nClearly audible soft wet licking sound.\nThe girl closes her eyes,laughs,slightly turns her face away,then gently hugs the cat closer.\nThe moment should feel completely safe, ordinary and intimate.\nMusic reaches its warmest emo"
+  },
+  {
+   "t0": 26.0,
+   "t1": 30.0,
+   "titulo": "HARD CUT TO PRESENT.",
+   "refs": [],
+   "camera": [
+    "aerea",
+    "zoom_in",
+    "zoom_out"
+   ],
+   "transicao": [
+    "continua",
+    "corte",
+    "dissolver"
+   ],
+   "som": [
+    "sfx"
+   ],
+   "texto": "HARD CUT TO PRESENT.\nNo dissolve.No fade.No transition effect.\nInstantly return to the cold desaturated present-day world.\nUse almost the SAME COMPOSITION as the previous memory shot.\nThis visual comparison is critical.\nThe girl's body occupies nearly the exact same screen position.\nBut now she lies motionless on the cracked ruined pavement.\nHer damaged school uniform and black jacket are visible.\nHer rifle lies beside her.\nThe warm terrace tiles have become broken concrete.\nGolden sunlight has become cold fog.\nThe peaceful home background has become the destroyed Jakarta skyline.\nThe infected"
+  },
+  {
+   "t0": 23.0,
+   "t1": 26.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [],
+   "transicao": [],
+   "som": [],
+   "texto": "and"
+  },
+  {
+   "t0": 26.0,
+   "t1": 30.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "travelling"
+   ],
+   "transicao": [
+    "continua"
+   ],
+   "som": [
+    "dialogo",
+    "musica",
+    "silencio"
+   ],
+   "texto": "The wet licking / chewing sound must be acoustically almost identical across the cut.\nThis is the main sound-design bridge of the entire film.\nMUSIC:Use one continuous musical theme rather than separate unrelated tracks.\nPresent:dark unresolved version of the theme.\nMemory:warm resolved version of the same theme.\nFinal reality:the theme collapses into a minimal distorted fragment.\nNo dialogue.\nThe emotional rhythm should be:fear → recognition → hesitation → trust → warmth → nostalgia → safety → sudden realization → silence.\nKeep all original story beats unchanged."
+  }
+ ],
+ "secoes": [
+  "CHARACTER",
+  "SECOND CHARACTER",
+  "PRESENT-DAY WORLD",
+  "MEMORY WORLD",
+  "CAMERA LANGUAGE",
+  "BGM STRUCTURE",
+  "SOUND DESIGN"
+ ],
+ "camera": {
+  "zoom_in": 8,
+  "zoom_out": 2,
+  "travelling": 5,
+  "na_mao": 5,
+  "aerea": 9,
+  "close": 7,
+  "plano_geral": 2,
+  "plano_medio": 1
+ },
+ "transicao": {
+  "corte": 8,
+  "dissolver": 2,
+  "flash": 1,
+  "cortina": 1,
+  "continua": 5,
+  "match_cut": 6
+ },
+ "som": {
+  "musica": 16,
+  "dialogo": 1,
+  "sfx": 3,
+  "silencio": 1
+ },
+ "estilo": {
+  "cinema": 10,
+  "realista": 5,
+  "terror": 3
+ },
+ "negativos": [
+  "Never use random camera shaking or unnecessary fast cuts",
+  "Do not use a loud jump-scare sting",
+  "Do not begin with a static pose",
+  "Do not restart the music",
+  "No dissolve",
+  "No fade",
+  "No transition effect",
+  "Avoid excessive gore",
+  "No sudden camera shake",
+  "No exaggerated horror effects",
+  "No text",
+  "No title",
+  "No fade-out before the final frame",
+  "No dialogue"
+ ],
+ "resumo": "Formato: duracao_s 30. Referências: @image1 = rosto/identidade. Linha do tempo em 18 trechos: 0–17s  vista de cima | 17–26s | 26–30s  vista de cima | 0–3s [@image1] vista de cima, close, câmera na mão | 3–5s  close, aproximar, afastar | 5–7s | 7–9s  close, acompanhar | 9–11s  vista de cima, plano geral | 11–13s  close, aproximar | 13–15s  close, câmera na mão, acompanhar | 15–17s  acompanhar, aproximar | 17–19s. Câmera: vista de cima, aproximar, close, acompanhar, câmera na mão. Transições: corte seco, transformação, sem cortes, dissolver. Som: dialogo, musica, sfx, silencio. 14 proibições (ex.: Never use random camera shaking or unnecessary fast cuts)."
+}

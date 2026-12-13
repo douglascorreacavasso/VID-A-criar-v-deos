@@ -1,0 +1,28 @@
+{
+ "idioma": "en",
+ "tamanho": 3694,
+ "formato": {},
+ "referencias": {},
+ "trechos": [],
+ "secoes": [],
+ "camera": {
+  "aerea": 1
+ },
+ "transicao": {
+  "corte": 1,
+  "giro": 3,
+  "continua": 2,
+  "match_cut": 2
+ },
+ "som": {},
+ "estilo": {
+  "cinema": 1,
+  "realista": 1
+ },
+ "negativos": [
+  "Do not change or replace the location",
+  "No people are inside or near the vehicle",
+  "No scene transition, no location change, no costume transformation, no black rubber, no colored rubber, no shiny latex, no plastic skin, no extra arms, no duplicated hands, no detached limbs, no body splitting, no melting, no gore, no peopl"
+ ],
+ "resumo": "Câmera: vista de cima. Transições: chicote, sem cortes, transformação, corte seco. 3 proibições (ex.: Do not change or replace the location)."
+}

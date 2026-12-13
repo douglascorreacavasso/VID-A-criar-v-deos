@@ -1,0 +1,35 @@
+{
+ "pedido_resumo": "Formato: duracao_s 30. Referências: @image1 = rosto/identidade. Linha do tempo em 18 trechos: 0–17s  vista de cima | 17–26s | 26–30s  vista de cima | 0–3s [@image1] vista de cima, close, câmera na mão | 3–5s  close, aproximar, afastar | 5–7s | 7–9s  close, acompanhar | 9–11s  vista de cima, plano geral | 11–13s  close, aproximar | 13–15s  close, câmera na mão, acompanhar | 15–17s  acompanhar, aproximar | 17–19s. Câmera: vista de cima, aproximar, close, acompanhar, câmera na mão. Transições: corte seco, transformação, sem cortes, dissolver. Som: dialogo, musica, sfx, silencio. 14 proibições (ex.: Never use random camera shaking or unnecessary fast cuts).",
+ "idioma": "en",
+ "trechos": 18,
+ "referencias": {
+  "@image1": "identidade"
+ },
+ "medido": {
+  "duracao_s": 30.04,
+  "proporcao": "9:16",
+  "cortes": 13,
+  "trocas_escondidas_s": [],
+  "cameras": [
+   "zoom_in",
+   "zoom_in",
+   "tilt",
+   "zoom_out",
+   "tilt",
+   "zoom_in",
+   "orbita",
+   "zoom_in",
+   "zoom_in",
+   "tilt",
+   "pan",
+   "zoom_in",
+   "pan",
+   "zoom_out"
+  ],
+  "cena_media_s": 2.15,
+  "som": true
+ },
+ "nota_tempo": 0.731,
+ "erro_medio_s": 0.49,
+ "pecas": 18
+}

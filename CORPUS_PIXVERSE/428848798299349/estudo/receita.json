@@ -1,0 +1,258 @@
+[
+ {
+  "duracao": 17.0,
+  "camera": "aerea",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#313233",
+   "#424f56",
+   "#1a1514"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 9.0,
+  "camera": "pan",
+  "camera_medida": "pan",
+  "transicao": "match_cut",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#675c2a",
+   "#34381c",
+   "#95a2a3"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.2,
+  "camera": "aerea",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#33393d",
+   "#6e7c85",
+   "#4f585e"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "aerea",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [
+   "@image1"
+  ],
+  "papeis": [
+   "identidade"
+  ],
+  "paleta": [
+   "#0f1316",
+   "#2d2e2f",
+   "#4d4949"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#4b555a",
+   "#3d3f3f",
+   "#2a2626"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "tilt",
+  "camera_medida": "tilt",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#433634",
+   "#222123",
+   "#060a0c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "dissolver",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#313233",
+   "#424f56",
+   "#1a1514"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "aerea",
+  "camera_medida": "tilt",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#3a3e41",
+   "#191a1b",
+   "#74828c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#3d4b52",
+   "#2a2b2c",
+   "#5e686f"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "orbita",
+  "camera_medida": "orbita",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#3a2f2f",
+   "#221a1a",
+   "#4d494c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "travelling",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#405056",
+   "#1d1716",
+   "#342e2c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#6d5029",
+   "#8f6f3c",
+   "#4e3211"
+  ],
+  "texto": "MATCH CUT."
+ },
+ {
+  "duracao": 2.0,
+  "camera": "aerea",
+  "camera_medida": "tilt",
+  "transicao": "dissolver",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#31261d",
+   "#5f4533",
+   "#906e54"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "pan",
+  "camera_medida": "pan",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#675c2a",
+   "#34381c",
+   "#95a2a3"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "aerea",
+  "camera_medida": "pan",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#311706",
+   "#542b12",
+   "#dcc5a7"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.2,
+  "camera": "aerea",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#33393d",
+   "#6e7c85",
+   "#4f585e"
+  ],
+  "texto": "HARD CUT TO PRESENT."
+ },
+ {
+  "duracao": 3.0,
+  "camera": "pan",
+  "camera_medida": "pan",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#311706",
+   "#542b12",
+   "#dcc5a7"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 4.04,
+  "camera": "travelling",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#33393d",
+   "#6e7c85",
+   "#4f585e"
+  ],
+  "texto": ""
+ }
+]

@@ -1,0 +1,22 @@
+{
+ "feed_id": "429428518632643",
+ "titulo": "POPSTAR MV",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "720p",
+ "prop": "auto",
+ "dur": 0,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/pixverse%2Fi2i%2Fori%2F4b3b9bfb-227a-4058-a6be-b8d208480f35.png",
+  "M/pixverse%2Fi2i%2Fori%2Faf1ee22b-18da-48ef-a6a4-bc88b1926a24.png"
+ ],
+ "videos_ref": [
+  "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fs-8169790b-cbea-4bd3-8d32-1f40f0158723_seed790917830.mp4"
+ ],
+ "audios_ref": [],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fed341ae0-9a31-4be7-aac5-9b57a53c25c9_seed0.mp4",
+ "primeiro": "M/upload%2F9733f3f4-f2c6-4843-b900-e09d15fe077c.png",
+ "curt": 15
+}

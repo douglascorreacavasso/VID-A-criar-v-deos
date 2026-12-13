@@ -1,0 +1,24 @@
+{
+ "pedido_resumo": "Câmera: vista de cima. Transições: chicote, sem cortes, transformação, corte seco. 3 proibições (ex.: Do not change or replace the location).",
+ "idioma": "en",
+ "trechos": 0,
+ "referencias": {},
+ "medido": {
+  "duracao_s": 10.04,
+  "proporcao": "9:16",
+  "cortes": 2,
+  "trocas_escondidas_s": [
+   7.04
+  ],
+  "cameras": [
+   "na_mao",
+   "tilt",
+   "zoom_in"
+  ],
+  "cena_media_s": 3.34,
+  "som": false
+ },
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "pecas": 4
+}

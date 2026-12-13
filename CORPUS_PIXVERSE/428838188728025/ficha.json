@@ -1,0 +1,19 @@
+{
+ "feed_id": "428838188728025",
+ "titulo": "A tiny escape from the everyday.",
+ "modelo": "seedance-2.0-standard",
+ "modo": "image_text",
+ "qual": "720p",
+ "prop": "",
+ "dur": 10,
+ "som": 0,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2F6a5a614b-a287-4388-8ef4-e281283f5271.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [],
+ "video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2Fe611552a-3aab-4c63-8e15-827b26a4d74c_seed0.mp4",
+ "primeiro": "M/pixverse-preview%2Fvideo%2Fframe%2Fed8312dc-563e-4252-8997-0978833d5624.jpg",
+ "curt": 21
+}

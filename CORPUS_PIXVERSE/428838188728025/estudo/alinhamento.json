@@ -1,0 +1,19 @@
+{
+ "pares": [],
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "duracao_pedida_s": null,
+ "duracao_medida_s": 10.04,
+ "camera_pedida": [
+  "aerea"
+ ],
+ "camera_medida": [
+  "na_mao",
+  "pan",
+  "tilt",
+  "zoom_in"
+ ],
+ "camera_em_comum": [],
+ "eventos_medidos": 4,
+ "marcas_pedidas": 0
+}

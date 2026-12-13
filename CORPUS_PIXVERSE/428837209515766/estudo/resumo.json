@@ -1,0 +1,42 @@
+{
+ "pedido_resumo": "Formato: proporcao 9:16, duracao_s 30, fps 24. Referências: @audio1 = música; @image1 = rosto/identidade. Linha do tempo em 12 trechos: 0–3s  close | 3–6s  câmera parada | 6–9s  close, câmera parada | 9–12s  close | 12–15s  câmera parada | 15–18s  câmera parada | 18–21s  girar em volta, inclinar | 21–24s  close, drone FPV, acompanhar | 24–27s  close, plano médio | 27–30s | 27–29s  close | 29–30s  drone FPV, acompanhar. Câmera: drone FPV, close, acompanhar, câmera parada, girar em volta. Transições: transformação, corte seco, passar pelo preto, chicote. Som: labial, musica.",
+ "idioma": "zh",
+ "trechos": 12,
+ "referencias": {
+  "@audio1": "musica",
+  "@image1": "identidade"
+ },
+ "medido": {
+  "duracao_s": 30.04,
+  "proporcao": "9:16",
+  "cortes": 15,
+  "trocas_escondidas_s": [
+   2.79,
+   25.12,
+   29.79
+  ],
+  "cameras": [
+   "fixa",
+   "fixa",
+   "na_mao",
+   "fixa",
+   "tilt",
+   "zoom_in",
+   "pan",
+   "fixa",
+   "fixa",
+   "fixa",
+   "zoom_in",
+   "fixa",
+   "fixa",
+   "fixa",
+   "pan",
+   "tilt"
+  ],
+  "cena_media_s": 1.88,
+  "som": true
+ },
+ "nota_tempo": 0.785,
+ "erro_medio_s": 0.36,
+ "pecas": 12
+}

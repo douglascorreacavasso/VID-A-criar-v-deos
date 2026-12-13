@@ -1,0 +1,31 @@
+{
+ "idioma": "en",
+ "tamanho": 150,
+ "formato": {},
+ "referencias": {
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 5,
+   "papeis": {
+    "movimento": 6
+   },
+   "papel": "movimento"
+  },
+  "@video1": {
+   "tipo": "video",
+   "mencoes": 5,
+   "papeis": {
+    "movimento": 6
+   },
+   "papel": "movimento"
+  }
+ },
+ "trechos": [],
+ "secoes": [],
+ "camera": {},
+ "transicao": {},
+ "som": {},
+ "estilo": {},
+ "negativos": [],
+ "resumo": "Referências: @image1 = movimento; @video1 = movimento."
+}

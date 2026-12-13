@@ -1,0 +1,188 @@
+@image1 30-second cinematic short film, photorealistic, realistic film grain, shallow depth of field, premium cinematic lighting, natural motion blur, subtle handheld camera texture, emotionally driven camera movement.
+The entire film must preserve the original story, scene order, character consistency, emotional reversal, match cut, final hard cut, and ending composition.
+CHARACTER:The girl from @Image1 as the main subject — keep her exact face, dark ponytail, damaged school uniform, black jacket, backpack, rifle, wounds, dirt, scratches, and overall appearance consistent in all present-day shots.
+SECOND CHARACTER:An orange tabby cat turned infected zombie — matted orange fur, pale clouded eyes, torn ear, exposed sharp teeth. In flashback memories, the same cat is healthy, clean, bright orange, soft-eyed, friendly and affectionate.
+PRESENT-DAY WORLD:Ruined, overgrown Jakarta — Selamat Datang Monument, damaged streets, collapsed towers, abandoned vehicles, distant fires, drifting smoke and heavy fog.
+Color palette: gloomy, desaturated teal-gray, cold overcast daylight, low saturation, realistic contrast, subtle film grain.
+MEMORY WORLD:Bright, warm, golden daylight, richer saturation, gentle sunlight, soft highlight bloom, warm skin tones, peaceful environmental sound.
+The visual contrast between present and memory must be immediately obvious but still cinematic and natural.
+CAMERA LANGUAGE:Use motivated cinematic camera movement throughout.Slow push-ins during emotional hesitation.Subtle handheld instability during tense present-day scenes.More stable, soft floating camera movement during memories.Use foreground objects, shallow depth of field, gentle parallax, rack focus and controlled focus transitions.Never use random camera shaking or unnecessary fast cuts.
+BGM STRUCTURE:Use one continuous emotional cinematic score that evolves with the story.
+0–17s PRESENT:Minimal dark ambient score.Low cello drone, distant reversed piano texture, subtle sub-bass pulses, sparse heartbeat-like percussion.Music should feel restrained and emotional rather than horror-heavy.
+17–26s MEMORY:At the Match Cut, smoothly transform the same musical motif into a warm version.Soft piano, warm strings, subtle acoustic texture, light environmental ambience.The melody should feel nostalgic, intimate and peaceful.
+26–30s FINAL REVERSAL:At the hard cut back to reality, abruptly remove the warm harmony.Music collapses into near-silence, leaving only a low distorted version of the original piano note, distant low-frequency drone and environmental sound.Do not use a loud jump-scare sting.The emotional shock should come from contrast, sound continuity and visual composition.
+0–3s:Open immediately on a tense medium close-up of the girl from @Image1.
+Do not begin with a static pose.
+She stands in the ruined street with the rifle raised, aimed slightly downward toward something outside the frame.
+Her emotional state is visibly unstable:her breathing is fast and shallow,her shoulders rise and fall,her grip on the rifle tightens,one finger trembles near the trigger guard,her jaw clenches,her lips part slightly as she tries to control her breathing.
+Tears are already visible in her eyes.
+She briefly looks down the rifle sight, then her expression changes as recognition begins to replace fear.
+Her eyebrows tighten, eyes widen slightly, then soften.One tear rolls down her dirty cheek.
+Camera starts slightly wider and slowly pushes toward her face while making a subtle lateral arc, moving from a three-quarter angle toward a more frontal emotional close-up.
+Very subtle handheld instability.
+Foreground dust and fog occasionally cross the lens.
+Background remains softly out of focus:ruined Jakarta,Selamat Datang monument,damaged towers,small distant fires.
+BGM:low cello drone begins immediately,very soft reversed piano note,faint heartbeat-like bass pulse.
+3–5s:Cut to close-up of the infected orange cat crouching low on cracked pavement.
+Camera nearly at ground level.
+The cat's body is tense, shoulders raised, claws gripping the ground.Its lips pull back, exposing teeth.It emits a low guttural hiss.
+Its head makes small unstable movements as if fighting instinct.
+Instead of remaining completely still, it briefly shifts its weight forward as if preparing to attack, then hesitates.
+Camera performs a very slow creeping push-in.
+Shallow depth of field keeps the background ruined city abstract.
+BGM stays restrained.Add a faint low-frequency pulse underneath the growl.
+5–7s:Cut back to the girl.
+Start extremely close on her eyes.
+Rack focus from the rifle sight in the foreground to her wet eyes.
+Her breathing becomes more noticeable.
+She swallows,her jaw trembles,then she slightly lowers the rifle by a few centimeters.
+She wipes tears from her cheek using the back of one hand while still keeping hold of the rifle.
+For half a second she almost raises the weapon again out of fear, but stops herself.
+Her face clearly shows conflicting emotions:fear,recognition,sadness,hesitation.
+Camera gently drifts sideways rather than remaining static.
+7–9s:Return to the infected cat.
+Medium close-up from slightly off-center.
+The cat initially remains defensive.
+Then it takes one small hesitant step backward.
+Pause.
+Another small step.
+Its ears flatten.
+Its growl becomes quieter.
+Its cloudy eyes remain locked on the girl.
+Camera subtly tracks backward with the cat, keeping the distance between lens and subject consistent.
+This creates the feeling that the confrontation itself is slowly retreating.
+9–11s:Wide shot, slightly low angle.
+Reveal both characters in the same frame for the first time.
+The ruined monument and destroyed skyline rise behind them.
+The girl slowly crouches.
+Camera lowers with her movement using a smooth controlled descent.
+She carefully places the rifle on the cracked pavement.
+The weapon makes a small realistic metallic contact sound.
+She deliberately slides it slightly away from herself.
+Then she raises both empty hands, palms visible.
+Her breathing is still unstable.
+The cat remains several meters away.
+Fog moves naturally across the space separating them.
+Music begins introducing one very faint piano note beneath the dark drone.
+11–13s:Close-up of the infected cat.
+Camera slightly below eye level.
+The cat tilts its head.
+Its growl slowly fades.
+Its eyes move from the abandoned rifle,to the girl's open hand,then finally to her face.
+The aggressive tension in its body decreases slightly.
+Use an extremely slow push-in.
+Allow a short emotional pause here.
+13–15s:Close-up side profile of the girl.
+Her face fills most of the frame.
+Cold daylight shapes the scratches, dirt and tear tracks on her skin.
+She takes one small, shaky breath.
+Her eyes soften.
+Her lips almost form the beginning of a smile, but the emotion is too painful and the expression disappears.
+Camera gently arcs around her face by only a few degrees.
+Background rotates subtly through parallax.
+The BGM introduces a fragile two-note piano motif.
+15–17s:Close tracking shot following her hand.
+The camera moves alongside her arm as she slowly reaches toward the infected cat.
+Her fingers tremble.
+The movement must be cautious and continuous.
+Cut between her hand and the cat only through focus changes, not extra shots.
+Rack focus:her fingertips → cat's cloudy eyes → fingertips again.
+The cat does not attack.
+Her hand moves closer.
+Almost touching the cat's head.
+Hold for a fraction of a second just before contact.
+The dark ambient music begins subtly opening harmonically.
+17–19s:MATCH CUT.
+Maintain almost exactly the same hand position, framing, lens perspective and camera movement.
+At the exact moment her fingers are about to touch the infected cat—
+MATCH CUT to warm daylight.
+Same gesture.Same composition.Same camera direction.
+But now her hand is clean, healthy and unscarred.
+Her fingers gently stroke the head of the healthy orange cat.
+The cat closes its eyes and begins purring.
+Lighting becomes warm golden sunlight.
+Color saturation rises naturally.
+Fog disappears.
+Background becomes peaceful and bright.
+The camera continues the previous movement seamlessly so the transition feels visually perfect.
+BGM transformation:the exact same piano motif from the present becomes warm and resolved.Dark cello fades into soft strings.Add gentle acoustic texture.
+Do not restart the music.The memory music must feel like the same theme transformed into its happier version.
+19–21s:Memory.
+The girl has the same face but wears casual clothing:plain T-shirt,no wounds,no tactical gear,hair loose.
+She walks through a narrow Jakarta neighborhood alley holding the healthy orange cat in her arms.
+Motorbikes pass in the distance.Laundry moves gently overhead.Neighbors and daily life remain soft in the background.
+She looks down at the cat.
+The cat looks back.
+She smiles naturally.
+Camera tracks backward in front of her at walking speed.
+Very slight handheld realism but significantly smoother than present-day footage.
+Warm afternoon sunlight creates soft rim light around her hair.
+Birdsong, distant scooters and soft city ambience blend into the music.
+21–23s:Memory.
+Medium-wide shot in a bright city park.
+Green grass.Healthy trees.Modern Jakarta skyline behind them.
+The girl kneels in the grass holding a small string toy.
+The orange cat crouches.
+She flicks the string sideways.
+The cat jumps and pounces.
+She pulls the string away at the last moment and laughs.
+Camera makes a gentle low circular move around both of them, creating natural parallax between grass, girl and skyline.
+The camera briefly drops to the cat's level during the pounce.
+Warm strings and piano become slightly more playful.
+23–26s:Memory.
+House terrace during warm late-afternoon sunlight.
+The girl lies on her back on the tiled porch floor.
+Use a composition that will intentionally mirror the final present-day shot.
+The orange cat climbs onto her chest.
+Camera starts from a medium overhead diagonal angle.
+Slowly descend closer.
+The cat settles comfortably.
+Close-up:the cat begins licking her cheek.
+Clearly audible soft wet licking sound.
+The girl closes her eyes,laughs,slightly turns her face away,then gently hugs the cat closer.
+The moment should feel completely safe, ordinary and intimate.
+Music reaches its warmest emotional point.
+Soft piano.Warm strings.Subtle outdoor ambience.
+The wet licking sound should remain clearly audible underneath the music.
+Hold the composition for a moment.
+26–30s:HARD CUT TO PRESENT.
+No dissolve.No fade.No transition effect.
+Instantly return to the cold desaturated present-day world.
+Use almost the SAME COMPOSITION as the previous memory shot.
+This visual comparison is critical.
+The girl's body occupies nearly the exact same screen position.
+But now she lies motionless on the cracked ruined pavement.
+Her damaged school uniform and black jacket are visible.
+Her rifle lies beside her.
+The warm terrace tiles have become broken concrete.
+Golden sunlight has become cold fog.
+The peaceful home background has become the destroyed Jakarta skyline.
+The infected orange cat is positioned on her chest in nearly the exact same place as the healthy cat in the memory.
+Its head is buried near her neck, making disturbing jerky feeding movements.
+Avoid excessive gore.The horror should come mainly from implication, sound and the mirrored composition.
+The exact wet licking sound from the memory CONTINUES across the hard cut without interruption.
+For the first fraction of a second, the audience should hear the same familiar sound before understanding that the context has completely changed.
+This audio continuity is essential.
+Camera begins with the same framing as the memory, then very slowly pulls backward and slightly upward, gradually revealing the scale of the ruined city.
+Alternatively, begin with a subtle slow push-in for the first second, then transition into an extremely slow widening reveal.
+Fog rolls through the foreground.
+Distant fires flicker.
+No sudden camera shake.
+No exaggerated horror effects.
+BGM:At the exact hard cut, warm piano and strings disappear immediately.
+Leave almost complete silence for approximately half a second.
+Then allow only:a low distant drone,one distorted unresolved piano tone,wind,distant crackling fire,and the continuous wet sound.
+This creates the emotional reversal through contrast rather than a jump scare.
+Hold the final disturbing composition until the end.
+No text.No title.No fade-out before the final frame.
+SOUND DESIGN:Present-day:cold wind,distant fire,occasional structural creaking,low city ambience,girl's unstable breathing,quiet sobbing,cat hiss,cat growl,subtle cloth movement,rifle touching pavement.
+Memory:birds,distant motorbike engines,soft neighborhood ambience,grass movement,girl's natural laughter,cat purring,gentle environmental sounds.
+23–26s and 26–30s:The wet licking / chewing sound must be acoustically almost identical across the cut.
+This is the main sound-design bridge of the entire film.
+MUSIC:Use one continuous musical theme rather than separate unrelated tracks.
+Present:dark unresolved version of the theme.
+Memory:warm resolved version of the same theme.
+Final reality:the theme collapses into a minimal distorted fragment.
+No dialogue.
+The emotional rhythm should be:fear → recognition → hesitation → trust → warmth → nostalgia → safety → sudden realization → silence.
+Keep all original story beats unchanged.

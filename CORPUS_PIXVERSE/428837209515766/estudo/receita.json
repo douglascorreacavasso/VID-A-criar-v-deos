@@ -1,0 +1,170 @@
+[
+ {
+  "duracao": 3,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#040c12",
+   "#855b4d",
+   "#383f46"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "fixa",
+  "camera_medida": "zoom_in",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0d0c0e",
+   "#2a211e",
+   "#a29a92"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0d0c0e",
+   "#2a211e",
+   "#a29a92"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "pan",
+  "camera_medida": "pan",
+  "transicao": "dissolver",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#01070c",
+   "#dbe2e3",
+   "#a0bcbb"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#080b0d",
+   "#182c32",
+   "#4b5050"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0b181e",
+   "#4c413d",
+   "#686663"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "orbita",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#2d4349",
+   "#020a0f",
+   "#aeb7b8"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#090e10",
+   "#211f1e",
+   "#593628"
+  ],
+  "texto": "|FPV跟车"
+ },
+ {
+  "duracao": 3,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#020204",
+   "#0f161a",
+   "#7c7c78"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.2,
+  "camera": "tilt",
+  "camera_medida": "tilt",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0d1115",
+   "#3a221b",
+   "#7c4b32"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2,
+  "camera": "pan",
+  "camera_medida": "pan",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#9a6850",
+   "#664539",
+   "#c29982"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.04,
+  "camera": "tilt",
+  "camera_medida": "tilt",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0d1115",
+   "#3a221b",
+   "#7c4b32"
+  ],
+  "texto": ""
+ }
+]

@@ -1,0 +1,233 @@
+{
+ "idioma": "zh",
+ "tamanho": 2651,
+ "formato": {
+  "proporcao": "9:16",
+  "duracao_s": 30,
+  "fps": 24
+ },
+ "referencias": {
+  "@audio1": {
+   "tipo": "audio",
+   "mencoes": 2,
+   "papeis": {
+    "movimento": 3,
+    "musica": 9,
+    "identidade": 3
+   },
+   "papel": "musica"
+  },
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 9
+   },
+   "papel": "identidade"
+  }
+ },
+ "trechos": [
+  {
+   "t0": 0,
+   "t1": 3,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "|启动\n100mm微距从仪表盘开始。主角的手按下启动按钮,仪表指针抬升,仪表盘亮起。插切戒指、方向盘、水钻袖口和后视镜中的眼睛。\n第一个重拍落下,手握紧方向盘,镜头通过一次快速甩动切入主角面部近景。若此段没有人声,人物自然闭嘴。"
+  },
+  {
+   "t0": 3,
+   "t1": 6,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "fixa"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "|车头正面演唱\n24mm车头固定机位,透过挡风玻璃拍摄主角驾驶。城市灯光从车顶规律掠过,主角正面或微侧面演唱,嘴部无遮挡。\n摄影机保持与车辆同步,人物脸部稳定在竖屏上半区。重音处主角短暂看向镜头,随后自然看回前方。"
+  },
+  {
+   "t0": 6,
+   "t1": 9,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "fixa"
+   ],
+   "transicao": [],
+   "som": [
+    "labial"
+   ],
+   "texto": "|副驾驶推进\n35mm副驾驶固定机位,侧面中近景。主角一边驾驶一边准确对口型,摄影机缓慢向面部推进。\n窗外灯光形成真实横向拖影,后视镜和墨镜保留城市反射。主角用一只手短暂调整墨镜,动作不能经过嘴部。"
+  },
+  {
+   "t0": 9,
+   "t1": 12,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close"
+   ],
+   "transicao": [],
+   "som": [
+    "labial"
+   ],
+   "texto": "|侧向摄影车\n50mm侧向平行跟车,透过车窗拍摄人物。摄影车与跑车保持严格等速,背景被压缩成连续光带,镜头不旋转、不漂移。\n先拍完整车辆侧面,再平稳靠近车窗进入胸部近景。主角在歌词重音处转向镜头,口型持续准确。"
+  },
+  {
+   "t0": 12,
+   "t1": 15,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "fixa"
+   ],
+   "transicao": [],
+   "som": [
+    "musica"
+   ],
+   "texto": "|后排固定表演\n35mm后排中央固定机位,人物、方向盘和挡风玻璃构成对称画面。主角保持克制表演,肩膀随低频轻微律动。\n在鼓点间插入三个不超过0.4秒的微距:手指掠过换挡杆、耳饰或项链随节奏摆动、后视镜中的眼神。每次插切后立即回到清晰面部演唱镜头。"
+  },
+  {
+   "t0": 15,
+   "t1": 18,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "fixa"
+   ],
+   "transicao": [],
+   "som": [
+    "labial"
+   ],
+   "texto": "|雨夜挡风玻璃\n85mm车外固定机位,隔着带水珠的挡风玻璃拍摄。焦点先落在玻璃水珠,雨刷扫过后迅速转焦至人物面部。\n人物继续逐词对口型,嘴部保持清晰。隧道顶灯依次滑过脸部与墨镜,形成真实明暗节奏,不添加数字闪烁效果。"
+  },
+  {
+   "t0": 18,
+   "t1": 21,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "orbita",
+    "tilt"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "|停车场演唱\n车辆停在空旷地下停车场或封闭街区。主角站在打开的驾驶侧车门旁演唱,车灯作为人物轮廓光。\n21mm低机位从鞋部平稳上摇至面部,再沿人物侧前方环绕约90度。主角向镜头迈出一步,用克制手势强调歌词,嘴部始终可见。"
+  },
+  {
+   "t0": 21,
+   "t1": 24,
+   "titulo": "|FPV跟车",
+   "refs": [],
+   "camera": [
+    "close",
+    "fpv",
+    "travelling"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "|FPV跟车\nFPV摄影机贴近湿润路面,从车辆后方低空跟随,沿车身侧面平稳掠过,再升至车顶高度。飞行方向清楚,不翻滚、不无意义旋转。\nFPV外景控制在1.5秒内,随后匹配剪辑回到车头固定近景。主角正面对镜头继续演唱,确保人声期间不会长时间离开人物面部。"
+  },
+  {
+   "t0": 24,
+   "t1": 27,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "plano_medio"
+   ],
+   "transicao": [],
+   "som": [
+    "labial",
+    "musica"
+   ],
+   "texto": "|隧道高潮\n35mm车内正面近景。车辆穿过灯光排列整齐的城市隧道,顶部灯光按照音乐节拍扫过人物面部。\n摄影机从胸部中景快速但平稳地推进至面部特写。主角压低下巴直视镜头,在最强歌词重音处做一个短促有力的手势,随后重新握住方向盘。全程精确对口型。"
+  },
+  {
+   "t0": 27,
+   "t1": 30,
+   "titulo": "",
+   "refs": [],
+   "camera": [],
+   "transicao": [],
+   "som": [],
+   "texto": "|结尾"
+  },
+  {
+   "t0": 27,
+   "t1": 29,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close"
+   ],
+   "transicao": [],
+   "som": [],
+   "texto": "使用85mm面部特写完成最后一句演唱。主角略微压低墨镜,从镜片上方直视摄影机,最后一个音节结束后自然闭嘴,保持冷静眼神。"
+  },
+  {
+   "t0": 29,
+   "t1": 30,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "fpv",
+    "travelling"
+   ],
+   "transicao": [
+    "corte",
+    "fade_preto"
+   ],
+   "som": [
+    "musica"
+   ],
+   "texto": "切至FPV车尾跟随镜头。黑色跑车沿封闭城市道路向远处驶去,摄影机平稳升高,展现潮湿街道和真实城市灯光。最后一记鼓点硬切黑场。\n"
+  }
+ ],
+ "secoes": [
+  "MIDNIGHT DRIVE|30秒竖屏汽车演唱MV|真人实拍+FPV",
+  "表演状态",
+  "口型要求",
+  "视觉风格",
+  "镜头语言",
+  "时间轴分镜",
+  "画面占比",
+  "一致性与限制"
+ ],
+ "camera": {
+  "zoom_in": 1,
+  "tilt": 1,
+  "orbita": 2,
+  "travelling": 5,
+  "fixa": 5,
+  "fpv": 9,
+  "close": 9,
+  "plano_medio": 1,
+  "camera_lenta": 1
+ },
+ "transicao": {
+  "corte": 1,
+  "fade_preto": 1,
+  "giro": 1,
+  "match_cut": 2
+ },
+ "som": {
+  "musica": 8,
+  "labial": 9
+ },
+ "estilo": {
+  "cinema": 3,
+  "clipe": 13,
+  "realista": 3
+ },
+ "negativos": [],
+ "resumo": "Formato: proporcao 9:16, duracao_s 30, fps 24. Referências: @audio1 = música; @image1 = rosto/identidade. Linha do tempo em 12 trechos: 0–3s  close | 3–6s  câmera parada | 6–9s  close, câmera parada | 9–12s  close | 12–15s  câmera parada | 15–18s  câmera parada | 18–21s  girar em volta, inclinar | 21–24s  close, drone FPV, acompanhar | 24–27s  close, plano médio | 27–30s | 27–29s  close | 29–30s  drone FPV, acompanhar. Câmera: drone FPV, close, acompanhar, câmera parada, girar em volta. Transições: transformação, corte seco, passar pelo preto, chicote. Som: labial, musica."
+}

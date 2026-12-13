@@ -1,0 +1,1 @@
+@video1 Replace the green figure with @image1, and have @image1 mimic the actions in @video1. @video1  @image1 @video1      @image1 @video1    @image1

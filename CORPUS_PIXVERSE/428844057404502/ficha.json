@@ -1,0 +1,21 @@
+{
+ "feed_id": "428844057404502",
+ "titulo": "Spider-Sense - I am the GOAT",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "480p",
+ "prop": "1:1",
+ "dur": 23,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2F981afd50-9a38-4e38-9741-4b33562b8e3c.png"
+ ],
+ "videos_ref": [
+  "M/upload%2F7f40d857-3ed6-4e41-a598-bd01594bbef5.mp4"
+ ],
+ "audios_ref": [],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F5920c323-2ce3-424c-906c-8e28db3ac766_seed0.mp4",
+ "primeiro": "M/pixverse%2Fvideo%2Fframe%2Fdd2058dd-e03f-44d1-9b83-d762c48b9d7a.jpg",
+ "curt": 47
+}
