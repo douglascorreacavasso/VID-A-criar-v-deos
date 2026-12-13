@@ -1,0 +1,42 @@
+{
+ "idioma": "en",
+ "tamanho": 512,
+ "formato": {},
+ "referencias": {
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 2,
+    "movimento": 2
+   },
+   "papel": "identidade"
+  },
+  "@image2": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 2,
+    "movimento": 2
+   },
+   "papel": "identidade"
+  },
+  "@video1": {
+   "tipo": "video",
+   "mencoes": 3,
+   "papeis": {
+    "identidade": 7,
+    "movimento": 13
+   },
+   "papel": "movimento"
+  }
+ },
+ "trechos": [],
+ "secoes": [],
+ "camera": {},
+ "transicao": {},
+ "som": {},
+ "estilo": {},
+ "negativos": [],
+ "resumo": "Referências: @image1 = rosto/identidade; @image2 = rosto/identidade; @video1 = movimento."
+}

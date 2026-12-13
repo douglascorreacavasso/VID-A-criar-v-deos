@@ -1,0 +1,72 @@
+[
+ {
+  "duracao": 2.88,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#7bb1bd",
+   "#6e7167",
+   "#4b504e"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.71,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#314f5f",
+   "#192b37",
+   "#848c90"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.79,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#94a49f",
+   "#15120f",
+   "#7a6453"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.67,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#335162",
+   "#1d313f",
+   "#181517"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.21,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#324959",
+   "#5b8290",
+   "#1b252f"
+  ],
+  "texto": ""
+ }
+]

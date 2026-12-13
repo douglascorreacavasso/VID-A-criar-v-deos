@@ -1,0 +1,72 @@
+[
+ {
+  "duracao": 4.17,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#ee700d",
+   "#d45501",
+   "#171517"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.29,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#eb690c",
+   "#c84e03",
+   "#1b1919"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.83,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#d45505",
+   "#ec7114",
+   "#171619"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.04,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#ec670c",
+   "#ca4c02",
+   "#1d1919"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.71,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#ec670c",
+   "#ca4c02",
+   "#1d1919"
+  ],
+  "texto": ""
+ }
+]

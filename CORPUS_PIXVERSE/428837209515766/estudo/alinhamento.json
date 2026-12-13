@@ -1,0 +1,101 @@
+{
+ "pares": [
+  {
+   "pedido_s": 3,
+   "medido_s": 2.79,
+   "tipo": "troca",
+   "erro_s": -0.21
+  },
+  {
+   "pedido_s": 6,
+   "medido_s": 4.1,
+   "tipo": "dissolver",
+   "erro_s": -1.9
+  },
+  {
+   "pedido_s": 9,
+   "medido_s": 8.92,
+   "tipo": "dissolver",
+   "erro_s": -0.08
+  },
+  {
+   "pedido_s": 12,
+   "medido_s": 12.0,
+   "tipo": "corte",
+   "erro_s": 0.0
+  },
+  {
+   "pedido_s": 15,
+   "medido_s": 14.67,
+   "tipo": "corte",
+   "erro_s": -0.33
+  },
+  {
+   "pedido_s": 18,
+   "medido_s": 17.83,
+   "tipo": "corte",
+   "erro_s": -0.17
+  },
+  {
+   "pedido_s": 21,
+   "medido_s": 21.25,
+   "tipo": "corte",
+   "erro_s": 0.25
+  },
+  {
+   "pedido_s": 24,
+   "medido_s": 23.96,
+   "tipo": "corte",
+   "erro_s": -0.04
+  },
+  {
+   "pedido_s": 27,
+   "medido_s": 26.62,
+   "tipo": "corte",
+   "erro_s": -0.38
+  },
+  {
+   "pedido_s": 27,
+   "medido_s": 26.62,
+   "tipo": "corte",
+   "erro_s": -0.38
+  },
+  {
+   "pedido_s": 29,
+   "medido_s": 29.205,
+   "tipo": "dissolver",
+   "erro_s": 0.2
+  }
+ ],
+ "nota_tempo": 0.785,
+ "erro_medio_s": 0.36,
+ "duracao_pedida_s": 30,
+ "duracao_medida_s": 30.04,
+ "camera_pedida": [
+  "camera_lenta",
+  "close",
+  "fixa",
+  "fpv",
+  "orbita",
+  "plano_medio",
+  "tilt",
+  "travelling",
+  "zoom_in"
+ ],
+ "camera_medida": [
+  "fixa",
+  "na_mao",
+  "orbita",
+  "pan",
+  "tilt",
+  "zoom_in"
+ ],
+ "camera_em_comum": [
+  "fixa",
+  "orbita",
+  "tilt",
+  "zoom_in"
+ ],
+ "eventos_medidos": 29,
+ "marcas_pedidas": 11
+}

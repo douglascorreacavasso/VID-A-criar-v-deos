@@ -1,0 +1,59 @@
+{
+ "idioma": "en",
+ "tamanho": 1069,
+ "formato": {},
+ "referencias": {
+  "@audio1": {
+   "tipo": "audio",
+   "mencoes": 1,
+   "papeis": {
+    "musica": 16
+   },
+   "papel": "musica"
+  },
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 6,
+    "movimento": 3
+   },
+   "papel": "identidade"
+  },
+  "@image2": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 6,
+    "movimento": 3
+   },
+   "papel": "identidade"
+  },
+  "@video1": {
+   "tipo": "video",
+   "mencoes": 1,
+   "papeis": {
+    "cenario": 3,
+    "movimento": 9
+   },
+   "papel": "movimento"
+  }
+ },
+ "trechos": [],
+ "secoes": [],
+ "camera": {},
+ "transicao": {},
+ "som": {
+  "musica": 4
+ },
+ "estilo": {
+  "anuncio": 1,
+  "realista": 1
+ },
+ "negativos": [
+  "do not carry human clothing or anatomy onto animals",
+  "Do not add scenes or change the edit",
+  "Do not generate replacement music, speech or sound effects"
+ ],
+ "resumo": "Referências: @audio1 = música; @image1 = rosto/identidade; @image2 = rosto/identidade; @video1 = movimento. Som: musica. 3 proibições (ex.: do not carry human clothing or anatomy onto animals)."
+}

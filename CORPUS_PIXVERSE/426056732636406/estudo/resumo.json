@@ -1,0 +1,45 @@
+{
+ "pedido_resumo": "Formato: proporcao 9:16, fps 24, duracao_s 30. Referências: @audio1 = música; @audio2 = música; @image1 = roupa/estilo. Linha do tempo em 16 trechos: 0–14.654s [@audio2] | 14.654–29.518s  acompanhar | 0–7.18s | 0–1.6s [@audio1] vista de cima, close, plano geral | 1.6–4.5s  vista de cima, close | 4.5–7.18s  close, plano médio | 7.18–8.72s  plano médio, inclinar | 8.72–10.54s  close, acompanhar | 10.54–12.8s  close, girar em volta, primeira pessoa | 12.8–13.64s  close | 13.64–17s  câmera lenta, close, plano geral | 17–19.1s  acompanhar. Câmera: close, acompanhar, plano médio, vista de cima, plano geral. Transições: passar pelo preto, corte seco, algo passa na frente e esconde a troca. Som: labial, musica, sfx.",
+ "idioma": "zh",
+ "trechos": 16,
+ "referencias": {
+  "@audio1": "musica",
+  "@audio2": "musica",
+  "@image1": "estilo"
+ },
+ "medido": {
+  "duracao_s": 30.04,
+  "proporcao": "9:16",
+  "cortes": 18,
+  "trocas_escondidas_s": [
+   6.25,
+   7.79
+  ],
+  "cameras": [
+   "zoom_in",
+   "pan",
+   "na_mao",
+   "zoom_out",
+   "zoom_out",
+   "zoom_in",
+   "zoom_out",
+   "zoom_in",
+   "fixa",
+   "fixa",
+   "na_mao",
+   "fixa",
+   "pan",
+   "zoom_out",
+   "orbita",
+   "zoom_in",
+   "pan",
+   "orbita",
+   "na_mao"
+  ],
+  "cena_media_s": 1.58,
+  "som": true
+ },
+ "nota_tempo": 0.635,
+ "erro_medio_s": 0.82,
+ "pecas": 16
+}

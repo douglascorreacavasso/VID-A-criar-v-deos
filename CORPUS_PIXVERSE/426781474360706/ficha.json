@@ -1,0 +1,22 @@
+{
+ "feed_id": "426781474360706",
+ "titulo": "Our Hotel Lobby AI moment",
+ "modelo": "v6",
+ "modo": "fusion (canvas)",
+ "qual": "720p",
+ "prop": "16:9",
+ "dur": 0,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2F060faa45-9c24-44c8-b6f6-5fea4b301d9c.png",
+  "M/upload%2F63b88a9c-f40c-4b37-a3a4-56b9a0e350c9.png"
+ ],
+ "videos_ref": [
+  "M/upload%2Fdc4dedbd-f19c-4745-a77a-4e2eb7b69b52.mp4"
+ ],
+ "audios_ref": [],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F76a457b9-2466-423d-b0d3-5093f0a442a7_seed0.mp4",
+ "primeiro": "M/pixverse%2Fvideo%2Fframe%2Fc491adf9-84ce-469e-b310-b14e9f753b28.jpg",
+ "curt": 60
+}

@@ -1,0 +1,22 @@
+{
+ "feed_id": "428837209515766",
+ "titulo": "Let your imagination wander.",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "720p",
+ "prop": "9:16",
+ "dur": 30,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2Fa4431eed-7588-4f45-aab9-1c7b15382451.png",
+  "M/upload%2Fde12ce21-8e2c-4737-ba5f-44358575701d.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [
+  "M/upload%2F92dd3807-8dbf-4f0e-a1a1-0cf78a1f09f3.mp3"
+ ],
+ "video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F14e10f20-ced1-4d25-a63e-d078498fd231_seed0.mp4",
+ "primeiro": "M/upload%2F6cf0effb-23b6-4c0d-b8b0-4f09b6ce8876.png",
+ "curt": 28
+}

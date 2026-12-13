@@ -1,0 +1,5 @@
+Replace the subject on the left in  @video1 with @image1, and replace the subject on the right in @video1  with @image2.
+
+Strictly preserve the identity, facial features, age, gender, and overall recognizability of each new subject. Fully retain the original scene, character actions, poses, expressions, gaze direction, head movements, interaction between the two subjects, camera movement, composition, lighting, and pacing from @video1 .
+
+Only replace the character identities; keep everything else unchanged.

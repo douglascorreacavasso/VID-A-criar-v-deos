@@ -1,0 +1,24 @@
+{
+ "feed_id": "427286753865759",
+ "titulo": "Raindance: You & Me",
+ "modelo": "minimax-h3-max",
+ "modo": "fusion",
+ "qual": "1080p",
+ "prop": "auto",
+ "dur": 12,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/pixverse%2Ft2i%2Fori%2F17bb6462-59a9-43f4-9607-efcee7ccc64d.png",
+  "M/pixverse%2Ft2i%2Fori%2F051f110b-4605-440c-8b63-1fb6fc225044.png"
+ ],
+ "videos_ref": [
+  "M/upload%2F148992ad-7a97-4a3c-b171-b92d37ede5eb.mp4"
+ ],
+ "audios_ref": [
+  "M/upload%2Faea0cc04-bebc-4896-a1c9-36bd074852ed.wav"
+ ],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F69eb6c99-ec2f-472f-9107-526147019e03_seed0.mp4",
+ "primeiro": "M/pixverse%2Fvideo%2Fframe%2Ff4ec710e-be66-436e-bbd4-0f00e7a95e7a.jpg",
+ "curt": 50
+}
