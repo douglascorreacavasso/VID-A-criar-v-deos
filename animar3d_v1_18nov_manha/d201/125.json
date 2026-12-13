@@ -1,0 +1,18 @@
+{
+ "numero": 125,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\Gemini_Generated_Image_ba8wx9ba8wx9ba8w.png",
+ "nome": "Gemini_Generated_Image_ba8wx9ba8wx9ba8w.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "giro3d",
+ "modo": "foto",
+ "objetos": 1,
+ "largura": 460,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\125.mp4",
+ "explicacao": "cada objeto gira em 3D, um depois do outro",
+ "segundos_para_fazer": 4.5,
+ "episodio_gep": "vida:ep_a83b01b9c5f4de16"
+}
