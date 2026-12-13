@@ -1,0 +1,18 @@
+{
+ "numero": 5,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\005.png",
+ "nome": "005.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "montagem",
+ "modo": "ilustracao",
+ "objetos": 26,
+ "largura": 640,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\005.mp4",
+ "explicacao": "os objetos chegam voando do fundo e se montam",
+ "segundos_para_fazer": 18.1,
+ "episodio_gep": "vida:ep_a41dedf28ebab705"
+}
