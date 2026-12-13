@@ -1,0 +1,63 @@
+/* VID&A programa (Claude 16/11/2026): ajustes para a janela de verdade (tamanho livre) por cima da moldura e do vida.css */
+html,body{width:100vw;height:100vh}
+body{min-width:1100px;min-height:680px}
+.janela{grid-template-rows:54px 1fr 28px}
+.fita{overflow-x:auto;scrollbar-width:none}
+.fita .b{cursor:pointer;white-space:nowrap;user-select:none}
+.corpo-app{display:block;padding:12px;min-height:0;overflow:hidden;position:relative}
+.tela{display:grid;gap:12px;height:100%;min-height:0}
+.tela.c2{grid-template-columns:1fr 360px}.tela.c3{grid-template-columns:240px 1fr 360px}.tela.c1{grid-template-columns:1fr}
+.col{display:flex;flex-direction:column;gap:10px;min-height:0;overflow:auto;padding:14px}
+.col::-webkit-scrollbar{width:8px}.col::-webkit-scrollbar-thumb{background:rgba(255,255,255,.18);border-radius:4px}
+h2{font-size:15px;color:#fff;display:flex;align-items:center;gap:8px}
+h3.t{font-size:11.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--sub);display:flex;gap:6px;align-items:center;margin:4px 0}
+button,.btn{cursor:pointer;font-family:inherit}
+button:disabled{opacity:.45;cursor:not-allowed}
+input,select,textarea{font-family:inherit;font-size:13px;color:#fff;background:rgba(0,0,0,.28);border:1px solid var(--borda);border-radius:9px;padding:7px 9px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--a)}
+select option{background:#2a0d1c}
+textarea{resize:vertical;min-height:62px;width:100%}
+.pedido{display:flex;gap:8px;align-items:stretch}.pedido textarea{flex:1;min-height:46px;font-size:14px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.cartao{cursor:pointer}
+.grade-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.thumb{position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--borda);background:#000;cursor:pointer;aspect-ratio:3/4}
+.thumb img,.thumb video{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .rot{position:absolute;left:0;right:0;bottom:0;font-size:10.5px;padding:4px 6px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thumb.sel{outline:3px solid var(--a);outline-offset:-3px}
+.thumb .num{position:absolute;top:5px;left:5px;background:var(--a);color:#fff;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px}
+.cenas{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.cena{flex:none;width:168px;border-radius:12px;border:1px solid var(--borda);background:rgba(255,255,255,.05);padding:7px;display:flex;flex-direction:column;gap:5px;font-size:11.5px}
+.cena .im{height:96px;border-radius:8px;background:#111 center/cover no-repeat;position:relative}
+.cena .im b{position:absolute;top:4px;left:4px;background:rgba(0,0,0,.6);padding:0 6px;border-radius:5px}
+.cena select,.cena input{font-size:11.5px;padding:4px 6px;width:100%}
+.cena label{display:flex;gap:5px;align-items:center;color:var(--sub)}
+.cena .x{align-self:flex-end;background:none;border:0;color:var(--sub);font-size:12px}
+.player{width:100%;max-height:52vh;background:#000;border-radius:12px;border:1px solid var(--borda)}
+.lado{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.lado video{width:100%;max-height:46vh;background:#000;border-radius:10px}
+.barra-prog{height:8px;border-radius:5px;background:rgba(255,255,255,.08);overflow:hidden}.barra-prog i{display:block;height:100%;background:linear-gradient(90deg,var(--a),var(--a2));transition:width .3s}
+.item-fila{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.05);border:1px solid var(--borda);font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:4px 10px;border-radius:14px;font-size:11.5px;background:rgba(255,255,255,.07);border:1px solid var(--borda);cursor:pointer;user-select:none}
+.chip.on{background:color-mix(in srgb,var(--a) 35%,transparent);border-color:var(--a);color:#fff}
+.nota-sl{width:100%}
+.aviso-flutuante{position:fixed;right:18px;bottom:40px;max-width:460px;padding:10px 14px;border-radius:12px;background:rgba(20,8,14,.95);border:1px solid var(--a);font-size:13px;z-index:50;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.aviso-flutuante.erro{border-color:var(--erro)}
+.mono{white-space:pre-wrap;word-break:break-word}
+.pedido-orig{max-height:220px;overflow:auto;background:rgba(0,0,0,.3);border-radius:10px;padding:8px 10px;font-size:11.5px;line-height:1.45}
+.tl-med{position:relative;height:46px;background:rgba(0,0,0,.3);border-radius:8px;border:1px solid var(--borda);overflow:hidden}
+.tl-med .seg{position:absolute;top:0;bottom:0;border-right:1px solid rgba(255,255,255,.4);font-size:9.5px;padding:2px 3px;color:#fff;overflow:hidden;white-space:nowrap}
+.tl-med .mk{position:absolute;top:0;bottom:0;width:2px;background:var(--a2)}
+.tl-med .mp{position:absolute;bottom:0;height:10px;width:2px;background:#fff}
+.sv-grafo{width:100%;height:360px;background:rgba(0,0,0,.25);border-radius:12px;border:1px solid var(--borda)}
+.vazio{color:var(--sub);font-size:12.5px;padding:14px;text-align:center;border:1px dashed var(--borda);border-radius:12px}
+.dropzone{border:2px dashed color-mix(in srgb,var(--a) 60%,transparent);border-radius:14px;padding:24px;text-align:center;color:var(--sub);cursor:pointer}
+.dropzone.sobre{background:color-mix(in srgb,var(--a) 15%,transparent)}
+.balao{background:rgba(255,248,200,.95);color:#2b2100;border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.45}
+.balao b{color:#000}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12px}.kv span:nth-child(odd){color:var(--sub)}
+
+.status span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}
+.cena.sel{border-color:var(--a)}
+.col>*{flex-shrink:0}

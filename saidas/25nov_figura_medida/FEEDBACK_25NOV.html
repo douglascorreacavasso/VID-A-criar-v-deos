@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VID&A 25/11: figura medida, pá e rosto</title>
+<style>
+:root{--fundo:#f6f2ea;--cartao:#fffdf8;--texto:#2f2b26;--suave:#6d665d;--borda:#e2ddd2}
+@media (prefers-color-scheme:dark){:root{--fundo:#1f1d1a;--cartao:#2a2824;--texto:#ece7de;--suave:#b3ab9f;--borda:#3d3a35}}
+body{margin:0;padding:16px;background:var(--fundo);color:var(--texto);font:17px/1.5 system-ui,Segoe UI,sans-serif}
+h1{font-size:22px;margin:0 0 6px}p{margin:6px 0}.s{color:var(--suave);font-size:15px}
+.item{background:var(--cartao);border:1px solid var(--borda);border-radius:14px;padding:14px;margin:16px 0;max-width:1100px}
+.item h2{font-size:18px;margin:0 0 8px}
+.lado{display:flex;gap:10px;flex-wrap:wrap}.lado figure{margin:0;flex:1 1 180px;max-width:300px}
+video,img{width:100%;border-radius:10px;display:block}figcaption{font-size:14px;color:var(--suave);margin-top:4px}
+</style>
+</head>
+<body>
+<h1>VID&amp;A, 25/11: a pessoa no tamanho certo, a pá e o rosto</h1>
+<p class="s">Feito pelo programa VID&amp;A (fora do Nerael), montado pelo Claude. Original do PixVerse à esquerda, réplica antiga no meio, nova à direita. Nota da banca no ventilador: 0,514 (antiga) para 0,541 (nova).</p>
+
+<div class="item" data-item="ventilador">
+<h2>1. Ventilador: original x antiga x nova</h2>
+<div class="lado">
+<figure><video src="original_pixverse_leve.mp4" controls playsinline muted loop></video><figcaption>Original do PixVerse</figcaption></figure>
+<figure><video src="antiga_v2.mp4" controls playsinline muted loop></video><figcaption>Antiga (18/11): figura cortada, some atrás da pá</figcaption></figure>
+<figure><video src="nova_figura_medida_rosto.mp4" controls playsinline muted loop></video><figcaption>Nova: roupa inteira no lugar medido, pá só de madeira, rosto nos manequins lisos</figcaption></figure>
+</div>
+<p class="s">Quadros da nova: <a href="folha_nova.jpg">folha_nova.jpg</a>. Ainda sobra um pedaço de pedestal no palhaço, no chapeleiro e na Morticia.</p>
+</div>
+
+<div class="item" data-item="pessoa_medida">
+<h2>2. Onde está a pessoa em cada cena (medido no original)</h2>
+<img src="pessoa_medida_por_cena.jpg" alt="contorno amarelo da pessoa nas 5 cenas">
+<p class="s">O quarto do PixVerse não é a foto do cenário, então o programa compara as cenas entre si: o que só uma cena tem é a pessoa.</p>
+</div>
+
+<div class="item" data-item="recortes">
+<h2>3. Roupas recortadas com cabeça e chapéu, sem pedestal</h2>
+<img src="recortes_sem_pedestal.jpg" alt="cinco roupas recortadas sobre verde">
+</div>
+
+<div class="item" data-item="rosto">
+<h2>4. Rosto da @image7 nos manequins sem rosto</h2>
+<img src="rosto_nos_manequins.jpg" alt="noiva e Morticia com o rosto colado">
+<p class="s">Colagem simples, sem modelo. O PixVerse faz isso com o corpo inteiro; aqui é só o rosto.</p>
+</div>
+
+<div class="item" data-item="hibrido">
+<h2>5. Decisão: gerador híbrido</h2>
+<p>Recomendo o <b>híbrido por peça</b>: o Wan2.2 só para o corpo se mexendo (trechos de 2 s, 480p), o resto continua do grafo. Detalhes e o portão em <a href="file:///C:/Users/Douglas/Downloads/RELATORIOS_SAIDA_CLAUDE_douglas.cavasso/16NOV_vida_criar_videos/SIMULACAO_GERADOR_HIBRIDO_25NOV.md">SIMULACAO_GERADOR_HIBRIDO_25NOV.md</a>. Aprovar aqui libera baixar a versão Diffusers e o primeiro teste de 2 s.</p>
+</div>
+
+
+
+
+
+<!-- FBP-INICIO -->
+<script>window.FBP_CFG={"seletor": ".item", "etiquetas": ["figura no tamanho certo", "figura pequena", "pedestal sobrando", "rosto estranho", "pá cobre a roupa", "pá ficou boa", "parece colagem", "gostei", "pode testar o híbrido", "não usar modelo"]};</script>
+<script>
+/* SHIM DE FEEDBACK (30/11, regra do doug): vale para toda página de avaliação.
+   1) Cada gravação em localStorage da página também vai, sozinha, para o servidor local de notas (127.0.0.1:8853), que a transforma em arquivo
+      em Downloads\Feedbacks\_NOTAS. Se o servidor não estiver ligado (ou a página estiver no celular), nada acontece: continua salvando no navegador.
+      Só manda o que mudou desde o último envio.
+   2) Galerias do IMAGINE (radio "igual aprovado/reprovado" + nota/áudio): escrever nota ou gravar áudio num item "aprovado" passa o item para
+      "reprovado" na hora; e a página regrava sozinha a cada 5 s (não precisa clicar em salvar).
+   3) Origami (avaliar_origamis): o comentário passa a salvar a cada letra (antes só ao sair da caixa). */
+(function () {
+  if (window.__FBS__) return; window.__FBS__ = 1;
+  var URL = "http://127.0.0.1:8853/nota", pend = {}, ultimo = {}, t = null, pag = decodeURIComponent(location.pathname);
+  function envia() {
+    t = null; var p = pend; pend = {};
+    Object.keys(p).forEach(function (k) {
+      if (ultimo[k] === p[k]) return; ultimo[k] = p[k];
+      try { fetch(URL, { method: "POST", mode: "no-cors", body: JSON.stringify({ pagina: pag, chave: k, valor: p[k], quando: new Date().toISOString() }) }).catch(function () { delete ultimo[k]; }); } catch (x) {}
+    });
+  }
+  function agenda() { if (!t) t = setTimeout(envia, 1500); }
+  try {
+    var orig = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (k, v) {
+      orig.apply(this, arguments);
+      try { if (this === window.localStorage) { pend[k] = v; agenda(); } } catch (x) {}
+    };
+  } catch (x) {}
+  setInterval(function () { if (Object.keys(pend).length) envia(); }, 4000);
+  window.addEventListener("pagehide", envia);
+
+  // regra 2 nas galerias do IMAGINE
+  function regra(s) {
+    var ok = s && s.querySelector('input[value="igual_ok"]'), ruim = s && s.querySelector('input[value="igual_ruim"]');
+    if (!ok || !ruim || !ok.checked) return false;
+    var tx = s.querySelector("textarea.txt"), tem = (tx && tx.value.trim()) || s.querySelector("audio");
+    if (tem) { ruim.checked = true; ok.checked = false; return true; }
+    return false;
+  }
+  function todas() { Array.prototype.forEach.call(document.querySelectorAll("section[data-n]"), regra); }
+  ["input", "change"].forEach(function (ev) {
+    document.addEventListener(ev, function (e) {
+      var s = e.target && e.target.closest && e.target.closest("section[data-n]"); if (s) regra(s);
+      // 3) Origami: comentário salva a cada letra
+      if (ev === "input" && e.target && e.target.tagName === "INPUT" && (!e.target.type || e.target.type === "text") && e.target.closest && e.target.closest(".av")) e.target.dispatchEvent(new Event("change"));
+    }, true);
+  });
+  // 2) regrava sozinha a cada 5 s (só nas galerias do IMAGINE: têm juntar() e seções com radios igual_ok)
+  setInterval(function () {
+    try {
+      if (typeof window.juntar === "function" && document.querySelector('section[data-n] input[value="igual_ok"]')) { todas(); window.juntar(); }
+    } catch (x) {}
+  }, 5000);
+})();
+
+/* v2 (30/11, regra do doug): (1) SALVAMENTO AUTOMÁTICO: toda marcação, etiqueta ou nota é gravada na hora e de novo a cada 3 s, ao trocar de aba e ao fechar;
+   não existe mais "clicar em salvar" (os botões 💾/📄/📋 ficam só para tirar uma cópia). (2) Qualquer marcação (etiqueta, nota ou fala) tira o item de
+   "aprovado" e o passa para "revisar" (ou fica "reprovado" se o doug escolheu ❌); ✅ não vale em item que tem marcação.
+   FEEDBACK PADRÃO DO DOUG (v1, 22/11) — o mesmo jeito da tela de aval do CIS:
+   em cada item: ✅ aprovado / ❌ reprovado / 🟡 revisar, etiquetas, caixa de texto e 🎤 falar a nota.
+   Barra no canto: quantos já avaliados, 💾 Salvar arquivo, 📄 Salvar página com as notas, 📋 Copiar, caixa com tudo.
+   Notas: ficam no navegador (localStorage) e dentro da página salva (script#fbp-notas). A mais recente por item vence.
+   Injetado por Feedbacks\_montar\padronizar.py (não mexe no resto da página). */
+(function () {
+  if (window.__FBP__) return; window.__FBP__ = 1;
+  var CFG = window.FBP_CFG || {};
+  var ETQ = CFG.etiquetas || ["detectou errado", "faltou algo", "sobrou algo", "cor", "posição/tamanho", "texto", "efeito/animação", "som/voz", "ritmo", "borrado", "emenda", "celular quebrou"];
+  var CHAVE = "fbp:" + decodeURIComponent(location.pathname);
+  var NOME = (decodeURIComponent(location.pathname).split("/").pop() || "pagina").replace(/\.html?$/i, "");
+  var notas = {};
+  try { var e = document.getElementById("fbp-notas"); if (e) notas = JSON.parse(e.textContent || "{}") || {}; } catch (x) {}
+  try { var l = JSON.parse(localStorage.getItem(CHAVE) || "{}"); for (var k in l) if (!notas[k] || (l[k].t || 0) > (notas[k].t || 0)) notas[k] = l[k]; } catch (x) {}
+  var sujo = 0, ultimoSalvo = 0;
+  function grava() { try { localStorage.setItem(CHAVE, JSON.stringify(notas)); ultimoSalvo = Date.now(); sujo = 0; } catch (x) {} conta(); }
+  function marcaSujo() { sujo = 1; grava(); }                         // grava já, e o relógio abaixo regrava a cada 3 s enquanto houver mudança
+  setInterval(function () { if (sujo || Date.now() - ultimoSalvo > 15000) grava(); }, 3000);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) grava(); });
+  window.addEventListener('pagehide', grava); window.addEventListener('beforeunload', grava);
+
+  var css = document.createElement("style");
+  css.textContent = ".fbp{font:16px/1.4 system-ui,Segoe UI,sans-serif;color:#2f2b26;background:#fbf8f1;border:1px solid #e2ddd2;border-radius:12px;padding:10px 12px;margin:10px 0;text-align:left;clear:both;box-sizing:border-box;max-width:100%}" +
+    ".fbp b.fbp-n{font-size:15px;color:#6d665d;display:block;margin-bottom:6px;font-weight:600}" +
+    ".fbp-v,.fbp-e{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}" +
+    ".fbp button{font:inherit;font-size:15px;border:1px solid #d8d1c4;background:#fff;color:#2f2b26;border-radius:9px;padding:7px 11px;cursor:pointer;min-height:38px}" +
+    ".fbp-e button{font-size:14px;padding:5px 9px;min-height:32px;border-radius:16px}" +
+    ".fbp button.on{border-color:#4f7a8a;background:#dfeef2}.fbp button.ap.on{background:#dcefdc;border-color:#6a9a6a}.fbp button.rp.on{background:#f4dcd8;border-color:#b5655a}.fbp button.rv.on{background:#f6ecd0;border-color:#b89a4a}" +
+    ".fbp textarea{width:100%;box-sizing:border-box;min-height:64px;font:inherit;border:1px solid #d8d1c4;border-radius:9px;padding:8px;background:#fff;color:#2f2b26}" +
+    ".fbp-l{display:flex;gap:6px;align-items:center;margin-top:6px;flex-wrap:wrap}.fbp-s{font-size:13px;color:#6d665d}" +
+    "#fbp-barra{position:fixed;right:12px;bottom:12px;z-index:2147483000;font:15px system-ui,Segoe UI,sans-serif;background:#fffdf8;color:#2f2b26;border:1px solid #d8d1c4;border-radius:14px;padding:8px 10px;box-shadow:0 2px 10px rgba(0,0,0,.12);max-width:calc(100vw - 24px);box-sizing:border-box}" +
+    "#fbp-barra button{font:inherit;border:1px solid #d8d1c4;background:#fff;color:#2f2b26;border-radius:9px;padding:6px 10px;margin:2px;cursor:pointer}" +
+    "#fbp-barra textarea{display:none;width:min(520px,80vw);height:180px;margin-top:6px;font:13px monospace}" +
+    ".fbp-escuro .fbp,.fbp-escuro #fbp-barra{background:#2c2a26;color:#ece7de;border-color:#3d3a35}.fbp-escuro .fbp button,.fbp-escuro #fbp-barra button,.fbp-escuro .fbp textarea,.fbp-escuro #fbp-barra textarea{background:#23211e;color:#ece7de;border-color:#4a463f}.fbp-escuro .fbp b.fbp-n,.fbp-escuro .fbp-s{color:#b3ab9f}.fbp-escuro .fbp button.on{background:#2f4a52}.fbp-escuro .fbp button.ap.on{background:#2f4a2f}.fbp-escuro .fbp button.rp.on{background:#5a2f2a}.fbp-escuro .fbp button.rv.on{background:#5a4c26}";
+  document.head.appendChild(css);
+  function escura() { var el = document.body, c; while (el) { c = getComputedStyle(el).backgroundColor; var m = c.match(/[\d.]+/g); if (m && (m.length < 4 || +m[3] > 0.1)) { return (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) < 110; } el = el === document.body ? document.documentElement : null; } return false; }
+
+  function rotulo(card, i) {
+    var h = card.querySelector("h1,h2,h3,h4,figcaption,.titulo,.nome,b,strong");
+    var t = h && h.textContent.trim();
+    if (!t) { var m = card.querySelector("img,video,audio,source,iframe"); t = m && (m.getAttribute("alt") || (m.getAttribute("src") || "").split("/").pop()); }
+    if (t && /[\\\/]/.test(t) && t.indexOf(" ") < 0 || t && /^[A-Z]:\\/.test(t)) t = t.split(/[\\\/]/).pop();
+    var curto = function (x) { var s = x && x.textContent.replace(/\s+/g, " ").trim(); return s && s.length <= 90 ? s : ""; };
+    if (t && /^(original|c[oó]pia|r[eé]plica|antes|depois|resultado)\b/i.test(t)) {   // legenda de um lado do par: usa o título do item
+      var ant = card.previousElementSibling, tit = ant && !ant.querySelector("img,video,audio,iframe,canvas") ? curto(ant) : "";
+      if (tit) t = tit;
+    }
+    var sec = card.parentElement && card.parentElement.closest("section,article,.card,.item");
+    var hs = sec && Array.prototype.find.call(sec.querySelectorAll("h1,h2,h3"), function (x) { return !card.contains(x); });
+    if (hs && t && hs.textContent.indexOf(t) < 0 && t.indexOf(hs.textContent.trim().slice(0, 20)) < 0) t = hs.textContent.trim().slice(0, 45) + " › " + t;
+    return ((t || "").replace(/\s+/g, " ").slice(0, 90)) || ("item " + (i + 1));
+  }
+  function bloco(card, i, ta) {
+    var id = "i" + (i + 1), n = notas[id] || (notas[id] = { item: i + 1, rotulo: rotulo(card, i) });
+    n.rotulo = rotulo(card, i);
+    var d = document.createElement("div"); d.className = "fbp"; d.dataset.fbp = id;
+    d.innerHTML = '<b class="fbp-n">Feedback do nº ' + (i + 1) + ' · ' + n.rotulo.replace(/</g, "&lt;") + '</b>' +
+      (CFG.semVeredito ? '' : '<div class="fbp-v"><button class="ap" data-v="aprovado">✅ aprovado</button><button class="rp" data-v="reprovado">❌ reprovado</button><button class="rv" data-v="revisar">🟡 revisar</button></div>') +
+      (CFG.semEtiquetas ? '' : '<div class="fbp-e">' + ETQ.map(function (e) { return '<button data-e="' + e + '">' + e + '</button>'; }).join("") + '</div>');
+    var caixa = ta || document.createElement("textarea");
+    if (!ta) { caixa.placeholder = "Onde ele errou, o que faltou, o que ficou bom…"; d.appendChild(caixa); }
+    if (!ta && n.nota) caixa.value = n.nota;
+    var linha = document.createElement("div"); linha.className = "fbp-l";
+    linha.innerHTML = (CFG.semMic ? '' : '<button class="fbp-mic">🎤 falar a nota</button>') + '<span class="fbp-s"></span>';
+    d.appendChild(linha);
+    function pinta() {
+      d.querySelectorAll("[data-v]").forEach(function (b) { b.classList.toggle("on", n.veredito === b.dataset.v); });
+      d.querySelectorAll("[data-e]").forEach(function (b) { b.classList.toggle("on", (n.etiquetas || []).indexOf(b.dataset.e) >= 0); });
+      linha.querySelector(".fbp-s").textContent = n.t ? "salvo automaticamente " + new Date(n.t).toLocaleTimeString().slice(0, 8) : "";
+    }
+    function temMarca() { return (n.etiquetas || []).length > 0 || ((n.nota || "").trim().length > 0); }
+    function muda() {
+      n.t = Date.now(); n.nota = caixa.value;
+      if (!CFG.semVeredito && temMarca() && (!n.veredito || n.veredito === "aprovado")) n.veredito = "revisar";   // regra do doug 30/11
+      marcaSujo(); pinta();
+    }
+    d.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"); if (!b) return; ev.preventDefault(); ev.stopPropagation();
+      if (b.dataset.v) { n.veredito = n.veredito === b.dataset.v ? "" : b.dataset.v; muda(); }
+      else if (b.dataset.e) { var a = n.etiquetas || (n.etiquetas = []), k = a.indexOf(b.dataset.e); if (k >= 0) a.splice(k, 1); else a.push(b.dataset.e); muda(); }
+      else if (b.classList.contains("fbp-mic")) falar(caixa, b, muda, n);
+    });
+    caixa.addEventListener("input", muda);
+    if (ta) { ta.parentNode.insertBefore(d, ta); d.insertBefore(ta, linha); if (!ta.value && n.nota) ta.value = n.nota; }
+    pinta();
+    return d;
+  }
+  function falar(caixa, botao, muda, n) {
+    // 01/12: grava o ÁUDIO sempre (feedback_voz.js) e o texto chega do ditado do navegador ou, se ele falhar, do PC (Whisper local)
+    if (window.FBVoz && window.FBVoz.falarNota) { window.FBVoz.falarNota(n ? n.item : "?", n ? n.rotulo : "", caixa, botao, muda); return; }
+    var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) { alert("Este navegador não converte fala em texto. Use o microfone do teclado (no celular) ou Win+H (no Windows) dentro da caixa."); caixa.focus(); return; }
+    if (botao._r) { botao._parar = 1; botao._r.stop(); return; }
+    var android = /android/i.test(navigator.userAgent), base = caixa.value ? caixa.value.replace(/\s*$/, " ") : "";
+    function inicia() {
+      var r = new SR(); r.lang = "pt-BR"; r.interimResults = true; r.continuous = !android; botao._r = r; botao.textContent = "⏹ parar";
+      r.onresult = function (ev) { var fim = "", meio = ""; for (var j = ev.resultIndex; j < ev.results.length; j++) { if (ev.results[j].isFinal) fim += ev.results[j][0].transcript; else meio += ev.results[j][0].transcript; }
+        if (fim) base += fim.trim() + " "; caixa.value = base + meio; muda(); };
+      r.onerror = function (ev) { if (ev.error === "not-allowed") { alert("O microfone foi negado. Use o microfone do teclado ou Win+H."); botao._parar = 1; } };
+      r.onend = function () { botao._r = null; if (android && !botao._parar) return inicia(); botao._parar = 0; botao.textContent = "🎤 falar a nota"; };
+      r.start();
+    }
+    inicia();
+  }
+  function texto() {
+    var L = [], ks = Object.keys(notas).sort(function (a, b) { return (notas[a].item || 0) - (notas[b].item || 0); });
+    ks.forEach(function (k) { var n = notas[k]; if (!n.t) return;
+      L.push("nº " + n.item + " (" + n.rotulo + "): " + (n.veredito || "sem veredito") + ((n.etiquetas || []).length ? " [" + n.etiquetas.join(", ") + "]" : "") + (n.nota ? " — " + n.nota : "")); });
+    return "Feedback de " + NOME + " (" + new Date().toLocaleString() + ")\n" + (L.join("\n") || "(nada avaliado ainda)");
+  }
+  function baixa(nome, conteudo, tipo) { var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([conteudo], { type: tipo })); a.download = nome; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500); }
+  function carimbo() { return new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-"); }
+  var barra;
+  function conta() { if (!barra) return; var feitos = Object.keys(notas).filter(function (k) { return notas[k].t && (notas[k].veredito || notas[k].nota || (notas[k].etiquetas || []).length); }).length;
+    barra.querySelector(".fbp-c").textContent = "Feedback: " + feitos + " de " + document.querySelectorAll(".fbp").length; }
+  function monta() {
+    if (escura()) document.documentElement.classList.add("fbp-escuro");
+    var cards = [], usados = new Set();
+    function card(el) {
+      var c = el, best = el.parentElement || el;
+      for (var p = el.parentElement; p && p !== document.body; p = p.parentElement) {
+        var irmaos = p.parentElement ? Array.prototype.filter.call(p.parentElement.children, function (x) { return x.tagName === p.tagName && x.className === p.className; }).length : 0;
+        if (irmaos >= 2) { best = p; break; }
+      }
+      return best;
+    }
+    var tas = Array.prototype.filter.call(document.querySelectorAll("textarea"), function (t) { return !t.closest("#fbp-barra") && !t.closest(".fbp"); });
+    var midias = Array.prototype.filter.call(document.querySelectorAll("img,video,audio,iframe,canvas,model-viewer"), function (m) {
+      if (m.closest("#fbp-barra") || m.closest(".fbp")) return false;
+      if (m.tagName === "IMG") { var r = m.getBoundingClientRect(); return (m.naturalWidth || r.width) >= 60 || r.width >= 60 || !m.complete; }
+      return true; });
+    if (CFG.seletor) cards = Array.prototype.slice.call(document.querySelectorAll(CFG.seletor));
+    else {
+      (midias.length ? midias : tas).forEach(function (m) { var c = card(m); if (!usados.has(c)) { usados.add(c); cards.push(c); } });
+      cards = cards.filter(function (c) { return !cards.some(function (o) { return o !== c && c.contains(o); }); });
+      // original + resultado lado a lado = UM item (como na tela do CIS): junta 2–4 cartões irmãos quando o pai se repete
+      var pais = new Map();
+      cards.forEach(function (c) { var p = c.parentElement; if (p && p !== document.body) pais.set(p, (pais.get(p) || 0) + 1); });
+      var grupo = function (p) { return p.tagName + "." + p.className; }, porTipo = {};
+      pais.forEach(function (n, p) { if (n >= 2 && n <= 4) porTipo[grupo(p)] = (porTipo[grupo(p)] || 0) + 1; });
+      var juntar = !CFG.semJuntar && Object.keys(porTipo).some(function (k) { return porTipo[k] >= 2; });
+      if (juntar) {
+        var novos = [], vistos = new Set();
+        cards.forEach(function (c) { var p = c.parentElement, n = pais.get(p) || 0;
+          var alvo = (n >= 2 && n <= 4 && porTipo[grupo(p)] >= 2) ? p : c;
+          if (!vistos.has(alvo)) { vistos.add(alvo); novos.push(alvo); } });
+        cards = novos;
+      }
+    }
+    if (!cards.length) cards = [document.body.firstElementChild || document.body];
+    cards.forEach(function (c, i) {
+      var ta = CFG.novaCaixa ? null : c.querySelector("textarea:not(.fbp textarea)");   // novaCaixa: a página já tem textarea que NÃO é comentário (ex.: caixa de código)
+      var b = bloco(c, i, ta || null);
+      if (!ta) {
+        var disp = c.parentElement ? getComputedStyle(c.parentElement).display : "block";
+        var meuDisp = getComputedStyle(c).display;
+        // cartão de grade/fileira: o feedback vai dentro dele; bloco em coluna normal: logo depois (embaixo, como no CIS)
+        if (/flex|grid/.test(disp) && !/flex|grid/.test(meuDisp) && c.tagName !== "IMG" && c.tagName !== "VIDEO" && c.tagName !== "IFRAME") c.appendChild(b);
+        else if (/flex|grid/.test(disp) && (c.tagName === "IMG" || c.tagName === "VIDEO" || c.tagName === "IFRAME")) c.parentNode.insertBefore(b, c.nextSibling);
+        else c.parentNode.insertBefore(b, c.nextSibling);
+      }
+    });
+    barra = document.createElement("div"); barra.id = "fbp-barra";
+    barra.innerHTML = '<span class="fbp-c"></span> <button data-a="arq">💾 Salvar arquivo</button><button data-a="pag">📄 Salvar página com as notas</button><button data-a="cop">📋 Copiar</button><button data-a="ver">📝</button><button data-a="min">–</button><br><textarea readonly></textarea>';
+    document.body.appendChild(barra);
+    var cx = barra.querySelector("textarea");
+    barra.addEventListener("click", function (ev) {
+      var b = ev.target.closest("button"); if (!b) return;
+      // (07/12, doug: "marquei os pontos na foto e salvei; se não salvou os points, o arquivo ficou errado") os pontos 📍 e
+      // os comentários por voz (componente feedback_voz.js) vão JUNTO em todo arquivo salvo, com o lugar exato (foto + fx, fy)
+      var pontos = function () { try { return ((window.FBVoz && window.FBVoz.dados()) || []).map(function (c) { var o = {}; for (var k in c) if (k !== "_") o[k] = c[k]; return o; }); } catch (x) { return []; } };
+      var textoPontos = function () { var P = pontos(); if (!P.length) return ""; return "\n\nPontos marcados e comentários por voz (" + P.length + "):\n" + P.map(function (c) { var q = c.ponto || {};
+        return "- " + (c.rot || c.item || "") + (q.src ? " · " + q.src : "") + (q.fx != null ? " · ponto em " + Math.round(q.fx * 100) + "% x " + Math.round(q.fy * 100) + "%" : "") + (c.texto ? " · " + c.texto : "") + (c.audio ? " · (áudio)" : ""); }).join("\n"); };
+      if (b.dataset.a === "arq") { baixa("FEEDBACK_" + NOME + "_" + carimbo() + ".json", JSON.stringify({ pagina: decodeURIComponent(location.pathname), salvo: new Date().toISOString(), notas: notas, pontos: pontos() }, null, 1), "application/json"); baixa("FEEDBACK_" + NOME + "_" + carimbo() + ".txt", texto() + textoPontos(), "text/plain"); }
+      else if (b.dataset.a === "pag") {
+        var clone = document.documentElement.cloneNode(true);
+        clone.querySelectorAll(".fbp,#fbp-barra,.fbv-ui").forEach(function (x) { x.remove(); });   // 07/12: painel/pinos do componente de voz não viram cópia morta na página salva
+        var velho = clone.querySelector("#fbp-notas"); if (velho) velho.remove();
+        var s = document.createElement("script"); s.type = "application/json"; s.id = "fbp-notas"; s.textContent = JSON.stringify(notas).replace(/</g, "\\u003c");
+        (clone.querySelector("body") || clone).appendChild(s);
+        var velhoP = clone.querySelector("#fbp-pontos"); if (velhoP) velhoP.remove();
+        var sp = document.createElement("script"); sp.type = "application/json"; sp.id = "fbp-pontos"; sp.textContent = JSON.stringify(pontos()).replace(/</g, "\\u003c");
+        (clone.querySelector("body") || clone).appendChild(sp);
+        baixa(NOME + "_COM_NOTAS_" + carimbo() + ".html", "<!doctype html>\n" + clone.outerHTML, "text/html");
+      }
+      else if (b.dataset.a === "cop") { cx.value = texto() + textoPontos(); cx.style.display = "block"; cx.select(); var ok = false; try { ok = document.execCommand("copy"); } catch (x) {} if (navigator.clipboard) navigator.clipboard.writeText(cx.value).catch(function () {}); b.textContent = ok ? "📋 Copiado" : "📋 Copie da caixa"; }
+      else if (b.dataset.a === "ver") { cx.value = texto() + textoPontos(); cx.style.display = cx.style.display === "block" ? "none" : "block"; }
+      else if (b.dataset.a === "min") { var esc = barra.querySelectorAll("button:not([data-a=min]),textarea"); var some = b.textContent === "–"; esc.forEach(function (x) { x.style.display = some ? "none" : ""; }); cx.style.display = "none"; b.textContent = some ? "+" : "–"; }
+    });
+    conta();
+  }
+  if (document.readyState === "complete") setTimeout(monta, 300); else window.addEventListener("load", function () { setTimeout(monta, 300); });
+})();
+
+</script>
+<!-- FBP-FIM -->
+
+<!-- FBV-INICIO -->
+<script>
+/* FEEDBACK POR VOZ E POR PONTO (01/12/2026, pedido do doug) — componente ÚNICO, igual em todas as páginas de feedback.
+   1) 🎤 Falar: grava a voz dele como comentário do item (ou da página). Áudio vira arquivo; pode escrever texto também.
+   2) 📍 Marcar: liga o marcador; clicar em QUALQUER lugar (imagem, vídeo, site dentro de iframe, texto) põe um pino naquele ponto exato, com
+      🎤 gravar + caixa de texto só daquele ponto. Alt+clique também põe um pino sem ligar o modo. Pinos ficam no lugar ao recarregar/zoom/rolar.
+   3) Salva sozinho: texto 1,5 s depois de digitar; áudio ao parar. Fica no navegador (localStorage + IndexedDB) e, no PC, também em arquivos
+      pelo servidor de voz (127.0.0.1:8854 → Downloads\Feedbacks\_NOTAS\_VOZ\<página>\). Sem servidor: continua no navegador e reenvia depois.
+   4) Tocar um áudio pausa os outros (os da página também). Gravar pausa tudo que está tocando.
+   5) Celular: microfone do navegador só funciona em https ou localhost; fora disso o botão abre o GRAVADOR do celular (arquivo de áudio).
+   Nunca desliga nada da página: só acrescenta. Configuração opcional antes do script: window.FBV_CFG = {item: function(){return {id:'12', rot:'Nº 12 · nome'}}, pos:{right:10,top:'46%'}}.
+   Fonte única: Feedbacks\_montar\feedback_voz.js (injetado por injetar_voz.py entre os marcadores FBV-INICIO e FBV-FIM). */
+(function () {
+  if (window.__FBV__) return; window.__FBV__ = 1;
+  var CFG = window.FBV_CFG || {};
+  var SERV = ["http://127.0.0.1:8854"];
+  var HOST = /^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname) ? "" : location.host;
+  var PAGINA = (HOST ? HOST : "") + decodeURIComponent(location.pathname);
+  var K = "fbv:" + PAGINA;
+  var TITULO = (document.title || PAGINA.split("/").pop() || "pagina").slice(0, 120);
+  var MIC = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder && (window.isSecureContext || location.protocol === "file:"));
+  var S = { c: [] };
+  try { S = JSON.parse(localStorage.getItem(K) || "{}") || {}; } catch (x) {}
+  if (!S.c) S.c = [];
+  // 07/12: página salva com "Salvar página com as notas" traz os pontos e comentários em <script id="fbp-pontos">; ao abrir, voltam para a tela
+  function lerEmbutidos() { try { var emb = document.getElementById("fbp-pontos"); if (emb) { var lst = JSON.parse(emb.textContent || "[]") || [], tem = {}; S.c.forEach(function (c) { tem[c.id] = 1; });
+    lst.forEach(function (c) { if (c && c.id && !tem[c.id]) { c.sy = { m: c.t1, a: 1 }; c.pedeT = 0; S.c.push(c); } }); grava(); } } catch (x) {} }
+  var urlAudio = {}, modo = false, pinoAberto = null, REC = null, ultimaFalha = 0, servOk = null;
+  var UI = "fbv-ui";
+
+  /* ---------- util ---------- */
+  function $(s, r) { return (r || document).querySelector(s); }
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function uid() { return "v" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+  function agora() { return new Date().toISOString(); }
+  function emUI(n) { return !!(n && n.closest && n.closest("." + UI)); }
+  function hms(s) { s = Math.round(s || 0); return (s >= 60 ? Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2) : "0:" + ("0" + s).slice(-2)); }
+  function grava() { try { var c = S.c.map(function (k) { var q = {}; for (var p in k) if (p !== "_") q[p] = k[p]; return q; }); localStorage.setItem(K, JSON.stringify({ c: c })); } catch (x) {} }
+  var tG = null;
+  function salvarLogo() { grava(); clearTimeout(tG); tG = setTimeout(sync, 800); }
+  function agendaTexto() { clearTimeout(tG); tG = setTimeout(function () { grava(); sync(); }, 1500); }
+
+  /* ---------- itens ---------- */
+  function itemAtual() {
+    try { if (CFG.item) { var r = CFG.item(); if (r) return { id: String(r.id), rot: String(r.rot || r.id) }; } } catch (x) {}
+    return { id: "pagina", rot: TITULO };
+  }
+  var SEL_ITEM = CFG.itemSel || ((window.FBP_CFG && window.FBP_CFG.seletor) ? window.FBP_CFG.seletor + "," : "") + "[data-n],[data-num],[data-item],section,article,figure,.card,.item,.it,li,tr";   // 07/12: o item do feedback padrão (ex.: .it) vale como item do ponto
+  function rotuloDe(n) {
+    var h = n.querySelector("h1,h2,h3,h4,figcaption,.titulo,.nome,b,strong"), t = h && h.textContent.trim();
+    if (!t) { var m = n.querySelector("img,video,audio,source"); t = m && (m.getAttribute("alt") || (m.getAttribute("src") || "").split("/").pop()); }
+    return (t || n.textContent || "").replace(/\s+/g, " ").trim().slice(0, 70);
+  }
+  function itemDoNo(n) {
+    if (CFG.item) return itemAtual();
+    var c = n && n.closest && n.closest(SEL_ITEM);
+    if (!c || emUI(c) || c === document.body) return itemAtual();
+    var id = c.getAttribute("data-n") || c.getAttribute("data-num") || c.getAttribute("data-item") || c.id || "";
+    var rot = rotuloDe(c);
+    return { id: String(id || rot || "pagina").slice(0, 60), rot: (id ? "nº " + id + " · " : "") + rot };
+  }
+  function itemDoCentro() {
+    if (CFG.item) return itemAtual();
+    var n = document.elementFromPoint(innerWidth / 2, Math.min(innerHeight * 0.45, 400));
+    return itemDoNo(n);
+  }
+
+  /* ---------- ancoragem do ponto ---------- */
+  function cssPath(n) {
+    var p = [];
+    while (n && n.nodeType === 1 && n !== document.documentElement && p.length < 12) {
+      if (n.id && /^[A-Za-z][\w-]*$/.test(n.id) && document.querySelectorAll("#" + n.id).length === 1) { p.unshift("#" + n.id); break; }
+      var i = 1, s = n; while ((s = s.previousElementSibling)) if (s.tagName === n.tagName) i++;
+      p.unshift(n.tagName.toLowerCase() + ":nth-of-type(" + i + ")"); n = n.parentElement;
+    }
+    return p.join(">");
+  }
+  function ehIframe(n) { return n && n.tagName === "IFRAME"; }
+  function iframeDoc(f) { try { return f.contentDocument && f.contentDocument.documentElement ? f.contentDocument : null; } catch (x) { return null; } }
+  function escalaIframe(f) { var r = f.getBoundingClientRect(); return f.offsetWidth ? r.width / f.offsetWidth : 1; }
+  function alvoEm(x, y, deNo) {
+    var lista = document.elementsFromPoint ? document.elementsFromPoint(x, y) : [document.elementFromPoint(x, y)], n = null;
+    for (var i = 0; i < lista.length; i++) if (lista[i] && !emUI(lista[i]) && lista[i] !== document.documentElement && lista[i] !== document.body) { if (!n) n = lista[i]; if (/^(IMG|VIDEO|CANVAS|IFRAME)$/.test(lista[i].tagName)) { n = lista[i]; break; } }   // imagem/vídeo/site por baixo ganha: o ponto fica preso nela (zoom e rolagem acompanham)
+    var a = { px: Math.round(x + scrollX), py: Math.round(y + scrollY), vw: innerWidth, vh: innerHeight };
+    if (!n) return a;
+    var base = n;
+    if (ehIframe(n)) {
+      var d = iframeDoc(n), r = n.getBoundingClientRect(), k = escalaIframe(n) || 1;
+      a.sel = cssPath(n); a.fx = (x - r.left) / r.width; a.fy = (y - r.top) / r.height; a.tipo = "iframe"; a.src = (n.getAttribute("src") || "").split("?")[0];
+      if (d) {
+        var ix = (x - r.left) / k, iy = (y - r.top) / k, w = n.contentWindow, inn = d.elementFromPoint(ix, iy);
+        if (inn && inn !== d.documentElement) {
+          var ir = inn.getBoundingClientRect();
+          a.dentro = { sel: cssPath2(inn, d), fx: (ix - ir.left) / (ir.width || 1), fy: (iy - ir.top) / (ir.height || 1), dx: Math.round(ix + w.scrollX), dy: Math.round(iy + w.scrollY) };
+        } else a.dentro = { sel: "", dx: Math.round(ix + w.scrollX), dy: Math.round(iy + w.scrollY) };
+      }
+      return a;
+    }
+    var r2 = base.getBoundingClientRect();
+    a.sel = cssPath(base); a.fx = (x - r2.left) / (r2.width || 1); a.fy = (y - r2.top) / (r2.height || 1);
+    a.tipo = /^(IMG|VIDEO|CANVAS|SVG|AUDIO)$/i.test(base.tagName) ? base.tagName.toLowerCase() : "el";
+    if (a.tipo === "img") a.src = (base.getAttribute("src") || "").split("/").pop().slice(0, 120);
+    a.texto = (base.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    return a;
+  }
+  function cssPath2(n, d) {
+    var p = [];
+    while (n && n.nodeType === 1 && n !== d.documentElement && p.length < 14) {
+      if (n.id && /^[A-Za-z][\w-]*$/.test(n.id) && d.querySelectorAll("#" + n.id).length === 1) { p.unshift("#" + n.id); break; }
+      var i = 1, s = n; while ((s = s.previousElementSibling)) if (s.tagName === n.tagName) i++;
+      p.unshift(n.tagName.toLowerCase() + ":nth-of-type(" + i + ")"); n = n.parentElement;
+    }
+    return p.join(">");
+  }
+  function recorta(n, r) {   // corta o retângulo r pelos ancestrais que rolam (para o pino não aparecer fora da área visível)
+    var p = n.parentElement;
+    while (p && p !== document.body && p !== document.documentElement) {
+      var cs = getComputedStyle(p);
+      if (/(auto|scroll|hidden|clip)/.test(cs.overflow + cs.overflowX + cs.overflowY)) {
+        var q = p.getBoundingClientRect();
+        r = { left: Math.max(r.left, q.left), top: Math.max(r.top, q.top), right: Math.min(r.right, q.right), bottom: Math.min(r.bottom, q.bottom) };
+      }
+      p = p.parentElement;
+    }
+    return r;
+  }
+  function posicao(a) {   // → {x,y,vis} em coordenadas da janela
+    var x, y, n = null;
+    if (a.sel) { try { n = document.querySelector(a.sel); } catch (e) {} }
+    if (n && n.getClientRects().length) {
+      var r = n.getBoundingClientRect();
+      if (a.tipo === "iframe" && a.dentro && iframeDoc(n)) {
+        var d = iframeDoc(n), w = n.contentWindow, k = escalaIframe(n) || 1, ix, iy, inn = null;
+        if (a.dentro.sel) { try { inn = d.querySelector(a.dentro.sel); } catch (e) {} }
+        if (inn && inn.getClientRects().length) { var ir = inn.getBoundingClientRect(); ix = ir.left + a.dentro.fx * ir.width; iy = ir.top + a.dentro.fy * ir.height; }
+        else { ix = a.dentro.dx - w.scrollX; iy = a.dentro.dy - w.scrollY; }
+        x = r.left + ix * k; y = r.top + iy * k;
+      } else { x = r.left + a.fx * r.width; y = r.top + a.fy * r.height; }
+      var rr = recorta(n, { left: 0, top: 0, right: innerWidth, bottom: innerHeight });
+      return { x: x, y: y, vis: x >= rr.left - 1 && x <= rr.right + 1 && y >= rr.top - 1 && y <= rr.bottom + 1 };
+    }
+    x = a.px - scrollX; y = a.py - scrollY;
+    return { x: x, y: y, vis: x >= 0 && x <= innerWidth && y >= 0 && y <= innerHeight };
+  }
+
+  /* ---------- áudio: IndexedDB ---------- */
+  var DB = null;
+  function abreDB() {
+    return new Promise(function (ok) {
+      if (DB) return ok(DB);
+      try {
+        var q = indexedDB.open("fbv_audio", 1);
+        q.onupgradeneeded = function () { q.result.createObjectStore("a"); };
+        q.onsuccess = function () { DB = q.result; ok(DB); };
+        q.onerror = function () { ok(null); };
+      } catch (e) { ok(null); }
+    });
+  }
+  function dbPut(id, blob) { return abreDB().then(function (db) { return new Promise(function (ok) { if (!db) return ok(false); var t = db.transaction("a", "readwrite"); t.objectStore("a").put(blob, PAGINA + "|" + id); t.oncomplete = function () { ok(true); }; t.onerror = function () { ok(false); }; }); }); }
+  function dbGet(id) { return abreDB().then(function (db) { return new Promise(function (ok) { if (!db) return ok(null); var q = db.transaction("a").objectStore("a").get(PAGINA + "|" + id); q.onsuccess = function () { ok(q.result || null); }; q.onerror = function () { ok(null); }; }); }); }
+  function dbDel(id) { abreDB().then(function (db) { if (db) try { db.transaction("a", "readwrite").objectStore("a").delete(PAGINA + "|" + id); } catch (e) {} }); }
+  function urlDo(c) {
+    if (urlAudio[c.id]) return Promise.resolve(urlAudio[c.id]);
+    return dbGet(c.id).then(function (b) { if (!b) return ""; urlAudio[c.id] = URL.createObjectURL(b); return urlAudio[c.id]; });
+  }
+
+  /* ---------- servidor ---------- */
+  function post(path, corpo, tipo) {
+    var base = SERV[0];
+    return fetch(base + path, { method: "POST", headers: { "Content-Type": tipo || "application/json" }, body: corpo }).then(function (r) { servOk = r.ok; if (!r.ok) throw new Error(r.status); return r; }).catch(function (e) { servOk = false; throw e; });
+  }
+  var sincronizando = false;
+  function sync() {
+    if (sincronizando) return; sincronizando = true;
+    var fila = S.c.filter(function (c) { return !c.sy || c.sy.m !== c.t1 || (c.audio && !c.sy.a); }), p = Promise.resolve();
+    fila.forEach(function (c) {
+      p = p.then(function () {
+        var meta = {}; for (var k in c) if (k !== "_" && k !== "sy") meta[k] = c[k];
+        return post("/meta", JSON.stringify({ pagina: PAGINA, titulo: TITULO, url: location.href, c: meta })).then(function () {
+          c.sy = c.sy || {}; c.sy.m = meta.t1;
+          if (c.audio && !c.sy.a) return dbGet(c.id).then(function (b) {
+            if (!b) return;
+            return post("/audio?pagina=" + encodeURIComponent(PAGINA) + "&id=" + encodeURIComponent(c.id) + "&ext=" + encodeURIComponent(c.audio.ext || "webm"), b, b.type || "application/octet-stream").then(function () { c.sy.a = 1; });
+          });
+        });
+      });
+    });
+    p.then(function () { grava(); }, function () {}).then(function () { sincronizando = false; indicador(); });
+  }
+  setInterval(function () { if (S.c.some(function (c) { return !c.sy || c.sy.m !== c.t1 || (c.audio && !c.sy.a); })) sync(); else indicador(); }, 4000);
+  addEventListener("pagehide", function () { grava(); });
+  document.addEventListener("visibilitychange", function () { if (document.hidden) grava(); });
+
+  /* ---------- gravação ---------- */
+  function pausaTudo(menos) {
+    Array.prototype.forEach.call(document.querySelectorAll("audio,video"), function (m) { if (m !== menos && !m.paused) { try { m.pause(); } catch (e) {} } });
+    try { Array.prototype.forEach.call(document.querySelectorAll("iframe"), function (f) { var d = iframeDoc(f); if (d) Array.prototype.forEach.call(d.querySelectorAll("audio,video"), function (m) { if (m !== menos && !m.paused) try { m.pause(); } catch (e) {} }); }); } catch (e) {}
+  }
+  document.addEventListener("play", function (e) { if (e.target && /^(AUDIO|VIDEO)$/.test(e.target.tagName)) pausaTudo(e.target); }, true);
+  function mimeBom() {
+    var l = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"];
+    for (var i = 0; i < l.length; i++) { try { if (MediaRecorder.isTypeSupported(l[i])) return l[i]; } catch (e) {} }
+    return "";
+  }
+  function extDe(m) { return /mp4|aac/.test(m) ? "m4a" : /ogg/.test(m) ? "ogg" : /wav/.test(m) ? "wav" : /mpeg|mp3/.test(m) ? "mp3" : "webm"; }
+  function aviso(t) { var m = $("#fbv-msg"); if (!m) return; m.textContent = t; m.classList.add("v"); clearTimeout(aviso.t); aviso.t = setTimeout(function () { m.classList.remove("v"); }, 4000); }
+  function anexaAudio(c, blob, dur, transc) {
+    c.audio = { ext: extDe(blob.type || ""), mime: blob.type || "", dur: Math.round(dur || 0), bytes: blob.size }; c.sy = c.sy || {}; c.sy.a = 0; c.t1 = agora();
+    if (transc) c.transc = (c.transc ? c.transc + " " : "") + transc;
+    c.pedeT = 1;   // o servidor de voz (no PC) transcreve o áudio de verdade; o texto chega sozinho (ver verificaTransc)
+    if (urlAudio[c.id]) { try { URL.revokeObjectURL(urlAudio[c.id]); } catch (e) {} delete urlAudio[c.id]; }
+    est(c, "✔ áudio gravado (" + hms(dur) + ")" + (transc ? "" : " · convertendo a fala em texto…"));
+    return dbPut(c.id, blob).then(function (ok) { if (!ok) aviso("O navegador não guardou o áudio; ele só vai pro arquivo se o servidor de voz estiver ligado."); urlAudio[c.id] = URL.createObjectURL(blob); salvarLogo(); redesenha(); });
+  }
+  function est(c, t) { try { if (c && c._ && c._.status) c._.status(t); } catch (e) {} }
+  var tErr = 0;
+  function verificaTransc() {
+    S.c.forEach(function (c) {
+      if (!c.pedeT || !c.sy || !c.sy.a) return;
+      fetch(SERV[0] + "/transc?pagina=" + encodeURIComponent(PAGINA) + "&id=" + encodeURIComponent(c.id)).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j || !c.pedeT) return;
+        if (j.estado === "ok" || j.estado === "sem fala" || /^erro/.test(j.estado || "")) {
+          c.pedeT = 0; c.tsrv = j.estado;
+          if (j.estado === "ok" && j.texto) {
+            var jaTinha = !!(c.transc && c.transc.trim());
+            c.transc = j.texto; salvarLogo();
+            if (!jaTinha && c._ && c._.onTexto) c._.onTexto(j.texto);
+            est(c, "✔ texto pronto");
+          } else est(c, j.estado === "sem fala" ? "o áudio ficou salvo, mas não ouvi fala nele" : "o áudio ficou salvo; a transcrição falhou (" + j.estado + ")");
+          redesenha();
+        } else if (j.estado) est(c, "✔ áudio salvo · " + (j.estado === "na fila" ? "na fila para virar texto…" : "transformando a fala em texto no PC (pode levar até 1 min)…"));
+      }).catch(function () { if (!tErr || Date.now() - tErr > 60000) { tErr = Date.now(); est(c, "✔ áudio guardado no navegador · servidor de voz desligado (ligue 'LIGAR SERVIDOR DE NOTAS.bat' para virar texto)"); } });
+    });
+  }
+  setInterval(verificaTransc, 3000);
+  function paraGravacao() { if (REC) { try { REC.parar(); } catch (e) {} } }
+  function gravar(c, aoMudar) {
+    if (REC) { var mesma = REC.c === c; paraGravacao(); if (mesma) return; }
+    if (!MIC) {   // plano B (celular em http): abre o gravador do aparelho
+      est(c, "este navegador não deixa gravar direto aqui: abrindo o gravador do aparelho…");
+      var f = el("input"); f.type = "file"; f.accept = "audio/*"; f.setAttribute("capture", ""); f.style.display = "none"; f.className = UI; document.body.appendChild(f);
+      f.onchange = function () { var b = f.files && f.files[0]; if (b) anexaAudio(c, b, 0, ""); f.remove(); };
+      f.click(); return;
+    }
+    pausaTudo();
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function (stream) {
+      var mime = mimeBom(), mr; try { mr = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream); } catch (e) { stream.getTracks().forEach(function (t) { t.stop(); }); return aviso("Não consegui gravar: " + e.message); }
+      var partes = [], t0 = Date.now(), sr = null, trans = "";
+      mr.ondataavailable = function (e) { if (e.data && e.data.size) partes.push(e.data); };
+      var R = { c: c, t0: t0, parar: function () { try { if (mr.state !== "inactive") mr.stop(); } catch (e) {} } };
+      mr.onstop = function () {
+        stream.getTracks().forEach(function (t) { t.stop(); }); if (sr) { try { sr.onend = null; sr.stop(); } catch (e) {} }
+        clearInterval(R.tm); REC = null;
+        var blob = new Blob(partes, { type: mr.mimeType || mime || "audio/webm" }), dur = (Date.now() - t0) / 1000;
+        if (blob.size < 800) { aviso("Gravação vazia (microfone mudo?)."); redesenha(); return; }
+        anexaAudio(c, blob, dur, trans.trim());
+      };
+      var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (SR && S.transcrever !== false) {   // transcrição automática (serviço de ditado do navegador); falhou? segue só com o áudio
+        try { sr = new SR(); sr.lang = "pt-BR"; sr.continuous = true; sr.interimResults = false; sr.onresult = function (ev) { for (var i = ev.resultIndex; i < ev.results.length; i++) if (ev.results[i].isFinal) { trans += " " + ev.results[i][0].transcript; try { if (c._ && c._.onTexto) c._.onTexto(ev.results[i][0].transcript.trim()); } catch (x) {} } }; sr.onerror = function (ev) { if (ev && /not-allowed|service-not-allowed|network|audio-capture/.test(ev.error || "")) { est(c, "ditado do navegador não funcionou (" + ev.error + "); estou gravando só o áudio — o texto vem do PC depois"); try { sr.onend = null; } catch (x) {} } }; sr.onend = function () { if (REC === R) try { sr.start(); } catch (e) {} }; sr.start(); } catch (e) { sr = null; }
+      }
+      mr.start(1000); REC = R;
+      R.tm = setInterval(function () { atualizaTimer(); }, 500);
+      est(c, !SR ? "gravando o áudio (este navegador não faz ditado; o texto vem do PC depois)…" : "gravando… fale agora");
+      redesenha(); atualizaTimer();
+    }).catch(function (e) { var t = "Microfone bloqueado ou ausente (" + (e && e.name || e) + "). Clique no cadeado da barra de endereço e libere o microfone."; est(c, t); aviso(t); redesenha(); });
+  }
+  function atualizaTimer() {
+    var ts = document.querySelectorAll(".fbv-timer"); var s = REC ? (Date.now() - REC.t0) / 1000 : 0; Array.prototype.forEach.call(ts, function (t) { t.textContent = "⏺ " + hms(s); });
+    S.c.forEach(function (c) { if (c._ && c._.botao) c._.botao.textContent = (REC && REC.c === c) ? "⏹ parar e salvar ⏺ " + hms(s) : c._.rotulo; });
+  }
+  // usado pelo "🎤 falar a nota" das páginas padrão (feedback_padrao.js): grava o áudio SEMPRE e põe o texto na caixa quando chega
+  function falarNota(id, rot, caixa, botao, aoMudar) {
+    if (REC && REC.c && REC.c._ && REC.c._.botao === botao) { paraGravacao(); return; }
+    var c = novo("nota", { id: String(id), rot: String(rot || id) }, null), linha = botao.parentNode && botao.parentNode.querySelector(".fbp-s");
+    c._ = { botao: botao, rotulo: botao.getAttribute("data-r") || botao.textContent, status: function (t) { if (linha) linha.textContent = t; },
+      onTexto: function (t) { if (!t) return; caixa.value = (caixa.value.replace(/\s*$/, "") + " " + t).trim(); if (aoMudar) aoMudar(); } };
+    botao.setAttribute("data-r", c._.rotulo);
+    gravar(c);
+  }
+
+  /* ---------- comentários ---------- */
+  function novo(tipo, item, ponto) { var c = { id: uid(), tipo: tipo, item: item.id, rot: item.rot, texto: "", audio: null, ponto: ponto || null, t0: agora(), t1: agora() }; S.c.push(c); salvarLogo(); return c; }
+  function apagar(c) {
+    if (!confirm("Apagar este comentário" + (c.audio ? " e o áudio dele" : "") + "?")) return;
+    if (REC && REC.c === c) paraGravacao();
+    S.c = S.c.filter(function (k) { return k !== c; }); dbDel(c.id); grava();
+    post("/apagar", JSON.stringify({ pagina: PAGINA, id: c.id })).catch(function () { try { var q = JSON.parse(localStorage.getItem(K + ":apagar") || "[]"); q.push(c.id); localStorage.setItem(K + ":apagar", JSON.stringify(q)); } catch (e) {} });
+    if (pinoAberto === c) fechaPino(); redesenha();
+  }
+  function doItem(it) { return S.c.filter(function (c) { return CFG.item ? c.item === it.id : true; }); }
+  function pinos() { var it = itemAtual(); return doItem(it).filter(function (c) { return c.ponto; }); }
+  function gerais(it) { return S.c.filter(function (c) { return !c.ponto && (CFG.item ? c.item === it.id : true); }); }
+
+  /* ---------- interface ---------- */
+  var css = el("style"); css.className = UI;
+  css.textContent =
+    ".fbv-ui,.fbv-ui *{box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}" +
+    "#fbv-panel{position:fixed;z-index:2147483600;width:96px;background:#17133f;color:#f2efff;border:1px solid #8b5cff;border-radius:14px;padding:6px;box-shadow:0 6px 22px #0009;display:flex;flex-direction:column;gap:5px;font-size:13px;user-select:none;touch-action:none}" +
+    "#fbv-panel .gr{height:12px;cursor:grab;text-align:center;line-height:8px;color:#a9a5d6;font-size:14px;letter-spacing:2px}" +
+    "#fbv-panel button{font:inherit;font-size:13px;border:1px solid #4a3fa8;background:#2a2470;color:#fff;border-radius:9px;min-height:36px;padding:3px 6px;cursor:pointer;line-height:1.15}" +
+    "#fbv-panel button:hover{border-color:#b48aff}#fbv-panel button.on{background:#c43b4b;border-color:#ff9aa2}#fbv-panel button.mk.on{background:#3b8f5f;border-color:#7fe3a8}" +
+    "#fbv-panel .st{font-size:10.5px;text-align:center;color:#a9a5d6;line-height:1.2}#fbv-panel .st.ok{color:#7fe3a8}#fbv-panel .st.no{color:#f0b43c}" +
+    "#fbv-panel .timer{font-size:12px;text-align:center;color:#ff9aa2;font-weight:700}" +
+    "#fbv-lista{position:fixed;z-index:2147483590;width:min(360px,92vw);max-height:70vh;overflow:auto;background:#17133f;color:#f2efff;border:1px solid #8b5cff;border-radius:12px;padding:8px;box-shadow:0 8px 28px #000a;font-size:13px}" +
+    "#fbv-lista h4{margin:2px 0 6px;font-size:13px;color:#d9ccff}#fbv-lista .it{border-top:1px solid #2c2860;padding:7px 0}#fbv-lista .rt{color:#a9a5d6;font-size:11.5px;margin-bottom:3px}" +
+    ".fbv-pop{position:fixed;z-index:2147483595;width:min(300px,94vw);background:#17133f;color:#f2efff;border:1px solid #8b5cff;border-radius:12px;padding:9px;box-shadow:0 8px 28px #000b;font-size:13px}" +
+    ".fbv-pop h5,#fbv-lista h5{margin:0 0 6px;font-size:12.5px;color:#d9ccff;font-weight:600;display:flex;gap:6px;align-items:center}" +
+    ".fbv-ui button.b{font:inherit;font-size:13px;border:1px solid #4a3fa8;background:#2a2470;color:#fff;border-radius:8px;min-height:32px;padding:2px 9px;cursor:pointer}.fbv-ui button.b:hover{border-color:#b48aff}.fbv-ui button.b.on{background:#c43b4b;border-color:#ff9aa2}" +
+    ".fbv-ui textarea{width:100%;min-height:58px;margin-top:6px;background:#0f0c2c;color:#f2efff;border:1px solid #3d3785;border-radius:8px;padding:6px 8px;font:13px/1.35 'Segoe UI',system-ui,sans-serif;resize:vertical}" +
+    ".fbv-ui audio{width:100%;height:34px;margin-top:6px;display:block}" +
+    ".fbv-ui .lin{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.fbv-ui .sp{flex:1}.fbv-ui .sm{font-size:11px;color:#a9a5d6}.fbv-timer{color:#ff9aa2;font-weight:700;font-size:12.5px}" +
+    ".fbv-ui .tr{margin-top:5px;font-size:11.5px;color:#b9b5e3;border-left:3px solid #4a3fa8;padding-left:7px}" +
+    "#fbv-pins{position:fixed;inset:0;z-index:2147483500;pointer-events:none}" +
+    ".fbv-pin{position:fixed;transform:translate(-50%,-100%);pointer-events:auto;cursor:pointer;filter:drop-shadow(0 2px 3px #0009)}" +
+    ".fbv-pin b{display:block;min-width:24px;height:24px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#8b5cff;border:2px solid #fff}" +
+    ".fbv-pin b span{display:block;transform:rotate(45deg);text-align:center;line-height:20px;font-size:12px;font-weight:700;color:#fff}" +
+    ".fbv-pin.au b{background:#e6505a}.fbv-pin.sel b{outline:3px solid #f0b43c}" +
+    ".fbv-cap{position:fixed;z-index:2147483300;cursor:crosshair;background:#8b5cff12;outline:2px dashed #8b5cff;outline-offset:-2px}" +
+    "#fbv-msg{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:2147483640;background:#17133f;color:#fff;border:1px solid #8b5cff;padding:8px 14px;border-radius:10px;opacity:0;transition:.3s;pointer-events:none;font-size:13px;max-width:92vw}#fbv-msg.v{opacity:1}" +
+    "body.fbv-marcando,body.fbv-marcando *{cursor:crosshair!important}body.fbv-marcando .fbv-ui,body.fbv-marcando .fbv-ui *{cursor:auto!important}body.fbv-marcando .fbv-ui button{cursor:pointer!important}" +
+    "@media (max-width:640px){.fbv-pop{left:2vw!important;right:2vw!important;top:auto!important;bottom:6px;width:auto}}";
+  (document.head || document.documentElement).appendChild(css);
+
+  var painel = el("div", UI); painel.id = "fbv-panel"; painel.className = UI;
+  var pos = CFG.pos || {}; painel.style.right = (pos.right != null ? pos.right : 10) + (typeof (pos.right != null ? pos.right : 10) === "number" ? "px" : ""); painel.style.top = pos.top != null ? (typeof pos.top === "number" ? pos.top + "px" : pos.top) : "46%";
+  try { var pp = JSON.parse(localStorage.getItem("fbv:pos") || "null"); if (pp && pp.l != null) { painel.style.left = Math.min(pp.l, innerWidth - 100) + "px"; painel.style.top = Math.min(pp.t, innerHeight - 60) + "px"; painel.style.right = "auto"; } } catch (e) {}
+  painel.innerHTML = '<div class="gr" title="arraste para mover">⋮⋮⋮</div>' +
+    '<button id="fbv-b-voz" title="Grava a sua voz como comentário deste item (ou da página). Clique de novo para parar.">🎤 Falar</button>' +
+    '<button id="fbv-b-pino" class="mk" title="Liga o marcador: clique em QUALQUER ponto da página e ali nasce um pino para você falar e escrever sobre aquele ponto. (Alt+clique também marca.) Esc desliga.">📍 Marcar</button>' +
+    '<button id="fbv-b-lista" title="Seus comentários por voz e por ponto">💬 <span id="fbv-n">0</span></button>' +
+    '<div class="timer fbv-timer" style="display:none"></div><div class="st" id="fbv-st">salvo só aqui</div>';
+  var pinsBox = el("div", UI); pinsBox.id = "fbv-pins"; pinsBox.className = UI;
+  var msg = el("div", UI); msg.id = "fbv-msg"; msg.className = UI;
+  function monta() {
+    if (!document.body) return setTimeout(monta, 50);
+    lerEmbutidos();
+    document.body.appendChild(pinsBox); document.body.appendChild(painel); document.body.appendChild(msg);
+    ["keydown", "keyup", "keypress"].forEach(function (ev) { [painel, pinsBox].forEach(function (n) { n.addEventListener(ev, function (e) { if (e.key !== "Escape") e.stopPropagation(); }); }); });
+    $("#fbv-b-voz").onclick = function () { falaGeral(); };
+    $("#fbv-b-pino").onclick = function () { ligaModo(!modo); };
+    $("#fbv-b-lista").onclick = function () { listaAberta ? fechaLista() : abreLista(); };
+    arrastar(); redesenha();
+  }
+  function arrastar() {
+    var g = painel.querySelector(".gr"), dx = 0, dy = 0, mov = false;
+    g.addEventListener("pointerdown", function (e) { var r = painel.getBoundingClientRect(); dx = e.clientX - r.left; dy = e.clientY - r.top; mov = true; g.setPointerCapture(e.pointerId); e.preventDefault(); });
+    g.addEventListener("pointermove", function (e) { if (!mov) return; painel.style.left = Math.max(0, Math.min(innerWidth - 96, e.clientX - dx)) + "px"; painel.style.top = Math.max(0, Math.min(innerHeight - 60, e.clientY - dy)) + "px"; painel.style.right = "auto"; });
+    g.addEventListener("pointerup", function () { if (!mov) return; mov = false; try { var r = painel.getBoundingClientRect(); localStorage.setItem("fbv:pos", JSON.stringify({ l: r.left, t: r.top })); } catch (e) {} });
+  }
+  function indicador() {
+    var s = $("#fbv-st"); if (!s) return;
+    var pend = S.c.filter(function (c) { return !c.sy || c.sy.m !== c.t1 || (c.audio && !c.sy.a); }).length;
+    if (!S.c.length) { s.className = "st"; s.textContent = servOk === false ? "servidor de voz desligado" : "pronto"; return; }
+    if (servOk === false || pend) { s.className = "st no"; s.textContent = pend ? "no navegador (" + pend + " a enviar)" : "só no navegador"; }
+    else { s.className = "st ok"; s.textContent = "✔ salvo em arquivo"; }
+  }
+
+  /* modo marcar */
+  var caps = [];
+  function limpaCaps() { caps.forEach(function (c) { c.remove(); }); caps = []; }
+  function atualizaCaps() {
+    limpaCaps(); if (!modo) return;
+    Array.prototype.forEach.call(document.querySelectorAll("iframe"), function (f) {
+      if (emUI(f)) return; var r = f.getBoundingClientRect(); if (r.width < 10 || r.height < 10) return;
+      var c = el("div", "fbv-cap " + UI); c.style.cssText = "left:" + r.left + "px;top:" + r.top + "px;width:" + r.width + "px;height:" + r.height + "px";
+      c.addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); poePino(e.clientX, e.clientY); }, true);
+      c.addEventListener("wheel", function (e) { try { f.contentWindow.scrollBy(e.deltaX, e.deltaY); e.preventDefault(); } catch (x) {} }, { passive: false });
+      document.body.appendChild(c); caps.push(c);
+    });
+  }
+  var BLOQ = ["pointerdown", "pointerup", "mousedown", "mouseup", "touchstart", "touchend", "dblclick", "auxclick", "contextmenu"];
+  function bloqueia(e) { if (!modo || emUI(e.target)) return; if (e.type === "contextmenu") return; e.stopPropagation(); if (e.type !== "touchstart" && e.type !== "pointerdown" && e.cancelable) e.preventDefault(); }
+  function clicou(e) {
+    if (emUI(e.target)) return;
+    if (modo || e.altKey) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); poePino(e.clientX, e.clientY); }
+  }
+  BLOQ.forEach(function (ev) { document.addEventListener(ev, bloqueia, true); });
+  document.addEventListener("click", clicou, true);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (modo) ligaModo(false); else if (pinoAberto) fechaPino(); } }, true);
+  function ligaModo(on) {
+    modo = on; document.body.classList.toggle("fbv-marcando", on); var b = $("#fbv-b-pino"); if (b) { b.classList.toggle("on", on); b.innerHTML = on ? "📍 Marcando…<br><small>Esc sai</small>" : "📍 Marcar"; }
+    atualizaCaps(); if (on) { aviso("Clique no ponto exato da página sobre o qual quer falar. Esc ou 📍 de novo desliga."); fechaLista(); }
+  }
+  function anexaIframes() {
+    Array.prototype.forEach.call(document.querySelectorAll("iframe"), function (f) {
+      if (f.__fbv || emUI(f)) return; f.__fbv = 1;
+      var liga = function () { try { var d = iframeDoc(f); if (!d || d.__fbv) return; d.__fbv = 1; d.addEventListener("click", function (e) { if (e.altKey) { e.preventDefault(); e.stopPropagation(); var r = f.getBoundingClientRect(), k = escalaIframe(f) || 1; poePino(r.left + e.clientX * k, r.top + e.clientY * k); } }, true); d.addEventListener("play", function (e) { if (e.target && /^(AUDIO|VIDEO)$/.test(e.target.tagName)) pausaTudo(e.target); }, true); } catch (x) {} };
+      f.addEventListener("load", liga); liga();
+    });
+  }
+  function poePino(x, y) {
+    var a = alvoEm(x, y), n = null; try { n = a.sel && a.tipo !== "iframe" ? document.querySelector(a.sel) : null; } catch (e) {}
+    var it = CFG.item ? itemAtual() : itemDoNo(n || document.elementFromPoint(x, y));
+    var c = novo("ponto", it, a); c.n = (S.c.filter(function (k) { return k.ponto && k.item === it.id; }).length);
+    redesenha(); abrePino(c); if (modo) ligaModo(false);
+  }
+
+  /* pinos */
+  function desenhaPinos() {
+    var lista = pinos(), vistos = {};
+    lista.forEach(function (c, i) {
+      vistos[c.id] = 1; var p = posicao(c.ponto), n = pinsBox.querySelector('[data-id="' + c.id + '"]');
+      if (!n) { n = el("div", "fbv-pin " + UI, "<b><span></span></b>"); n.dataset.id = c.id; n.addEventListener("click", function (e) { e.stopPropagation(); abrePino(c); }); pinsBox.appendChild(n); }
+      n.firstChild.firstChild.textContent = i + 1; n.classList.toggle("au", !!c.audio); n.classList.toggle("sel", pinoAberto === c);
+      n.style.display = p.vis ? "" : "none"; n.style.left = p.x + "px"; n.style.top = p.y + "px";
+    });
+    Array.prototype.forEach.call(pinsBox.querySelectorAll(".fbv-pin"), function (n) { if (!vistos[n.dataset.id]) n.remove(); });
+    if (pinoAberto && popEl) posicionaPop();
+  }
+  var popEl = null;
+  function fechaPino() { if (popEl) { popEl.remove(); popEl = null; } pinoAberto = null; desenhaPinos(); }
+  function abrePino(c) {
+    fechaPino(); fechaLista(); pinoAberto = c;
+    popEl = el("div", "fbv-pop " + UI);
+    var num = pinos().indexOf(c) + 1;
+    popEl.innerHTML = '<h5>📍 Ponto ' + num + ' <span class="sm">· ' + esc((c.rot || "").slice(0, 40)) + '</span><span class="sp"></span><button class="b" data-a="x" title="fechar">✕</button></h5>' +
+      '<div class="lin"><button class="b" data-a="g">🎤 Gravar</button><span class="fbv-timer"></span><span class="sp"></span><button class="b" data-a="d" title="apagar este ponto">🗑</button></div><div data-z="au"></div>' +
+      '<textarea placeholder="Escreva aqui o que está nesse ponto… (salva sozinho)"></textarea><div class="tr" data-z="tr" style="display:none"></div><div class="sm" data-z="st" style="margin-top:4px"></div>';
+    popEl.addEventListener("click", function (e) { e.stopPropagation(); });
+    ["keydown", "keyup", "keypress"].forEach(function (ev) { popEl.addEventListener(ev, function (e) { if (e.key !== "Escape") e.stopPropagation(); }); });
+    document.body.appendChild(popEl);
+    var ta = $("textarea", popEl); ta.value = c.texto || "";
+    ta.addEventListener("input", function () { c.texto = ta.value; c.t1 = agora(); estado(popEl, "digitando…"); agendaTexto(); setTimeout(function () { estado(popEl, "✔ salvo " + new Date().toLocaleTimeString().slice(0, 8)); }, 1700); });
+    popEl.addEventListener("click", function (e) { var b = e.target.closest("button[data-a]"); if (!b) return; var a = b.dataset.a; if (a === "x") fechaPino(); else if (a === "g") gravar(c); else if (a === "d") apagar(c); });
+    posicionaPop(); preenchePop(); desenhaPinos();
+    if (!c.texto && !c.audio) setTimeout(function () { try { ta.focus(); } catch (e) {} }, 60);
+  }
+  function estado(r, t) { var s = $('[data-z="st"]', r); if (s) s.textContent = t; }
+  function preenchePop() {
+    if (!popEl || !pinoAberto) return; var c = pinoAberto, z = $('[data-z="au"]', popEl), gb = $('[data-a="g"]', popEl);
+    var gravandoEste = REC && REC.c === c; gb.classList.toggle("on", !!gravandoEste); gb.textContent = gravandoEste ? "⏹ Parar" : (c.audio ? "🎤 Gravar de novo" : "🎤 Gravar");
+    if (!z.__id || z.__id !== c.id + ":" + (c.audio ? c.audio.bytes : 0)) {
+      z.__id = c.id + ":" + (c.audio ? c.audio.bytes : 0); z.innerHTML = "";
+      if (c.audio) urlDo(c).then(function (u) { if (!u || !z.isConnected) return; var a = el("audio"); a.controls = true; a.src = u; z.appendChild(a); });
+    }
+    var tr = $('[data-z="tr"]', popEl); if (c.transc) { tr.style.display = ""; tr.textContent = "transcrição automática: " + c.transc; } else tr.style.display = "none";
+  }
+  function posicionaPop() {
+    if (!popEl || !pinoAberto) return; var p = posicao(pinoAberto.ponto), w = popEl.offsetWidth || 300, h = popEl.offsetHeight || 220;
+    var x = Math.max(6, Math.min(innerWidth - w - 6, p.x + 14)), y = Math.max(6, Math.min(innerHeight - h - 6, p.y - 20));
+    popEl.style.left = x + "px"; popEl.style.top = y + "px";
+  }
+
+  /* 🎤 geral */
+  function falaGeral() {
+    if (REC) { paraGravacao(); return; }
+    var it = CFG.item ? itemAtual() : itemDoCentro(), c = novo("geral", it, null);
+    gravar(c);
+  }
+
+  /* lista */
+  var listaEl = null, listaAberta = false;
+  function fechaLista() { if (listaEl) { listaEl.remove(); listaEl = null; } listaAberta = false; }
+  function abreLista() {
+    fechaPino(); fechaLista(); listaAberta = true; listaEl = el("div", UI); listaEl.id = "fbv-lista"; listaEl.className = UI; document.body.appendChild(listaEl);
+    ["keydown", "keyup", "keypress"].forEach(function (ev) { listaEl.addEventListener(ev, function (e) { if (e.key !== "Escape") e.stopPropagation(); }); });
+    desenhaLista();
+    var r = painel.getBoundingClientRect(); listaEl.style.top = Math.max(6, Math.min(innerHeight - 200, r.top)) + "px"; var w = Math.min(360, innerWidth * 0.92);
+    listaEl.style.left = Math.max(6, r.left - w - 8 > 6 ? r.left - w - 8 : Math.min(innerWidth - w - 6, r.right + 8)) + "px";
+  }
+  function desenhaLista() {
+    if (!listaEl) return; var it = itemAtual(), todos = CFG.item ? S.c.filter(function (c) { return c.item === it.id; }) : S.c;
+    var foco = listaEl.contains(document.activeElement) && document.activeElement.tagName === "TEXTAREA"; if (foco) return;
+    var assin = todos.map(function (c) { return c.id + (c.audio ? c.audio.bytes : 0) + (REC && REC.c === c ? "R" : "") + (c.transc || "").length; }).join("|") + "|" + it.id;
+    if (listaEl.__a === assin) return; listaEl.__a = assin;
+    listaEl.innerHTML = '<h4>💬 Seus comentários' + (CFG.item ? ' deste item (' + esc(it.rot) + ')' : ' desta página') + ' · ' + todos.length + '</h4>' + (todos.length ? "" : '<div class="sm">Nada ainda. Use 🎤 Falar ou 📍 Marcar.</div>') +
+      '<div class="lin" style="margin:4px 0 6px"><label class="sm"><input type="checkbox" id="fbv-tr"' + (S.transcrever === false ? "" : " checked") + '> transcrever o que eu falar em texto (ditado do navegador)</label></div>';
+    todos.forEach(function (c, i) {
+      var d = el("div", "it"); var np = c.ponto ? pinos().indexOf(c) + 1 : 0;
+      d.innerHTML = '<div class="rt">' + (c.ponto ? "📍 ponto " + (np || "") : "🎤 comentário") + " · " + esc((c.rot || "").slice(0, 36)) + " · " + new Date(c.t0).toLocaleString().slice(0, 17) + '</div>' +
+        '<div class="lin"><button class="b" data-a="g">' + (REC && REC.c === c ? '⏹ Parar <span class="fbv-timer"></span>' : (c.audio ? "🎤 de novo" : "🎤 Gravar")) + '</button>' + (c.ponto ? '<button class="b" data-a="v">ver ponto</button>' : '') + '<span class="sp"></span><button class="b" data-a="d">🗑</button></div><div data-z="au"></div><textarea placeholder="texto (salva sozinho)"></textarea>' + (c.transc ? '<div class="tr">transcrição automática: ' + esc(c.transc) + '</div>' : "");
+      $("textarea", d).value = c.texto || ""; var ta = $("textarea", d);
+      ta.addEventListener("input", function () { c.texto = ta.value; c.t1 = agora(); agendaTexto(); });
+      d.addEventListener("click", function (e) { var b = e.target.closest("button[data-a]"); if (!b) return; var a = b.dataset.a; if (a === "g") gravar(c); else if (a === "d") apagar(c); else if (a === "v") { fechaLista(); abrePino(c); } });
+      if (c.audio) urlDo(c).then(function (u) { var z = $('[data-z="au"]', d); if (u && z) { var au = el("audio"); au.controls = true; au.src = u; z.appendChild(au); } });
+      listaEl.appendChild(d);
+    });
+    var rod = el("div", "lin"); rod.style.marginTop = "8px"; rod.innerHTML = '<button class="b" data-a="e" title="baixa um arquivo com todos os comentários e áudios (plano B, vale no celular)">⬇ Baixar tudo</button><span class="sp"></span><button class="b" data-a="f">fechar</button>';
+    rod.addEventListener("click", function (e) { var b = e.target.closest("button[data-a]"); if (!b) return; if (b.dataset.a === "f") fechaLista(); else exportar(); }); listaEl.appendChild(rod);
+    var ck = $("#fbv-tr", listaEl); if (ck) ck.onchange = function () { S.transcrever = ck.checked; try { var q = JSON.parse(localStorage.getItem(K) || "{}"); q.transcrever = ck.checked; localStorage.setItem(K, JSON.stringify(q)); } catch (e) {} };
+  }
+  function exportar() {
+    var out = { pagina: PAGINA, titulo: TITULO, quando: agora(), comentarios: [] }, p = Promise.resolve();
+    S.c.forEach(function (c) {
+      var o = {}; for (var k in c) if (k !== "_") o[k] = c[k]; out.comentarios.push(o);
+      if (c.audio) p = p.then(function () { return dbGet(c.id).then(function (b) { if (!b) return; return new Promise(function (ok) { var r = new FileReader(); r.onload = function () { o.audio_base64 = String(r.result).split(",")[1]; ok(); }; r.readAsDataURL(b); }); }); });
+    });
+    p.then(function () {
+      var b = new Blob([JSON.stringify(out)], { type: "application/json" }), a = el("a"); a.href = URL.createObjectURL(b); a.download = "comentarios_voz_" + (TITULO.replace(/[^\w.-]+/g, "_").slice(0, 40)) + "_" + new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-") + ".json";
+      document.body.appendChild(a); a.click(); a.remove(); aviso("Arquivo baixado na pasta Downloads.");
+    });
+  }
+
+  /* redesenho geral */
+  var ultimoItem = "";
+  function redesenha() {
+    var n = $("#fbv-n"); if (n) n.textContent = CFG.item ? doItem(itemAtual()).length : S.c.length;
+    var b = $("#fbv-b-voz"); if (b) { b.classList.toggle("on", !!REC); b.innerHTML = REC ? "⏹ Parar" : "🎤 Falar"; }
+    var t = painel.querySelector(".timer"); if (t) { t.style.display = REC ? "" : "none"; t.className = "timer fbv-timer"; }
+    if (listaEl) { listaEl.__a = ""; desenhaLista(); } preenchePop(); desenhaPinos(); indicador(); atualizaTimer();
+  }
+  function tique() {
+    var it = itemAtual(); if (it.id !== ultimoItem) { ultimoItem = it.id; if (pinoAberto && CFG.item) fechaPino(); redesenha(); }
+    else { desenhaPinos(); }
+    if (modo) atualizaCaps(); anexaIframes();
+  }
+  setInterval(tique, 350);
+  addEventListener("scroll", function () { desenhaPinos(); if (modo) atualizaCaps(); }, true);
+  addEventListener("resize", function () { desenhaPinos(); if (modo) atualizaCaps(); });
+  // apagados que não chegaram ao servidor
+  setInterval(function () { try { var q = JSON.parse(localStorage.getItem(K + ":apagar") || "[]"); if (!q.length) return; var id = q[0]; post("/apagar", JSON.stringify({ pagina: PAGINA, id: id })).then(function () { q.shift(); localStorage.setItem(K + ":apagar", JSON.stringify(q)); }, function () {}); } catch (e) {} }, 7000);
+  window.FBVoz = { dados: function () { return S.c; }, pagina: PAGINA, sync: sync, marcar: ligaModo, falarNota: falarNota };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", monta); else monta();
+  setTimeout(sync, 1500);
+})();
+
+</script>
+<!-- FBV-FIM -->
+</body>
+</html>

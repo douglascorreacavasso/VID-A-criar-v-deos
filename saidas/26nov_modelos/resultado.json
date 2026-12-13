@@ -1,0 +1,332 @@
+{
+ "itens": {
+  "crianca": {
+   "numero": 2,
+   "pedido": "uma criança correndo",
+   "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0002_modelo_crianca_26nov_2054.mp4",
+   "minutos": 7.4,
+   "episodio_gep": "vida:ep_a3ada60c128d491f",
+   "decisao": {
+    "caminho": "modelo",
+    "estado": {
+     "fonte_modelo_wan22_ti2v_5b": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     },
+     "fonte_grafo_vida": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     }
+    },
+    "motivo": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+   },
+   "prompt_en": "Create a video of a young child running, with clear and continuous motion. The setting should be a sun-drenched park with lush green grass. Utilize warm, natural light. Employ a dynamic, slightly low-angle camera perspective to capture the child's energetic movement and joyful expression, emphasizing a sense of freedom and playfulness.",
+   "motor": {
+    "inicio": "2026-11-26 20:54:58",
+    "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+    "texto": "placa_em_grupos",
+    "texto_s": 105.4,
+    "transformer": "gguf_q8_0",
+    "carregar_s": 3.2,
+    "gerar_s": 305.7,
+    "total_s": 414.9,
+    "s_por_passo": 10.19,
+    "quadros": 49,
+    "vram_pico_gb": 11.6,
+    "placa": "NVIDIA GeForce RTX 3060",
+    "fim": "2026-11-26 21:01:53",
+    "regulagens": {
+     "modo": "t2v",
+     "largura": 832,
+     "altura": 480,
+     "quadros": 49,
+     "passos": 30,
+     "guia": 5.0,
+     "semente": 42,
+     "fps": 24
+    }
+   },
+   "pose": {
+    "quadros_com_pessoa": 25,
+    "quadros_medidos": 25,
+    "pessoas_media": 1.0,
+    "vel_pulsos": 0.8171,
+    "vel_tornozelos": 0.1899,
+    "vel_quadril": 0.5557,
+    "passada_hz": 1.92,
+    "passada_amplitude": 0.0465,
+    "quadril_sobe_desce": 0.2702,
+    "deslocamento_horizontal": -0.2877,
+    "confianca_media": 0.724
+   },
+   "movimento": {
+    "quadros": 49,
+    "fps": 24.0,
+    "movimento_medio": 1.3935,
+    "movimento_pico": 3.9311,
+    "area_que_mexe": 0.5913,
+    "centro_sobre_borda": 1.579,
+    "direcao_graus": 158.6,
+    "oscilacao_hz": 1.0,
+    "oscilacao_forca": 0.132,
+    "constancia": 0.444
+   },
+   "sombra": null,
+   "imagem": null
+  },
+  "girassol": {
+   "numero": 3,
+   "pedido": "um girassol balançando ao vento",
+   "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0003_modelo_girassol_26nov_2102.mp4",
+   "minutos": 7.3,
+   "episodio_gep": "vida:ep_8ba849d8ce694ea0",
+   "decisao": {
+    "caminho": "modelo",
+    "estado": {
+     "fonte_modelo_wan22_ti2v_5b": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     },
+     "fonte_grafo_vida": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     }
+    },
+    "motivo": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+   },
+   "prompt_en": "Create a video of a sunflower gracefully swaying in the wind. The motion should be clear and continuous, showcasing the flower’s movement. Set the scene in a sunny field with golden hour lighting. Utilize a cinematic camera angle, focusing on the sunflower’s vibrant details and capturing the gentle, flowing effect of the wind.",
+   "motor": {
+    "inicio": "2026-11-26 21:02:19",
+    "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+    "texto": "placa_em_grupos",
+    "texto_s": 105.6,
+    "transformer": "gguf_q8_0",
+    "carregar_s": 3.3,
+    "gerar_s": 305.9,
+    "total_s": 415.5,
+    "s_por_passo": 10.2,
+    "quadros": 49,
+    "vram_pico_gb": 11.6,
+    "placa": "NVIDIA GeForce RTX 3060",
+    "fim": "2026-11-26 21:09:14",
+    "regulagens": {
+     "modo": "t2v",
+     "largura": 832,
+     "altura": 480,
+     "quadros": 49,
+     "passos": 30,
+     "guia": 5.0,
+     "semente": 42,
+     "fps": 24
+    }
+   },
+   "pose": {
+    "quadros_com_pessoa": 0,
+    "quadros_medidos": 25,
+    "pessoas_media": 0.0
+   },
+   "movimento": {
+    "quadros": 49,
+    "fps": 24.0,
+    "movimento_medio": 0.6868,
+    "movimento_pico": 2.1956,
+    "area_que_mexe": 0.4235,
+    "centro_sobre_borda": 1.491,
+    "direcao_graus": 60.5,
+    "oscilacao_hz": 0.5,
+    "oscilacao_forca": 0.192,
+    "constancia": 0.375
+   },
+   "sombra": null,
+   "imagem": null
+  },
+  "foto": {
+   "numero": 4,
+   "pedido": "a mulher desta foto ganha vida: sorri, vira o rosto devagar para o lado e o casaco de pele mexe de leve",
+   "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0004_modelo_foto_26nov_2109.mp4",
+   "minutos": 7.4,
+   "episodio_gep": "vida:ep_f2145662d30949f6",
+   "decisao": {
+    "caminho": "modelo",
+    "estado": {
+     "fonte_modelo_wan22_ti2v_5b": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     },
+     "fonte_grafo_vida": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     }
+    },
+    "motivo": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+   },
+   "prompt_en": "Create a video depicting a woman from a provided photograph brought to life. She should exhibit clear, continuous motion: initially smiling, then slowly turning her head to the side while her fur coat gently moves. The setting should be undefined, with soft, diffused lighting. Utilize a cinematic camera perspective for a smooth, captivating visual effect.",
+   "motor": {
+    "inicio": "2026-11-26 21:09:37",
+    "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+    "texto": "placa_em_grupos",
+    "texto_s": 105.3,
+    "transformer": "gguf_q8_0",
+    "carregar_s": 3.4,
+    "gerar_s": 306.0,
+    "total_s": 415.2,
+    "s_por_passo": 10.2,
+    "quadros": 49,
+    "vram_pico_gb": 11.6,
+    "placa": "NVIDIA GeForce RTX 3060",
+    "fim": "2026-11-26 21:16:32",
+    "regulagens": {
+     "modo": "i2v",
+     "largura": 480,
+     "altura": 832,
+     "quadros": 49,
+     "passos": 30,
+     "guia": 5.0,
+     "semente": 42,
+     "fps": 24
+    }
+   },
+   "pose": {
+    "quadros_com_pessoa": 25,
+    "quadros_medidos": 25,
+    "pessoas_media": 1.0,
+    "vel_pulsos": 0.0168,
+    "vel_tornozelos": 0.2185,
+    "vel_quadril": 0.0231,
+    "passada_hz": 0.48,
+    "passada_amplitude": 0.1914,
+    "quadril_sobe_desce": 0.0054,
+    "deslocamento_horizontal": -0.0115,
+    "confianca_media": 0.718
+   },
+   "movimento": {
+    "quadros": 49,
+    "fps": 24.0,
+    "movimento_medio": 0.05,
+    "movimento_pico": 0.1181,
+    "area_que_mexe": 0.0049,
+    "centro_sobre_borda": 3.562,
+    "direcao_graus": 168.2,
+    "oscilacao_hz": 12.0,
+    "oscilacao_forca": 0.11,
+    "constancia": 0.561
+   },
+   "sombra": {
+    "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0004_modelo_foto_26nov_2109_grafo_tenta.mp4",
+    "movimento": {
+     "quadros": 49,
+     "fps": 24.0,
+     "movimento_medio": 0.0433,
+     "movimento_pico": 0.0715,
+     "area_que_mexe": 0.0004,
+     "centro_sobre_borda": 1.214,
+     "direcao_graus": 89.2,
+     "oscilacao_hz": 0.5,
+     "oscilacao_forca": 0.53,
+     "constancia": 0.641
+    },
+    "semelhanca": 0.52,
+    "episodio_gep": "vida:ep_1409972728ec49dd"
+   },
+   "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png"
+  },
+  "foto2": {
+   "numero": 5,
+   "pedido": "o manequim ganha vida e vira uma mulher de verdade: ela dá um passo à frente, levanta a mão direita, vira o corpo devagar e o casaco de pele balança",
+   "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0005_modelo_foto2_27nov_0257.mp4",
+   "minutos": 9.8,
+   "episodio_gep": "vida:ep_d6c6f7041c0d4ba3",
+   "decisao": {
+    "caminho": "modelo",
+    "estado": {
+     "fonte_modelo_wan22_ti2v_5b": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     },
+     "fonte_grafo_vida": {
+      "feitos": 0,
+      "com_nota": 0,
+      "nota_media": null
+     }
+    },
+    "motivo": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+   },
+   "prompt_en": "Create a video depicting a mannequin transforming into a real woman. The subject should move with clear, continuous motion: she takes a step forward, raises her right hand, and slowly turns her body, with the fur coat gently swaying. Set the scene in a luxurious, dimly lit boutique. Utilize a cinematic camera angle for a captivating visual.",
+   "motor": {
+    "inicio": "2026-11-27 02:59:00",
+    "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+    "texto": "placa_em_grupos",
+    "texto_s": 119.0,
+    "transformer": "gguf_q8_0",
+    "carregar_s": 52.3,
+    "gerar_s": 311.8,
+    "total_s": 486.3,
+    "s_por_passo": 10.39,
+    "quadros": 49,
+    "vram_pico_gb": 11.6,
+    "placa": "NVIDIA GeForce RTX 3060",
+    "fim": "2026-11-27 03:07:06",
+    "regulagens": {
+     "modo": "i2v",
+     "largura": 480,
+     "altura": 832,
+     "quadros": 49,
+     "passos": 30,
+     "guia": 6.0,
+     "semente": 42,
+     "fps": 24
+    }
+   },
+   "pose": {
+    "quadros_com_pessoa": 25,
+    "quadros_medidos": 25,
+    "pessoas_media": 1.0,
+    "vel_pulsos": 0.0772,
+    "vel_tornozelos": 0.404,
+    "vel_quadril": 0.1023,
+    "passada_hz": 0.96,
+    "passada_amplitude": 0.1564,
+    "quadril_sobe_desce": 0.0636,
+    "deslocamento_horizontal": -0.1089,
+    "confianca_media": 0.624
+   },
+   "movimento": {
+    "quadros": 49,
+    "fps": 24.0,
+    "movimento_medio": 0.283,
+    "movimento_pico": 0.9117,
+    "area_que_mexe": 0.1785,
+    "centro_sobre_borda": 4.029,
+    "direcao_graus": -103.2,
+    "oscilacao_hz": 1.0,
+    "oscilacao_forca": 0.096,
+    "constancia": 0.277
+   },
+   "sombra": {
+    "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0005_modelo_foto2_27nov_0257_grafo_tenta.mp4",
+    "movimento": {
+     "quadros": 49,
+     "fps": 24.0,
+     "movimento_medio": 0.0503,
+     "movimento_pico": 0.0826,
+     "area_que_mexe": 0.001,
+     "centro_sobre_borda": 1.194,
+     "direcao_graus": 87.3,
+     "oscilacao_hz": 0.5,
+     "oscilacao_forca": 0.564,
+     "constancia": 0.611
+    },
+    "semelhanca": 0.382,
+    "episodio_gep": "vida:ep_2612181d94a24032"
+   },
+   "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png"
+  }
+ }
+}

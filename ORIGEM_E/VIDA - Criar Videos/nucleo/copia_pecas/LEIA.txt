@@ -1,0 +1,1 @@
+Cópias de reserva feitas pelo Claude em 16/11/2026. Fontes: FORJA\MAPA_RECONEXAO\MESA_OCIOSA\GITHUB_V1\programas4.py, FORJA\CONTRATO_GRAFO_PROGRAMAS\gep.py, EXTRA NOVOS ITENS\MCR_META_V3\MCR_META_V3_FUNCIONAL\mcrmeta. Só são usadas se a fonte original sumir.

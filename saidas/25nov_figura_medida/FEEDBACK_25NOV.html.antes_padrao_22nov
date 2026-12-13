@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VID&A 25/11: figura medida, pá e rosto</title>
+<style>
+:root{--fundo:#f6f2ea;--cartao:#fffdf8;--texto:#2f2b26;--suave:#6d665d;--borda:#e2ddd2}
+@media (prefers-color-scheme:dark){:root{--fundo:#1f1d1a;--cartao:#2a2824;--texto:#ece7de;--suave:#b3ab9f;--borda:#3d3a35}}
+body{margin:0;padding:16px;background:var(--fundo);color:var(--texto);font:17px/1.5 system-ui,Segoe UI,sans-serif}
+h1{font-size:22px;margin:0 0 6px}p{margin:6px 0}.s{color:var(--suave);font-size:15px}
+.item{background:var(--cartao);border:1px solid var(--borda);border-radius:14px;padding:14px;margin:16px 0;max-width:1100px}
+.item h2{font-size:18px;margin:0 0 8px}
+.lado{display:flex;gap:10px;flex-wrap:wrap}.lado figure{margin:0;flex:1 1 180px;max-width:300px}
+video,img{width:100%;border-radius:10px;display:block}figcaption{font-size:14px;color:var(--suave);margin-top:4px}
+</style>
+</head>
+<body>
+<h1>VID&amp;A, 25/11: a pessoa no tamanho certo, a pá e o rosto</h1>
+<p class="s">Feito pelo programa VID&amp;A (fora do Nerael), montado pelo Claude. Original do PixVerse à esquerda, réplica antiga no meio, nova à direita. Nota da banca no ventilador: 0,514 (antiga) para 0,541 (nova).</p>
+
+<div class="item" data-item="ventilador">
+<h2>1. Ventilador: original x antiga x nova</h2>
+<div class="lado">
+<figure><video src="original_pixverse_leve.mp4" controls playsinline muted loop></video><figcaption>Original do PixVerse</figcaption></figure>
+<figure><video src="antiga_v2.mp4" controls playsinline muted loop></video><figcaption>Antiga (18/11): figura cortada, some atrás da pá</figcaption></figure>
+<figure><video src="nova_figura_medida_rosto.mp4" controls playsinline muted loop></video><figcaption>Nova: roupa inteira no lugar medido, pá só de madeira, rosto nos manequins lisos</figcaption></figure>
+</div>
+<p class="s">Quadros da nova: <a href="folha_nova.jpg">folha_nova.jpg</a>. Ainda sobra um pedaço de pedestal no palhaço, no chapeleiro e na Morticia.</p>
+</div>
+
+<div class="item" data-item="pessoa_medida">
+<h2>2. Onde está a pessoa em cada cena (medido no original)</h2>
+<img src="pessoa_medida_por_cena.jpg" alt="contorno amarelo da pessoa nas 5 cenas">
+<p class="s">O quarto do PixVerse não é a foto do cenário, então o programa compara as cenas entre si: o que só uma cena tem é a pessoa.</p>
+</div>
+
+<div class="item" data-item="recortes">
+<h2>3. Roupas recortadas com cabeça e chapéu, sem pedestal</h2>
+<img src="recortes_sem_pedestal.jpg" alt="cinco roupas recortadas sobre verde">
+</div>
+
+<div class="item" data-item="rosto">
+<h2>4. Rosto da @image7 nos manequins sem rosto</h2>
+<img src="rosto_nos_manequins.jpg" alt="noiva e Morticia com o rosto colado">
+<p class="s">Colagem simples, sem modelo. O PixVerse faz isso com o corpo inteiro; aqui é só o rosto.</p>
+</div>
+
+<div class="item" data-item="hibrido">
+<h2>5. Decisão: gerador híbrido</h2>
+<p>Recomendo o <b>híbrido por peça</b>: o Wan2.2 só para o corpo se mexendo (trechos de 2 s, 480p), o resto continua do grafo. Detalhes e o portão em <a href="file:///C:/Users/Douglas/Downloads/RELATORIOS_SAIDA_CLAUDE_douglas.cavasso/16NOV_vida_criar_videos/SIMULACAO_GERADOR_HIBRIDO_25NOV.md">SIMULACAO_GERADOR_HIBRIDO_25NOV.md</a>. Aprovar aqui libera baixar a versão Diffusers e o primeiro teste de 2 s.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,1430 @@
+{
+ "quando": "16/11/2026 21:43",
+ "teto_ram": "3 GB (paginacao.limitar)",
+ "total": 200,
+ "passaram": 199,
+ "por_grupo": {
+  "B": [
+   19,
+   19
+  ],
+  "A": [
+   80,
+   80
+  ],
+  "C": [
+   40,
+   40
+  ],
+  "D": [
+   29,
+   30
+  ],
+  "E": [
+   31,
+   31
+  ]
+ },
+ "casos": [
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: 1x1",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.66
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: faixa 4000x40",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.25
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: faixa 40x3000",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.25
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: cinza 1 canal",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.58
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: com transparência",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.43
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: gigante 5000x3000",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.74
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: acento e espaço no nome",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 78.91
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: preta",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: branca",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem esquisita: webp",
+   "passou": true,
+   "detalhe": "1.00s",
+   "segundos": 0.38
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem corrompida recusada com mensagem clara",
+   "passou": true,
+   "detalhe": "não consegui ler a imagem corrompida.png",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "B",
+   "cenario": "imagem vazia recusada com mensagem clara",
+   "passou": true,
+   "detalhe": "a imagem vazia.jpg está vazia (0 bytes)",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "B",
+   "cenario": "cenário 1x1 com figura normal",
+   "passou": true,
+   "detalhe": "1.0",
+   "segundos": 0.63
+  },
+  {
+   "grupo": "B",
+   "cenario": "cenário gigante com figura",
+   "passou": true,
+   "detalhe": "1.0",
+   "segundos": 0.99
+  },
+  {
+   "grupo": "B",
+   "cenario": "figura preta (sem separação) sobre cenário",
+   "passou": true,
+   "detalhe": "1.0",
+   "segundos": 0.38
+  },
+  {
+   "grupo": "B",
+   "cenario": "sem foto nenhuma (fundos de cor)",
+   "passou": true,
+   "detalhe": "2.0",
+   "segundos": 0.26
+  },
+  {
+   "grupo": "B",
+   "cenario": "mesma foto 30 vezes (cache de cenas)",
+   "passou": true,
+   "detalhe": "6.0",
+   "segundos": 1.06
+  },
+  {
+   "grupo": "B",
+   "cenario": "música inexistente ignorada",
+   "passou": true,
+   "detalhe": "{'saida': 'C:\\\\Users\\\\Douglas\\\\AppData\\\\Local\\\\Temp\\\\vida_estresse\\\\saidas\\\\semmus.mp4', 'largura': 128, 'altura': 128, 'fps': 10, 'duracao_s': 0.5, 'quadros': 5, 'cenas': 1, 'placa_de_video': False, 'som': False, 'segundos': 0.05, 'qualidade': 'previa'}",
+   "segundos": 0.07
+  },
+  {
+   "grupo": "B",
+   "cenario": "processador forçado (VIDA_GPU=0) e depois placa: mesmo vídeo",
+   "passou": true,
+   "detalhe": "processador 0.08 s; placa=True 0.5 s",
+   "segundos": 0.64
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 01 (1 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "1.37s esperado 1.38s, som False/False, 228x128, placa=True",
+   "segundos": 0.36
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 02 (1 cenas, 228x128, 8 qps)",
+   "passou": true,
+   "detalhe": "0.27s esperado 0.27s, som True/True, 228x128, placa=True",
+   "segundos": 0.3
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 03 (3 cenas, 160x160, 12 qps)",
+   "passou": true,
+   "detalhe": "3.04s esperado 3.04s, som True/True, 160x160, placa=True",
+   "segundos": 0.48
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 04 (4 cenas, 160x288, 15 qps)",
+   "passou": true,
+   "detalhe": "5.00s esperado 4.97s, som True/True, 160x288, placa=True",
+   "segundos": 76.84
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 05 (2 cenas, 120x480, 15 qps)",
+   "passou": true,
+   "detalhe": "2.13s esperado 2.11s, som True/True, 120x480, placa=False",
+   "segundos": 0.67
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 06 (6 cenas, 120x480, 8 qps)",
+   "passou": true,
+   "detalhe": "5.88s esperado 5.82s, som True/True, 120x480, placa=False",
+   "segundos": 1.25
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 07 (1 cenas, 228x128, 15 qps)",
+   "passou": true,
+   "detalhe": "1.53s esperado 1.52s, som False/False, 228x128, placa=False",
+   "segundos": 0.09
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 08 (2 cenas, 120x480, 15 qps)",
+   "passou": true,
+   "detalhe": "1.27s esperado 1.24s, som True/True, 120x480, placa=False",
+   "segundos": 0.28
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 09 (1 cenas, 300x200, 8 qps)",
+   "passou": true,
+   "detalhe": "1.12s esperado 1.07s, som True/True, 300x200, placa=False",
+   "segundos": 0.19
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 10 (5 cenas, 160x160, 30 qps)",
+   "passou": true,
+   "detalhe": "5.00s esperado 5.00s, som True/True, 160x160, placa=False",
+   "segundos": 2.8
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 11 (5 cenas, 228x128, 8 qps)",
+   "passou": true,
+   "detalhe": "4.78s esperado 4.78s, som True/True, 228x128, placa=False",
+   "segundos": 0.97
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 12 (6 cenas, 128x228, 15 qps)",
+   "passou": true,
+   "detalhe": "7.48s esperado 7.48s, som True/True, 128x228, placa=False",
+   "segundos": 1.55
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 13 (6 cenas, 160x160, 30 qps)",
+   "passou": true,
+   "detalhe": "5.01s esperado 5.01s, som True/True, 160x160, placa=False",
+   "segundos": 79.89
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 14 (4 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "3.67s esperado 3.66s, som False/False, 228x128, placa=False",
+   "segundos": 0.62
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 15 (4 cenas, 160x160, 8 qps)",
+   "passou": true,
+   "detalhe": "6.01s esperado 6.01s, som True/True, 160x160, placa=False",
+   "segundos": 3.93
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 16 (5 cenas, 228x128, 24 qps)",
+   "passou": true,
+   "detalhe": "6.13s esperado 6.13s, som True/True, 228x128, placa=False",
+   "segundos": 0.76
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 17 (4 cenas, 228x128, 15 qps)",
+   "passou": true,
+   "detalhe": "2.53s esperado 2.53s, som True/True, 228x128, placa=False",
+   "segundos": 0.34
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 18 (1 cenas, 160x160, 30 qps)",
+   "passou": true,
+   "detalhe": "0.93s esperado 0.93s, som True/True, 160x160, placa=False",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 19 (5 cenas, 128x228, 8 qps)",
+   "passou": true,
+   "detalhe": "7.12s esperado 7.08s, som True/True, 128x228, placa=False",
+   "segundos": 78.4
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 20 (6 cenas, 300x200, 30 qps)",
+   "passou": true,
+   "detalhe": "5.15s esperado 5.15s, som True/True, 300x200, placa=False",
+   "segundos": 1.74
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 21 (2 cenas, 300x200, 15 qps)",
+   "passou": true,
+   "detalhe": "2.20s esperado 2.18s, som True/True, 300x200, placa=False",
+   "segundos": 0.26
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 22 (2 cenas, 300x200, 15 qps)",
+   "passou": true,
+   "detalhe": "2.47s esperado 2.45s, som True/True, 300x200, placa=False",
+   "segundos": 0.48
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 23 (1 cenas, 228x128, 24 qps)",
+   "passou": true,
+   "detalhe": "1.72s esperado 1.72s, som True/True, 228x128, placa=False",
+   "segundos": 0.17
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 24 (3 cenas, 160x288, 30 qps)",
+   "passou": true,
+   "detalhe": "3.60s esperado 3.59s, som True/True, 160x288, placa=False",
+   "segundos": 1.55
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 25 (4 cenas, 228x128, 12 qps)",
+   "passou": true,
+   "detalhe": "5.58s esperado 5.61s, som False/False, 228x128, placa=False",
+   "segundos": 1.54
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 26 (4 cenas, 128x228, 30 qps)",
+   "passou": true,
+   "detalhe": "3.90s esperado 3.89s, som True/True, 128x228, placa=False",
+   "segundos": 1.35
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 27 (2 cenas, 120x480, 12 qps)",
+   "passou": true,
+   "detalhe": "1.70s esperado 1.70s, som True/True, 120x480, placa=False",
+   "segundos": 0.18
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 28 (1 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "0.50s esperado 0.49s, som True/True, 228x128, placa=False",
+   "segundos": 0.14
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 29 (2 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "1.43s esperado 1.43s, som True/True, 228x128, placa=False",
+   "segundos": 0.28
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 30 (2 cenas, 160x160, 12 qps)",
+   "passou": true,
+   "detalhe": "1.68s esperado 1.68s, som True/True, 160x160, placa=False",
+   "segundos": 0.27
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 31 (6 cenas, 128x228, 30 qps)",
+   "passou": true,
+   "detalhe": "5.37s esperado 5.38s, som False/False, 128x228, placa=False",
+   "segundos": 2.29
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 32 (5 cenas, 160x288, 12 qps)",
+   "passou": true,
+   "detalhe": "4.75s esperado 4.73s, som True/True, 160x288, placa=False",
+   "segundos": 1.23
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 33 (4 cenas, 300x200, 8 qps)",
+   "passou": true,
+   "detalhe": "4.92s esperado 4.92s, som True/True, 300x200, placa=False",
+   "segundos": 1.31
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 34 (2 cenas, 160x288, 12 qps)",
+   "passou": true,
+   "detalhe": "1.78s esperado 1.78s, som True/True, 160x288, placa=False",
+   "segundos": 0.55
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 35 (6 cenas, 160x160, 30 qps)",
+   "passou": true,
+   "detalhe": "6.18s esperado 6.18s, som True/True, 160x160, placa=False",
+   "segundos": 80.78
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 36 (1 cenas, 228x128, 24 qps)",
+   "passou": true,
+   "detalhe": "1.54s esperado 1.55s, som False/False, 228x128, placa=False",
+   "segundos": 0.1
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 37 (3 cenas, 120x480, 30 qps)",
+   "passou": true,
+   "detalhe": "2.00s esperado 2.00s, som True/True, 120x480, placa=False",
+   "segundos": 0.63
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 38 (3 cenas, 160x160, 15 qps)",
+   "passou": true,
+   "detalhe": "2.47s esperado 2.46s, som True/True, 160x160, placa=False",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 39 (3 cenas, 160x160, 24 qps)",
+   "passou": true,
+   "detalhe": "3.88s esperado 3.86s, som True/True, 160x160, placa=False",
+   "segundos": 0.86
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 40 (6 cenas, 300x200, 24 qps)",
+   "passou": true,
+   "detalhe": "6.17s esperado 6.15s, som True/True, 300x200, placa=False",
+   "segundos": 1.1
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 41 (2 cenas, 160x288, 15 qps)",
+   "passou": true,
+   "detalhe": "3.27s esperado 3.25s, som True/True, 160x288, placa=False",
+   "segundos": 0.6
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 42 (2 cenas, 120x480, 24 qps)",
+   "passou": true,
+   "detalhe": "2.38s esperado 2.37s, som True/True, 120x480, placa=False",
+   "segundos": 0.86
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 43 (2 cenas, 128x228, 15 qps)",
+   "passou": true,
+   "detalhe": "2.27s esperado 2.25s, som True/True, 128x228, placa=False",
+   "segundos": 0.59
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 44 (1 cenas, 300x200, 12 qps)",
+   "passou": true,
+   "detalhe": "0.42s esperado 0.41s, som True/True, 300x200, placa=False",
+   "segundos": 0.14
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 45 (6 cenas, 128x228, 30 qps)",
+   "passou": true,
+   "detalhe": "6.27s esperado 6.25s, som True/True, 128x228, placa=False",
+   "segundos": 1.08
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 46 (6 cenas, 160x160, 24 qps)",
+   "passou": true,
+   "detalhe": "4.54s esperado 4.53s, som True/True, 160x160, placa=False",
+   "segundos": 1.59
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 47 (5 cenas, 300x200, 24 qps)",
+   "passou": true,
+   "detalhe": "4.38s esperado 4.36s, som True/True, 300x200, placa=False",
+   "segundos": 0.7
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 48 (3 cenas, 300x200, 15 qps)",
+   "passou": true,
+   "detalhe": "2.53s esperado 2.53s, som True/True, 300x200, placa=False",
+   "segundos": 0.85
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 49 (3 cenas, 128x228, 12 qps)",
+   "passou": true,
+   "detalhe": "4.00s esperado 3.97s, som True/True, 128x228, placa=False",
+   "segundos": 1.04
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 50 (6 cenas, 160x160, 24 qps)",
+   "passou": true,
+   "detalhe": "8.17s esperado 8.16s, som True/True, 160x160, placa=False",
+   "segundos": 2.9
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 51 (3 cenas, 128x228, 8 qps)",
+   "passou": true,
+   "detalhe": "3.16s esperado 3.16s, som True/True, 128x228, placa=False",
+   "segundos": 0.55
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 52 (6 cenas, 300x200, 30 qps)",
+   "passou": true,
+   "detalhe": "8.13s esperado 8.13s, som True/True, 300x200, placa=False",
+   "segundos": 3.87
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 53 (5 cenas, 228x128, 24 qps)",
+   "passou": true,
+   "detalhe": "4.10s esperado 4.10s, som True/True, 228x128, placa=False",
+   "segundos": 1.47
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 54 (2 cenas, 160x288, 24 qps)",
+   "passou": true,
+   "detalhe": "2.47s esperado 2.47s, som True/True, 160x288, placa=False",
+   "segundos": 2.58
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 55 (1 cenas, 228x128, 12 qps)",
+   "passou": true,
+   "detalhe": "1.34s esperado 1.34s, som True/True, 228x128, placa=False",
+   "segundos": 0.26
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 56 (6 cenas, 160x288, 12 qps)",
+   "passou": true,
+   "detalhe": "5.50s esperado 5.50s, som True/True, 160x288, placa=False",
+   "segundos": 73.52
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 57 (6 cenas, 228x128, 8 qps)",
+   "passou": true,
+   "detalhe": "4.12s esperado 4.12s, som True/True, 228x128, placa=False",
+   "segundos": 2.14
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 58 (4 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "5.77s esperado 5.77s, som True/True, 228x128, placa=False",
+   "segundos": 1.75
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 59 (1 cenas, 120x480, 8 qps)",
+   "passou": true,
+   "detalhe": "1.54s esperado 1.54s, som True/True, 120x480, placa=False",
+   "segundos": 0.37
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 60 (3 cenas, 160x288, 24 qps)",
+   "passou": true,
+   "detalhe": "3.88s esperado 3.86s, som True/True, 160x288, placa=False",
+   "segundos": 0.48
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 61 (6 cenas, 300x200, 12 qps)",
+   "passou": true,
+   "detalhe": "6.17s esperado 6.18s, som False/False, 300x200, placa=False",
+   "segundos": 1.85
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 62 (2 cenas, 160x288, 30 qps)",
+   "passou": true,
+   "detalhe": "1.77s esperado 1.76s, som True/True, 160x288, placa=False",
+   "segundos": 0.7
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 63 (5 cenas, 120x480, 8 qps)",
+   "passou": true,
+   "detalhe": "5.62s esperado 5.59s, som True/True, 120x480, placa=False",
+   "segundos": 1.25
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 64 (3 cenas, 228x128, 24 qps)",
+   "passou": true,
+   "detalhe": "4.67s esperado 4.65s, som True/True, 228x128, placa=False",
+   "segundos": 1.14
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 65 (1 cenas, 160x160, 24 qps)",
+   "passou": true,
+   "detalhe": "0.47s esperado 0.47s, som True/True, 160x160, placa=False",
+   "segundos": 0.15
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 66 (1 cenas, 160x288, 12 qps)",
+   "passou": true,
+   "detalhe": "0.86s esperado 0.86s, som True/True, 160x288, placa=False",
+   "segundos": 0.32
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 67 (5 cenas, 228x128, 8 qps)",
+   "passou": true,
+   "detalhe": "5.90s esperado 5.90s, som True/True, 228x128, placa=False",
+   "segundos": 0.61
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 68 (3 cenas, 160x160, 15 qps)",
+   "passou": true,
+   "detalhe": "4.20s esperado 4.17s, som True/True, 160x160, placa=False",
+   "segundos": 1.62
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 69 (3 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "5.48s esperado 5.48s, som True/True, 228x128, placa=False",
+   "segundos": 1.66
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 70 (1 cenas, 128x228, 8 qps)",
+   "passou": true,
+   "detalhe": "1.40s esperado 1.40s, som True/True, 128x228, placa=False",
+   "segundos": 0.19
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 71 (6 cenas, 120x480, 15 qps)",
+   "passou": true,
+   "detalhe": "7.13s esperado 7.10s, som False/False, 120x480, placa=False",
+   "segundos": 1.18
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 72 (3 cenas, 228x128, 30 qps)",
+   "passou": true,
+   "detalhe": "2.84s esperado 2.84s, som True/True, 228x128, placa=False",
+   "segundos": 0.49
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 73 (2 cenas, 300x200, 24 qps)",
+   "passou": true,
+   "detalhe": "2.29s esperado 2.29s, som True/True, 300x200, placa=False",
+   "segundos": 0.56
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 74 (2 cenas, 228x128, 12 qps)",
+   "passou": true,
+   "detalhe": "1.42s esperado 1.39s, som True/True, 228x128, placa=False",
+   "segundos": 0.77
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 75 (2 cenas, 228x128, 8 qps)",
+   "passou": true,
+   "detalhe": "3.25s esperado 3.25s, som True/True, 228x128, placa=False",
+   "segundos": 0.61
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 76 (4 cenas, 128x228, 24 qps)",
+   "passou": true,
+   "detalhe": "4.17s esperado 4.16s, som True/True, 128x228, placa=False",
+   "segundos": 0.77
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 77 (4 cenas, 300x200, 30 qps)",
+   "passou": true,
+   "detalhe": "3.78s esperado 3.78s, som True/True, 300x200, placa=False",
+   "segundos": 1.8
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 78 (1 cenas, 160x160, 15 qps)",
+   "passou": true,
+   "detalhe": "1.47s esperado 1.44s, som False/False, 160x160, placa=False",
+   "segundos": 0.28
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 79 (1 cenas, 120x480, 8 qps)",
+   "passou": true,
+   "detalhe": "1.27s esperado 1.27s, som True/True, 120x480, placa=False",
+   "segundos": 0.72
+  },
+  {
+   "grupo": "A",
+   "cenario": "plano sorteado 80 (1 cenas, 160x160, 24 qps)",
+   "passou": true,
+   "detalhe": "1.54s esperado 1.54s, som True/True, 160x160, placa=False",
+   "segundos": 0.29
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 01: '15 segundos vertical com zoom lento e di'",
+   "passou": true,
+   "detalhe": "3 cenas 15.0s · Formato: proporcao 9:16, duracao_s 15. Câmera: aproximar. Transições: dissolver.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 02: 'vídeo horizontal 16:9 de 30s, câmera na '",
+   "passou": true,
+   "detalhe": "2 cenas 30.0s · Formato: proporcao 16:9, duracao_s 30. Câmera: câmera na mão.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 03: '0–5s: @image1 entra; 5–10s: @image2 com '",
+   "passou": true,
+   "detalhe": "3 cenas 15.0s · Formato: duracao_s 15. Referências: @image1 = referência; @image2 = referência. ",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 04: '00:00–00:03｜启动 00:03–00:07｜加速 镜头推近 @图片1 '",
+   "passou": true,
+   "detalhe": "2 cenas 7.0s · Formato: duracao_s 7. Referências: @audio1 = música; @image1 = referência. Linha",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 05: '【第1段｜14.24秒｜@图片1 + @音频1】【第2段｜15.28秒】'",
+   "passou": true,
+   "detalhe": "2 cenas 29.5s · Formato: duracao_s 30. Referências: @audio1 = música; @image1 = referência. Linh",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 06: 'Use @image3 as the room. @image1 provide'",
+   "passou": true,
+   "detalhe": "2 cenas 6.0s · Referências: @image1 = roupa/estilo; @image3 = cenário. Câmera: vista de cima.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 07: ''",
+   "passou": true,
+   "detalhe": "1 cenas 3.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 08: '   '",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 09: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.04
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 10: '🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 11: '0-0s 5-3s 99999-100000s'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 12: '1–2s 2–3s 3–4s 1–2s 2–3s 3–4s 1–2s 2–3s '",
+   "passou": true,
+   "detalhe": "120 cenas 120.0s · Formato: duracao_s 4. Linha do tempo em 600 trechos: 1–2s | 2–3s | 3–4s | 1–2s |",
+   "segundos": 0.04
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 13: '<script>alert(1)</script>'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 14: 'texto \"Promoção de hoje\" e \"Só amanhã\" t'",
+   "passou": true,
+   "detalhe": "2 cenas 6.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 15: 'preto e branco com vinheta e granulado, '",
+   "passou": true,
+   "detalhe": "2 cenas 6.0s · Formato: proporcao 9:16, fps 24.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 16: 'NO camera movement. Never change the fac'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Câmera: câmera parada. Transições: transformação. 3 proibições (ex.: NO camera m",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 17: '1080p 4k 2k 720p 480p 9:16 16:9 1:1'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Formato: proporcao 9:16, resolucao 1080p.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 18: 'gira em volta, de cima, afasta, acompanh'",
+   "passou": true,
+   "detalhe": "1 cenas 3.0s · Câmera: afastar, girar em volta, acompanhar.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 19: 'transição clarão chicote deslizar transf'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Transições: corte seco, clarão, chicote, transformação.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 20: '0.000-14.654秒 14.654-29.518秒'",
+   "passou": true,
+   "detalhe": "2 cenas 29.5s · Formato: duracao_s 30. Linha do tempo em 2 trechos: 0–14.654s | 14.654–29.518s.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 21: 'Shot 1: 3 seconds close-up. Shot 2: 4 se'",
+   "passou": true,
+   "detalhe": "2 cenas 7.0s · Formato: duracao_s 7. Linha do tempo em 2 trechos: 0–3s  close | 3–7s  plano ger",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 22: '@video1 @video2 @audio1 @image9 @image10'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Referências: @audio1 = música; @image9 = referência; @image10 = referência; @vid",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 23: 'música, whoosh, clique, sino, ambiente, '",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Som: musica, sfx.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 24: 'segundos segundos segundos'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 25: '\\x00\\x01\\x02 bin'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 26: '30 seconds 15 seconds 5 seconds'",
+   "passou": true,
+   "detalhe": "1 cenas 30.0s · Formato: duracao_s 30.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 27: 'vertical'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Formato: proporcao 9:16.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 28: 'horizontal youtube'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Formato: proporcao 16:9.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 29: 'cena 1 (2s) cena 2 (3s)'",
+   "passou": true,
+   "detalhe": "2 cenas 5.0s · Formato: duracao_s 5. Linha do tempo em 2 trechos: 0–2s | 2–5s.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 30: 'zoom zoom zoom zoom zoom zoom zoom zoom '",
+   "passou": true,
+   "detalhe": "1 cenas 3.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 31: 's  a秒g秒秒 【70di1c:67:8eãeõe1sg6@ag3s-2ç0a'",
+   "passou": true,
+   "detalhe": "4 cenas 3.0s · Formato: duracao_s 3.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 32: '2ãõ2se5dcç1:6-】–ea【:i1s\\nb2õe\\n8a5–sS@:9@-'",
+   "passou": true,
+   "detalhe": "4 cenas 1.0s · Formato: duracao_s 1.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 33: '7dõgeas1–õ70:edsed834eg762【6-秒12a3i0\\n8dg'",
+   "passou": true,
+   "detalhe": "3 cenas 6.0s · Formato: duracao_s 6.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 34: '99õii6【be2–õe秒16Sç@秒秒m53a:ciõ52dga9ãg3】4'",
+   "passou": true,
+   "detalhe": "8 cenas 24.0s · Formato: duracao_s 24.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 35: 'ã4s 】2@ãam83\\n4sm 5–40Scç\\naS秒05õSg0ss '",
+   "passou": true,
+   "detalhe": "1 cenas 4.0s · Formato: duracao_s 4.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 36: 'ãs::e925eeg8180–ss5e-cgç】bda2cS–67s68m4-'",
+   "passou": true,
+   "detalhe": "2 cenas 5.0s · Formato: duracao_s 5.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 37: '555111d baee302a6【eg00:ç450 83】25õsç秒2-d'",
+   "passou": true,
+   "detalhe": "3 cenas 9.0s · Formato: duracao_s 9.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 38: '10sc@5\\n6 g:õ-a4mç25 a:639Ss3as4–e0a@ b53'",
+   "passou": true,
+   "detalhe": "1 cenas 51.0s · Formato: duracao_s 52. Linha do tempo em 1 trechos: 1–52s.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 39: '0秒1–e\\n:e937a29a6õ4@9gc63Sã03iam43–gç5eSm'",
+   "passou": true,
+   "detalhe": "4 cenas 12.0s · Pedido sem estrutura reconhecida.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "C",
+   "cenario": "pedido 40: 'de1s秒–cde\\na3【i【】2ç7【c9ãb秒8ba秒bibS9 aõ1a0'",
+   "passou": true,
+   "detalhe": "4 cenas 3.0s · Formato: duracao_s 3.",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 01 (cortes)",
+   "passou": true,
+   "detalhe": "cortes 5 esperado 5 (diferenças entre cenas [101, 82, 66, 91, 29])",
+   "segundos": 0.92
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 02 (parado)",
+   "passou": true,
+   "detalhe": "(0, 'fixa')",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 03 (zoom)",
+   "passou": true,
+   "detalhe": "['zoom_in', 'pan', 'tilt']",
+   "segundos": 0.38
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 04 (pan)",
+   "passou": true,
+   "detalhe": "['pan']",
+   "segundos": 0.34
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 05 (2 quadros)",
+   "passou": true,
+   "detalhe": "2",
+   "segundos": 0.08
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 06 (batida)",
+   "passou": true,
+   "detalhe": "11 batidas (12 esperadas), bpm MCR 120.0",
+   "segundos": 0.76
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 07 (cortes)",
+   "passou": false,
+   "detalhe": "cortes 0 esperado 1 (diferenças entre cenas [29])",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 08 (parado)",
+   "passou": true,
+   "detalhe": "(0, 'fixa')",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 09 (zoom)",
+   "passou": true,
+   "detalhe": "['zoom_in', 'pan', 'tilt']",
+   "segundos": 0.35
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 10 (pan)",
+   "passou": true,
+   "detalhe": "['pan']",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 11 (2 quadros)",
+   "passou": true,
+   "detalhe": "2",
+   "segundos": 0.09
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 12 (batida)",
+   "passou": true,
+   "detalhe": "11 batidas (12 esperadas), bpm MCR 120.0",
+   "segundos": 0.76
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 13 (cortes)",
+   "passou": true,
+   "detalhe": "cortes 1 esperado 1 (diferenças entre cenas [37])",
+   "segundos": 0.34
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 14 (parado)",
+   "passou": true,
+   "detalhe": "(0, 'fixa')",
+   "segundos": 0.32
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 15 (zoom)",
+   "passou": true,
+   "detalhe": "['zoom_in', 'tilt']",
+   "segundos": 0.34
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 16 (pan)",
+   "passou": true,
+   "detalhe": "['pan']",
+   "segundos": 0.34
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 17 (2 quadros)",
+   "passou": true,
+   "detalhe": "2",
+   "segundos": 0.09
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 18 (batida)",
+   "passou": true,
+   "detalhe": "11 batidas (12 esperadas), bpm MCR 120.0",
+   "segundos": 0.75
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 19 (cortes)",
+   "passou": true,
+   "detalhe": "cortes 5 esperado 5 (diferenças entre cenas [167, 91, 73, 62, 41])",
+   "segundos": 0.9
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 20 (parado)",
+   "passou": true,
+   "detalhe": "(0, 'fixa')",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 21 (zoom)",
+   "passou": true,
+   "detalhe": "['zoom_in', 'pan', 'tilt']",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 22 (pan)",
+   "passou": true,
+   "detalhe": "['pan']",
+   "segundos": 0.34
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 23 (2 quadros)",
+   "passou": true,
+   "detalhe": "2",
+   "segundos": 0.09
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 24 (batida)",
+   "passou": true,
+   "detalhe": "11 batidas (12 esperadas), bpm MCR 120.0",
+   "segundos": 0.76
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 25 (cortes)",
+   "passou": true,
+   "detalhe": "cortes 1 esperado 1 (diferenças entre cenas [59])",
+   "segundos": 0.48
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 26 (parado)",
+   "passou": true,
+   "detalhe": "(0, 'fixa')",
+   "segundos": 0.32
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 27 (zoom)",
+   "passou": true,
+   "detalhe": "['zoom_in', 'tilt']",
+   "segundos": 0.35
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 28 (pan)",
+   "passou": true,
+   "detalhe": "['pan']",
+   "segundos": 0.33
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 29 (2 quadros)",
+   "passou": true,
+   "detalhe": "2",
+   "segundos": 0.08
+  },
+  {
+   "grupo": "D",
+   "cenario": "medidor sintético 30 (batida)",
+   "passou": true,
+   "detalhe": "11 batidas (12 esperadas), bpm MCR 120.0",
+   "segundos": 0.77
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 01",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 02",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 03",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 04",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 05",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 06",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 07",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 08",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 09",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 10",
+   "passou": true,
+   "detalhe": "4 sequências",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 11",
+   "passou": true,
+   "detalhe": "['duracao', 'estilo', 'modo', 'proporcao', 'ritmo', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 12",
+   "passou": true,
+   "detalhe": "['camera', 'duracao', 'ritmo', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 13",
+   "passou": true,
+   "detalhe": "['camera', 'duracao', 'estilo', 'proporcao', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 14",
+   "passou": true,
+   "detalhe": "['camera', 'duracao', 'estilo', 'ritmo', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 15",
+   "passou": true,
+   "detalhe": "['camera', 'duracao', 'estilo', 'proporcao', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 16",
+   "passou": true,
+   "detalhe": "['camera', 'duracao', 'estilo', 'proporcao', 'ritmo', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 17",
+   "passou": true,
+   "detalhe": "['camera', 'duracao', 'estilo', 'proporcao', 'ritmo', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 18",
+   "passou": true,
+   "detalhe": "['duracao', 'estilo', 'modo', 'proporcao', 'ritmo', 'som', 'transicao']",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 19",
+   "passou": true,
+   "detalhe": "vida:ep_8a718038efa45f2c",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 20",
+   "passou": true,
+   "detalhe": "vida:ep_248d37da8005dade",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 21",
+   "passou": true,
+   "detalhe": "vida:ep_d2d15e3480fed640",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 22",
+   "passou": true,
+   "detalhe": "vida:ep_dddc7102a203a20f",
+   "segundos": 0.01
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 23",
+   "passou": true,
+   "detalhe": "vida:ep_7cf0a83ff24eed6f",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 24",
+   "passou": true,
+   "detalhe": "vida:ep_64df6c1c34eef1bf",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 25",
+   "passou": true,
+   "detalhe": "vida:ep_a472e60586387da4",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 26",
+   "passou": true,
+   "detalhe": "vida:ep_5e42005966737a6c",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 27",
+   "passou": true,
+   "detalhe": "(19, 127, 8)",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 28",
+   "passou": true,
+   "detalhe": "(19, 127, 8)",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 29",
+   "passou": true,
+   "detalhe": "(19, 127, 8)",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "criatividade/grafo 30",
+   "passou": true,
+   "detalhe": "(19, 127, 8)",
+   "segundos": 0.0
+  },
+  {
+   "grupo": "E",
+   "cenario": "validador GEP no grafo de estresse",
+   "passou": true,
+   "detalhe": "programa=vida  nós=19  arestas=127  variáveis=0  episódios=8\nPASSOU\n",
+   "segundos": 0.0
+  }
+ ]
+}

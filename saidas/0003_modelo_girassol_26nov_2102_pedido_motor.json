@@ -1,0 +1,13 @@
+{
+ "modo": "t2v",
+ "prompt": "Create a video of a sunflower gracefully swaying in the wind. The motion should be clear and continuous, showcasing the flower’s movement. Set the scene in a sunny field with golden hour lighting. Utilize a cinematic camera angle, focusing on the sunflower’s vibrant details and capturing the gentle, flowing effect of the wind.",
+ "imagem": null,
+ "saida": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0003_modelo_girassol_26nov_2102.mp4",
+ "largura": 832,
+ "altura": 480,
+ "quadros": 49,
+ "passos": 30,
+ "guia": 5.0,
+ "semente": 42,
+ "fps": 24
+}

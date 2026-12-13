@@ -1,0 +1,13 @@
+{
+ "modo": "t2v",
+ "prompt": "Create a video of a young child running, with clear and continuous motion. The setting should be a sun-drenched park with lush green grass. Utilize warm, natural light. Employ a dynamic, slightly low-angle camera perspective to capture the child's energetic movement and joyful expression, emphasizing a sense of freedom and playfulness.",
+ "imagem": null,
+ "saida": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0002_modelo_crianca_26nov_2054.mp4",
+ "largura": 832,
+ "altura": 480,
+ "quadros": 49,
+ "passos": 30,
+ "guia": 5.0,
+ "semente": 42,
+ "fps": 24
+}

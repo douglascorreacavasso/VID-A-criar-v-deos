@@ -1,0 +1,38 @@
+{
+ "inicio": "2026-11-26 20:54:58",
+ "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+ "texto": "placa_em_grupos",
+ "texto_s": 105.4,
+ "transformer": "gguf_q8_0",
+ "carregar_s": 3.2,
+ "gerar_s": 305.7,
+ "total_s": 414.9,
+ "s_por_passo": 10.19,
+ "quadros": 49,
+ "vram_pico_gb": 11.6,
+ "placa": "NVIDIA GeForce RTX 3060",
+ "fim": "2026-11-26 21:01:53",
+ "pose": {
+  "quadros_com_pessoa": 25,
+  "quadros_medidos": 25,
+  "pessoas_media": 1.0,
+  "vel_pulsos": 0.8171,
+  "vel_tornozelos": 0.1899,
+  "vel_quadril": 0.5557,
+  "passada_hz": 1.92,
+  "passada_amplitude": 0.0465,
+  "quadril_sobe_desce": 0.2702,
+  "deslocamento_horizontal": -0.2877,
+  "confianca_media": 0.724
+ },
+ "regulagens": {
+  "modo": "t2v",
+  "largura": 832,
+  "altura": 480,
+  "quadros": 49,
+  "passos": 30,
+  "guia": 5.0,
+  "semente": 42,
+  "fps": 24
+ }
+}

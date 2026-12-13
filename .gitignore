@@ -1,0 +1,26 @@
+# midia pesada: fica na maquina, nao vai para o repositorio
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.rar
+*.zip
+*.7z
+*.iso
+ORIGEM_D_MY_AI/
+CORPUS_PIXVERSE/
+MATERIAL_BASE/
+animar3d*/
+laco_vida/
+importados/
+_tmp/
+_temp/
+# ambiente e lixo
+.venv/
+venv/
+__pycache__/
+*.pyc
+~$*

@@ -1,0 +1,103 @@
+{
+ "modo": "modelo_t2v",
+ "entrada": "um girassol balançando ao vento",
+ "efeito": "girassol_balancando_vento",
+ "familia": "balancar",
+ "decisao": {
+  "caminho": "modelo",
+  "estado": {
+   "fonte_modelo_wan22_ti2v_5b": {
+    "feitos": 0,
+    "com_nota": 0,
+    "nota_media": null
+   },
+   "fonte_grafo_vida": {
+    "feitos": 0,
+    "com_nota": 0,
+    "nota_media": null
+   }
+  },
+  "motivo": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+ },
+ "criado": "2026-11-26T21:02:10",
+ "nota": null,
+ "defeitos": [],
+ "imagem": null,
+ "origem": "VID&A (fora do Nerael): grafo primeiro, Wan2.2 de reserva",
+ "prompt_en": "Create a video of a sunflower gracefully swaying in the wind. The motion should be clear and continuous, showcasing the flower’s movement. Set the scene in a sunny field with golden hour lighting. Utilize a cinematic camera angle, focusing on the sunflower’s vibrant details and capturing the gentle, flowing effect of the wind.",
+ "traducao": "ollama:gemma3:4b",
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0003_modelo_girassol_26nov_2102.mp4",
+ "fonte": "fonte_modelo_wan22_ti2v_5b",
+ "regulagens": {
+  "formato": "deitado",
+  "quadros": 49,
+  "passos": 30,
+  "guia": 5.0,
+  "semente": 42,
+  "fps": 24,
+  "largura": 832,
+  "altura": 480
+ },
+ "movimento": {
+  "quadros": 49,
+  "fps": 24.0,
+  "movimento_medio": 0.6868,
+  "movimento_pico": 2.1956,
+  "area_que_mexe": 0.4235,
+  "centro_sobre_borda": 1.491,
+  "direcao_graus": 60.5,
+  "oscilacao_hz": 0.5,
+  "oscilacao_forca": 0.192,
+  "constancia": 0.375
+ },
+ "pose": {
+  "quadros_com_pessoa": 0,
+  "quadros_medidos": 25,
+  "pessoas_media": 0.0
+ },
+ "motor": {
+  "inicio": "2026-11-26 21:02:19",
+  "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+  "texto": "placa_em_grupos",
+  "texto_s": 105.6,
+  "transformer": "gguf_q8_0",
+  "carregar_s": 3.3,
+  "gerar_s": 305.9,
+  "total_s": 415.5,
+  "s_por_passo": 10.2,
+  "quadros": 49,
+  "vram_pico_gb": 11.6,
+  "placa": "NVIDIA GeForce RTX 3060",
+  "fim": "2026-11-26 21:09:14",
+  "pose": {
+   "quadros_com_pessoa": 0,
+   "quadros_medidos": 25,
+   "pessoas_media": 0.0
+  },
+  "regulagens": {
+   "modo": "t2v",
+   "largura": 832,
+   "altura": 480,
+   "quadros": 49,
+   "passos": 30,
+   "guia": 5.0,
+   "semente": 42,
+   "fps": 24
+  }
+ },
+ "sombra": null,
+ "minutos": 7.2,
+ "episodio_gep": "vida:ep_8ba849d8ce694ea0",
+ "numero": 3,
+ "relatorio": {
+  "largura": 832,
+  "altura": 480,
+  "fps": 24,
+  "duracao_s": 2.04,
+  "qualidade": "final",
+  "placa_de_video": true,
+  "segundos": 415.5,
+  "som": false,
+  "aviso": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+ }
+}

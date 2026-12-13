@@ -1,0 +1,91 @@
+{
+ "numero": 1,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0001_do_zero_21nov_1913.mp4",
+ "modo": "do_zero",
+ "entrada": "criança correndo",
+ "plano": {
+  "formato": {
+   "largura": 720,
+   "altura": 1280,
+   "fps": 24
+  },
+  "cenas": [
+   {
+    "imagem": null,
+    "duracao": 3,
+    "camera": "zoom_in",
+    "transicao": "corte",
+    "trans_dur": 0.45,
+    "intensidade": 0.5,
+    "texto": "",
+    "cor": {},
+    "paralaxe": false,
+    "fundo": "#3b0716"
+   },
+   {
+    "imagem": null,
+    "duracao": 3,
+    "camera": "pan",
+    "transicao": "dissolver",
+    "trans_dur": 0.45,
+    "intensidade": 0.5,
+    "texto": "",
+    "cor": {},
+    "paralaxe": false,
+    "fundo": "#1e1b4b"
+   },
+   {
+    "imagem": null,
+    "duracao": 3,
+    "camera": "zoom_out",
+    "transicao": "dissolver",
+    "trans_dur": 0.45,
+    "intensidade": 0.5,
+    "texto": "",
+    "cor": {},
+    "paralaxe": false,
+    "fundo": "#052e2b"
+   },
+   {
+    "imagem": null,
+    "duracao": 3,
+    "camera": "travelling",
+    "transicao": "dissolver",
+    "trans_dur": 0.45,
+    "intensidade": 0.5,
+    "texto": "",
+    "cor": {},
+    "paralaxe": false,
+    "fundo": "#3f2a06"
+   }
+  ],
+  "som": {
+   "sfx": []
+  },
+  "qualidade": "previa"
+ },
+ "relatorio": {
+  "saida": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0001_do_zero_21nov_1913.mp4",
+  "largura": 480,
+  "altura": 854,
+  "fps": 24,
+  "duracao_s": 12.0,
+  "quadros": 288,
+  "cenas": 4,
+  "placa_de_video": true,
+  "som": false,
+  "segundos": 0.56,
+  "qualidade": "previa"
+ },
+ "episodio_gep": "vida:ep_e06059456177967c",
+ "criado": "2026-11-21T19:13:39.699933",
+ "nota": 5,
+ "defeitos": [
+  "sem graça",
+  "som ruim"
+ ],
+ "origem": "programa VID&A (fora do Nerael)",
+ "referencia": "",
+ "comentario": "nem criança tinha",
+ "avaliado": "2026-11-21T19:14:28.106033"
+}

@@ -1,0 +1,13 @@
+{
+ "modo": "i2v",
+ "prompt": "Create a video depicting a mannequin transforming into a real woman. The subject should move with clear, continuous motion: she takes a step forward, raises her right hand, and slowly turns her body, with the fur coat gently swaying. Set the scene in a luxurious, dimly lit boutique. Utilize a cinematic camera angle for a captivating visual.",
+ "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png",
+ "saida": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0005_modelo_foto2_27nov_0257.mp4",
+ "largura": 480,
+ "altura": 832,
+ "quadros": 49,
+ "passos": 30,
+ "guia": 6.0,
+ "semente": 42,
+ "fps": 24
+}

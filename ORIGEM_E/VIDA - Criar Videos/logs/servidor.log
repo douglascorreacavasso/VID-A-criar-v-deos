@@ -1,0 +1,20 @@
+16/11 20:43:12 no ar na porta 8784 pid 136220
+16/11 20:45:17 no ar na porta 8784 pid 33008
+16/11 20:48:04 no ar na porta 8799 pid 500624
+16/11 20:50:42 no ar na porta 61565 pid 386872
+16/11 20:50:56 trabalho 67c3910e2937 criar Traceback (most recent call last):
+  File "C:\Users\Douglas\Downloads\VIDA - Criar Videos\servidor.py", line 230, in trabalhador
+    t['resultado'] = _executar(tid, tipo, args)
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Douglas\Downloads\VIDA - Criar Videos\servidor.py", line 180, in _executar
+    rel = motor.renderizar(plano, saida, permitidas(), prog, cancelar)
+  File "C:\Users\Douglas\Downloads\VIDA - Criar Videos\nucleo\motor.py", line 563, in renderizar
+    proc.stdin.close()
+    ~~~~~~~~~~~~~~~~^^
+OSError: [Errno 22] Invalid argument
+
+16/11 20:51:18 no ar na porta 61980 pid 214800
+16/11 20:51:40 no ar na porta 62315 pid 432868
+16/11 20:56:17 no ar na porta 8784 pid 530784
+21/11 19:12:27 no ar na porta 8784 pid 34540
+27/11 00:28:46 no ar na porta 8799 pid 88376

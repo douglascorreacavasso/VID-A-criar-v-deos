@@ -1,0 +1,28 @@
+/* Moldura comum: PROGRAMA DO WINDOWS (não é site). Janela 1440x900, barra de título do Windows 11, efeito vidro. Claude 16/11/2026. */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--a:#7c3aed;--a2:#22d3ee;--txt:#eef1fb;--sub:#a7b0cc;--vidro:rgba(255,255,255,.07);--borda:rgba(255,255,255,.14);--fundo1:#0c0f24;--fundo2:#1b1240}
+body{width:1440px;height:900px;overflow:hidden;font-family:'Segoe UI Variable','Segoe UI',sans-serif;color:var(--txt);
+ background:radial-gradient(1200px 700px at 15% 10%,color-mix(in srgb,var(--a) 45%,transparent),transparent 60%),radial-gradient(900px 600px at 90% 90%,color-mix(in srgb,var(--a2) 35%,transparent),transparent 60%),linear-gradient(135deg,var(--fundo1),var(--fundo2))}
+.janela{position:absolute;inset:0;display:grid;grid-template-rows:36px 54px 1fr 28px}
+.titulo{display:flex;align-items:center;gap:10px;padding-left:12px;font-size:12.5px;color:var(--sub);background:rgba(10,12,30,.55);backdrop-filter:blur(20px)}
+.titulo .app{width:18px;height:18px;border-radius:5px;background:var(--a);display:grid;place-items:center;color:#fff}
+.titulo .ctrl{margin-left:auto;display:flex}.titulo .ctrl span{width:46px;height:36px;display:grid;place-items:center;font-size:14px}
+.titulo .ctrl span:last-child:hover{background:#c42b1c}
+.fita{display:flex;align-items:center;gap:6px;padding:0 14px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--borda);backdrop-filter:blur(18px)}
+.fita .b{display:flex;align-items:center;gap:6px;padding:7px 11px;border-radius:9px;font-size:13px;color:var(--sub)}
+.fita .b.on{background:var(--vidro);color:#fff;box-shadow:inset 0 -2px 0 var(--a)}
+.fita .sep{width:1px;height:26px;background:var(--borda);margin:0 6px}
+.corpo{display:grid;grid-template-columns:78px 1fr 330px;gap:12px;padding:12px;min-height:0}
+.vidro{background:var(--vidro);border:1px solid var(--borda);border-radius:16px;backdrop-filter:blur(22px) saturate(140%);box-shadow:0 8px 30px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.08)}
+.barra-lateral{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0}
+.ferr{width:64px;padding:8px 0;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;color:var(--sub);text-align:center}
+.ferr.on{background:rgba(255,255,255,.1);color:#fff}
+.painel{padding:14px;overflow:hidden}.painel h3{font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--sub);margin-bottom:10px;display:flex;gap:6px;align-items:center}
+.status{display:flex;align-items:center;gap:18px;padding:0 14px;font-size:11.5px;color:var(--sub);background:rgba(10,12,30,.5)}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:10px;font-size:13px;font-weight:600;background:linear-gradient(135deg,var(--a),color-mix(in srgb,var(--a) 60%,var(--a2)));color:#fff;border:0}
+.btn.s{background:rgba(255,255,255,.08);border:1px solid var(--borda);font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:99px;font-size:11.5px;background:rgba(255,255,255,.08);border:1px solid var(--borda)}
+.ajuda{position:absolute;max-width:240px;padding:9px 12px;border-radius:12px;font-size:12px;background:rgba(255,248,200,.95);color:#2b2100;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.ajuda::before{content:'?';display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#2b2100;color:#ffe;margin-right:6px;font-weight:700;font-size:11px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{padding:7px 8px;border-bottom:1px solid var(--borda);text-align:left}th{color:var(--sub);font-weight:500}
+.selo{position:absolute;right:14px;bottom:34px;font-size:10.5px;color:var(--sub);opacity:.75}

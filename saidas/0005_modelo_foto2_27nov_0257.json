@@ -1,0 +1,135 @@
+{
+ "modo": "modelo_i2v",
+ "entrada": "o manequim ganha vida e vira uma mulher de verdade: ela dá um passo à frente, levanta a mão direita, vira o corpo devagar e o casaco de pele balança",
+ "efeito": "foto_manequim_ganha_vida_vira",
+ "familia": "balancar",
+ "decisao": {
+  "caminho": "modelo",
+  "estado": {
+   "fonte_modelo_wan22_ti2v_5b": {
+    "feitos": 0,
+    "com_nota": 0,
+    "nota_media": null
+   },
+   "fonte_grafo_vida": {
+    "feitos": 0,
+    "com_nota": 0,
+    "nota_media": null
+   }
+  },
+  "motivo": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+ },
+ "criado": "2026-11-27T02:57:52",
+ "nota": null,
+ "defeitos": [],
+ "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png",
+ "origem": "VID&A (fora do Nerael): grafo primeiro, Wan2.2 de reserva",
+ "prompt_en": "Create a video depicting a mannequin transforming into a real woman. The subject should move with clear, continuous motion: she takes a step forward, raises her right hand, and slowly turns her body, with the fur coat gently swaying. Set the scene in a luxurious, dimly lit boutique. Utilize a cinematic camera angle for a captivating visual.",
+ "traducao": "ollama:gemma3:4b",
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0005_modelo_foto2_27nov_0257.mp4",
+ "fonte": "fonte_modelo_wan22_ti2v_5b",
+ "regulagens": {
+  "formato": "deitado",
+  "quadros": 49,
+  "passos": 30,
+  "guia": 6.0,
+  "semente": 42,
+  "fps": 24,
+  "largura": 480,
+  "altura": 832
+ },
+ "movimento": {
+  "quadros": 49,
+  "fps": 24.0,
+  "movimento_medio": 0.283,
+  "movimento_pico": 0.9117,
+  "area_que_mexe": 0.1785,
+  "centro_sobre_borda": 4.029,
+  "direcao_graus": -103.2,
+  "oscilacao_hz": 1.0,
+  "oscilacao_forca": 0.096,
+  "constancia": 0.277
+ },
+ "pose": {
+  "quadros_com_pessoa": 25,
+  "quadros_medidos": 25,
+  "pessoas_media": 1.0,
+  "vel_pulsos": 0.0772,
+  "vel_tornozelos": 0.404,
+  "vel_quadril": 0.1023,
+  "passada_hz": 0.96,
+  "passada_amplitude": 0.1564,
+  "quadril_sobe_desce": 0.0636,
+  "deslocamento_horizontal": -0.1089,
+  "confianca_media": 0.624
+ },
+ "motor": {
+  "inicio": "2026-11-27 02:59:00",
+  "modelo": "Wan2.2-TI2V-5B (Apache-2.0)",
+  "texto": "placa_em_grupos",
+  "texto_s": 119.0,
+  "transformer": "gguf_q8_0",
+  "carregar_s": 52.3,
+  "gerar_s": 311.8,
+  "total_s": 486.3,
+  "s_por_passo": 10.39,
+  "quadros": 49,
+  "vram_pico_gb": 11.6,
+  "placa": "NVIDIA GeForce RTX 3060",
+  "fim": "2026-11-27 03:07:06",
+  "pose": {
+   "quadros_com_pessoa": 25,
+   "quadros_medidos": 25,
+   "pessoas_media": 1.0,
+   "vel_pulsos": 0.0772,
+   "vel_tornozelos": 0.404,
+   "vel_quadril": 0.1023,
+   "passada_hz": 0.96,
+   "passada_amplitude": 0.1564,
+   "quadril_sobe_desce": 0.0636,
+   "deslocamento_horizontal": -0.1089,
+   "confianca_media": 0.624
+  },
+  "regulagens": {
+   "modo": "i2v",
+   "largura": 480,
+   "altura": 832,
+   "quadros": 49,
+   "passos": 30,
+   "guia": 6.0,
+   "semente": 42,
+   "fps": 24
+  }
+ },
+ "sombra": {
+  "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0005_modelo_foto2_27nov_0257_grafo_tenta.mp4",
+  "movimento": {
+   "quadros": 49,
+   "fps": 24.0,
+   "movimento_medio": 0.0503,
+   "movimento_pico": 0.0826,
+   "area_que_mexe": 0.001,
+   "centro_sobre_borda": 1.194,
+   "direcao_graus": 87.3,
+   "oscilacao_hz": 0.5,
+   "oscilacao_forca": 0.564,
+   "constancia": 0.611
+  },
+  "semelhanca": 0.382,
+  "episodio_gep": "vida:ep_2612181d94a24032"
+ },
+ "minutos": 9.7,
+ "episodio_gep": "vida:ep_d6c6f7041c0d4ba3",
+ "numero": 5,
+ "relatorio": {
+  "largura": 480,
+  "altura": 832,
+  "fps": 24,
+  "duracao_s": 2.04,
+  "qualidade": "final",
+  "placa_de_video": true,
+  "segundos": 486.3,
+  "som": false,
+  "aviso": "o grafo ainda não passou no portão deste efeito (grafo 0 nota(s), média None; modelo 0 nota(s), média None); o modelo de fora faz"
+ }
+}

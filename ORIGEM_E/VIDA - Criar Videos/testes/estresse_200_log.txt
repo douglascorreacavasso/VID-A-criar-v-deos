@@ -1,0 +1,205 @@
+OK    [B] imagem esquisita: 1x1
+OK    [B] imagem esquisita: faixa 4000x40
+OK    [B] imagem esquisita: faixa 40x3000
+OK    [B] imagem esquisita: cinza 1 canal
+OK    [B] imagem esquisita: com transparência
+OK    [B] imagem esquisita: gigante 5000x3000
+OK    [B] imagem esquisita: acento e espaço no nome
+OK    [B] imagem esquisita: preta
+OK    [B] imagem esquisita: branca
+OK    [B] imagem esquisita: webp
+[ WARN:0@83.848] global grfmt_png.cpp:834 cv::PngDecoder::read_chunk user chunk data is too large
+[ERROR:0@83.848] global grfmt_png.cpp:297 cv::PngDecoder::readHeader IHDR chunk shall be first. This data may be broken or malformed.
+OK    [B] imagem corrompida recusada com mensagem clara
+OK    [B] imagem vazia recusada com mensagem clara
+OK    [B] cenário 1x1 com figura normal
+OK    [B] cenário gigante com figura
+OK    [B] figura preta (sem separação) sobre cenário
+OK    [B] sem foto nenhuma (fundos de cor)
+OK    [B] mesma foto 30 vezes (cache de cenas)
+OK    [B] música inexistente ignorada
+OK    [B] processador forçado (VIDA_GPU=0) e depois placa: mesmo vídeo
+OK    [A] plano sorteado 01 (1 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 02 (1 cenas, 228x128, 8 qps)
+OK    [A] plano sorteado 03 (3 cenas, 160x160, 12 qps)
+OK    [A] plano sorteado 04 (4 cenas, 160x288, 15 qps)
+OK    [A] plano sorteado 05 (2 cenas, 120x480, 15 qps)
+OK    [A] plano sorteado 06 (6 cenas, 120x480, 8 qps)
+OK    [A] plano sorteado 07 (1 cenas, 228x128, 15 qps)
+OK    [A] plano sorteado 08 (2 cenas, 120x480, 15 qps)
+OK    [A] plano sorteado 09 (1 cenas, 300x200, 8 qps)
+OK    [A] plano sorteado 10 (5 cenas, 160x160, 30 qps)
+OK    [A] plano sorteado 11 (5 cenas, 228x128, 8 qps)
+OK    [A] plano sorteado 12 (6 cenas, 128x228, 15 qps)
+OK    [A] plano sorteado 13 (6 cenas, 160x160, 30 qps)
+OK    [A] plano sorteado 14 (4 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 15 (4 cenas, 160x160, 8 qps)
+OK    [A] plano sorteado 16 (5 cenas, 228x128, 24 qps)
+OK    [A] plano sorteado 17 (4 cenas, 228x128, 15 qps)
+OK    [A] plano sorteado 18 (1 cenas, 160x160, 30 qps)
+OK    [A] plano sorteado 19 (5 cenas, 128x228, 8 qps)
+OK    [A] plano sorteado 20 (6 cenas, 300x200, 30 qps)
+OK    [A] plano sorteado 21 (2 cenas, 300x200, 15 qps)
+OK    [A] plano sorteado 22 (2 cenas, 300x200, 15 qps)
+OK    [A] plano sorteado 23 (1 cenas, 228x128, 24 qps)
+OK    [A] plano sorteado 24 (3 cenas, 160x288, 30 qps)
+OK    [A] plano sorteado 25 (4 cenas, 228x128, 12 qps)
+OK    [A] plano sorteado 26 (4 cenas, 128x228, 30 qps)
+OK    [A] plano sorteado 27 (2 cenas, 120x480, 12 qps)
+OK    [A] plano sorteado 28 (1 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 29 (2 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 30 (2 cenas, 160x160, 12 qps)
+OK    [A] plano sorteado 31 (6 cenas, 128x228, 30 qps)
+OK    [A] plano sorteado 32 (5 cenas, 160x288, 12 qps)
+OK    [A] plano sorteado 33 (4 cenas, 300x200, 8 qps)
+OK    [A] plano sorteado 34 (2 cenas, 160x288, 12 qps)
+OK    [A] plano sorteado 35 (6 cenas, 160x160, 30 qps)
+OK    [A] plano sorteado 36 (1 cenas, 228x128, 24 qps)
+OK    [A] plano sorteado 37 (3 cenas, 120x480, 30 qps)
+OK    [A] plano sorteado 38 (3 cenas, 160x160, 15 qps)
+OK    [A] plano sorteado 39 (3 cenas, 160x160, 24 qps)
+OK    [A] plano sorteado 40 (6 cenas, 300x200, 24 qps)
+OK    [A] plano sorteado 41 (2 cenas, 160x288, 15 qps)
+OK    [A] plano sorteado 42 (2 cenas, 120x480, 24 qps)
+OK    [A] plano sorteado 43 (2 cenas, 128x228, 15 qps)
+OK    [A] plano sorteado 44 (1 cenas, 300x200, 12 qps)
+OK    [A] plano sorteado 45 (6 cenas, 128x228, 30 qps)
+OK    [A] plano sorteado 46 (6 cenas, 160x160, 24 qps)
+OK    [A] plano sorteado 47 (5 cenas, 300x200, 24 qps)
+OK    [A] plano sorteado 48 (3 cenas, 300x200, 15 qps)
+OK    [A] plano sorteado 49 (3 cenas, 128x228, 12 qps)
+OK    [A] plano sorteado 50 (6 cenas, 160x160, 24 qps)
+OK    [A] plano sorteado 51 (3 cenas, 128x228, 8 qps)
+OK    [A] plano sorteado 52 (6 cenas, 300x200, 30 qps)
+OK    [A] plano sorteado 53 (5 cenas, 228x128, 24 qps)
+OK    [A] plano sorteado 54 (2 cenas, 160x288, 24 qps)
+OK    [A] plano sorteado 55 (1 cenas, 228x128, 12 qps)
+OK    [A] plano sorteado 56 (6 cenas, 160x288, 12 qps)
+OK    [A] plano sorteado 57 (6 cenas, 228x128, 8 qps)
+OK    [A] plano sorteado 58 (4 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 59 (1 cenas, 120x480, 8 qps)
+OK    [A] plano sorteado 60 (3 cenas, 160x288, 24 qps)
+OK    [A] plano sorteado 61 (6 cenas, 300x200, 12 qps)
+OK    [A] plano sorteado 62 (2 cenas, 160x288, 30 qps)
+OK    [A] plano sorteado 63 (5 cenas, 120x480, 8 qps)
+OK    [A] plano sorteado 64 (3 cenas, 228x128, 24 qps)
+OK    [A] plano sorteado 65 (1 cenas, 160x160, 24 qps)
+OK    [A] plano sorteado 66 (1 cenas, 160x288, 12 qps)
+OK    [A] plano sorteado 67 (5 cenas, 228x128, 8 qps)
+OK    [A] plano sorteado 68 (3 cenas, 160x160, 15 qps)
+OK    [A] plano sorteado 69 (3 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 70 (1 cenas, 128x228, 8 qps)
+OK    [A] plano sorteado 71 (6 cenas, 120x480, 15 qps)
+OK    [A] plano sorteado 72 (3 cenas, 228x128, 30 qps)
+OK    [A] plano sorteado 73 (2 cenas, 300x200, 24 qps)
+OK    [A] plano sorteado 74 (2 cenas, 228x128, 12 qps)
+OK    [A] plano sorteado 75 (2 cenas, 228x128, 8 qps)
+OK    [A] plano sorteado 76 (4 cenas, 128x228, 24 qps)
+OK    [A] plano sorteado 77 (4 cenas, 300x200, 30 qps)
+OK    [A] plano sorteado 78 (1 cenas, 160x160, 15 qps)
+OK    [A] plano sorteado 79 (1 cenas, 120x480, 8 qps)
+OK    [A] plano sorteado 80 (1 cenas, 160x160, 24 qps)
+OK    [C] pedido 01: '15 segundos vertical com zoom lento e di'
+OK    [C] pedido 02: 'vídeo horizontal 16:9 de 30s, câmera na '
+OK    [C] pedido 03: '0–5s: @image1 entra; 5–10s: @image2 com '
+OK    [C] pedido 04: '00:00–00:03｜启动 00:03–00:07｜加速 镜头推近 @图片1 '
+OK    [C] pedido 05: '【第1段｜14.24秒｜@图片1 + @音频1】【第2段｜15.28秒】'
+OK    [C] pedido 06: 'Use @image3 as the room. @image1 provide'
+OK    [C] pedido 07: ''
+OK    [C] pedido 08: '   '
+OK    [C] pedido 09: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+OK    [C] pedido 10: '🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬🎬'
+OK    [C] pedido 11: '0-0s 5-3s 99999-100000s'
+OK    [C] pedido 12: '1–2s 2–3s 3–4s 1–2s 2–3s 3–4s 1–2s 2–3s '
+OK    [C] pedido 13: '<script>alert(1)</script>'
+OK    [C] pedido 14: 'texto "Promoção de hoje" e "Só amanhã" t'
+OK    [C] pedido 15: 'preto e branco com vinheta e granulado, '
+OK    [C] pedido 16: 'NO camera movement. Never change the fac'
+OK    [C] pedido 17: '1080p 4k 2k 720p 480p 9:16 16:9 1:1'
+OK    [C] pedido 18: 'gira em volta, de cima, afasta, acompanh'
+OK    [C] pedido 19: 'transição clarão chicote deslizar transf'
+OK    [C] pedido 20: '0.000-14.654秒 14.654-29.518秒'
+OK    [C] pedido 21: 'Shot 1: 3 seconds close-up. Shot 2: 4 se'
+OK    [C] pedido 22: '@video1 @video2 @audio1 @image9 @image10'
+OK    [C] pedido 23: 'música, whoosh, clique, sino, ambiente, '
+OK    [C] pedido 24: 'segundos segundos segundos'
+OK    [C] pedido 25: '\x00\x01\x02 bin'
+OK    [C] pedido 26: '30 seconds 15 seconds 5 seconds'
+OK    [C] pedido 27: 'vertical'
+OK    [C] pedido 28: 'horizontal youtube'
+OK    [C] pedido 29: 'cena 1 (2s) cena 2 (3s)'
+OK    [C] pedido 30: 'zoom zoom zoom zoom zoom zoom zoom zoom '
+OK    [C] pedido 31: 's  a秒g秒秒 【70di1c:67:8eãeõe1sg6@ag3s-2ç0a'
+OK    [C] pedido 32: '2ãõ2se5dcç1:6-】–ea【:i1s\nb2õe\n8a5–sS@:9@-'
+OK    [C] pedido 33: '7dõgeas1–õ70:edsed834eg762【6-秒12a3i0\n8dg'
+OK    [C] pedido 34: '99õii6【be2–õe秒16Sç@秒秒m53a:ciõ52dga9ãg3】4'
+OK    [C] pedido 35: 'ã4s 】2@ãam83\n4sm 5–40Scç\naS秒05õSg0ss '
+OK    [C] pedido 36: 'ãs::e925eeg8180–ss5e-cgç】bda2cS–67s68m4-'
+OK    [C] pedido 37: '555111d baee302a6【eg00:ç450 83】25õsç秒2-d'
+OK    [C] pedido 38: '10sc@5\n6 g:õ-a4mç25 a:639Ss3as4–e0a@ b53'
+OK    [C] pedido 39: '0秒1–e\n:e937a29a6õ4@9gc63Sã03iam43–gç5eSm'
+OK    [C] pedido 40: 'de1s秒–cde\na3【i【】2ç7【c9ãb秒8ba秒bibS9 aõ1a0'
+OK    [D] medidor sintético 01 (cortes)
+OK    [D] medidor sintético 02 (parado)
+OK    [D] medidor sintético 03 (zoom)
+OK    [D] medidor sintético 04 (pan)
+OK    [D] medidor sintético 05 (2 quadros)
+OK    [D] medidor sintético 06 (batida)
+C:\Users\Douglas\Downloads\EXTRA      NOVOS ITENS PARA NERAEL\MCR_META_V3\MCR_META_V3_FUNCIONAL\mcrmeta\signals.py:72: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho2=float(spearmanr(np.arange(n-cut),x[cut:]).statistic)
+FALHA [D] medidor sintético 07 (cortes)  -> cortes 0 esperado 1 (diferenças entre cenas [29])
+OK    [D] medidor sintético 08 (parado)
+OK    [D] medidor sintético 09 (zoom)
+OK    [D] medidor sintético 10 (pan)
+OK    [D] medidor sintético 11 (2 quadros)
+OK    [D] medidor sintético 12 (batida)
+OK    [D] medidor sintético 13 (cortes)
+OK    [D] medidor sintético 14 (parado)
+OK    [D] medidor sintético 15 (zoom)
+OK    [D] medidor sintético 16 (pan)
+OK    [D] medidor sintético 17 (2 quadros)
+OK    [D] medidor sintético 18 (batida)
+OK    [D] medidor sintético 19 (cortes)
+OK    [D] medidor sintético 20 (parado)
+OK    [D] medidor sintético 21 (zoom)
+OK    [D] medidor sintético 22 (pan)
+OK    [D] medidor sintético 23 (2 quadros)
+OK    [D] medidor sintético 24 (batida)
+OK    [D] medidor sintético 25 (cortes)
+OK    [D] medidor sintético 26 (parado)
+OK    [D] medidor sintético 27 (zoom)
+OK    [D] medidor sintético 28 (pan)
+OK    [D] medidor sintético 29 (2 quadros)
+OK    [D] medidor sintético 30 (batida)
+OK    [E] criatividade/grafo 01
+OK    [E] criatividade/grafo 02
+OK    [E] criatividade/grafo 03
+OK    [E] criatividade/grafo 04
+OK    [E] criatividade/grafo 05
+OK    [E] criatividade/grafo 06
+OK    [E] criatividade/grafo 07
+OK    [E] criatividade/grafo 08
+OK    [E] criatividade/grafo 09
+OK    [E] criatividade/grafo 10
+OK    [E] criatividade/grafo 11
+OK    [E] criatividade/grafo 12
+OK    [E] criatividade/grafo 13
+OK    [E] criatividade/grafo 14
+OK    [E] criatividade/grafo 15
+OK    [E] criatividade/grafo 16
+OK    [E] criatividade/grafo 17
+OK    [E] criatividade/grafo 18
+OK    [E] criatividade/grafo 19
+OK    [E] criatividade/grafo 20
+OK    [E] criatividade/grafo 21
+OK    [E] criatividade/grafo 22
+OK    [E] criatividade/grafo 23
+OK    [E] criatividade/grafo 24
+OK    [E] criatividade/grafo 25
+OK    [E] criatividade/grafo 26
+OK    [E] criatividade/grafo 27
+OK    [E] criatividade/grafo 28
+OK    [E] criatividade/grafo 29
+OK    [E] criatividade/grafo 30
+OK    [E] validador GEP no grafo de estresse
+ESTRESSE: 199/200 passaram · por grupo {'B': [19, 19], 'A': [80, 80], 'C': [40, 40], 'D': [29, 30], 'E': [31, 31]} · teto 3 GB (paginacao.limitar)

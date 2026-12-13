@@ -1,0 +1,86 @@
+{
+ "numero": 1,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0001_replica_16nov_2045.mp4",
+ "modo": "replica",
+ "entrada": "",
+ "plano": {
+  "formato": {
+   "largura": 720,
+   "altura": 1280,
+   "fps": 24
+  },
+  "cenas": [
+   {
+    "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png",
+    "duracao": 6,
+    "camera": "fixa",
+    "transicao": "corte",
+    "trans_dur": 0.45,
+    "texto": "",
+    "fundo": "#4a4349"
+   },
+   {
+    "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_2.png",
+    "duracao": 2,
+    "camera": "fixa",
+    "transicao": "cortina",
+    "trans_dur": 0.6,
+    "texto": "",
+    "fundo": "#4a4349"
+   },
+   {
+    "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_4.png",
+    "duracao": 3,
+    "camera": "fixa",
+    "transicao": "cortina",
+    "trans_dur": 0.6,
+    "texto": "",
+    "fundo": "#4a4349"
+   },
+   {
+    "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_5.png",
+    "duracao": 3,
+    "camera": "fixa",
+    "transicao": "cortina",
+    "trans_dur": 0.6,
+    "texto": "",
+    "fundo": "#4a4349"
+   },
+   {
+    "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png",
+    "duracao": 1.04,
+    "camera": "fixa",
+    "transicao": "cortina",
+    "trans_dur": 0.6,
+    "texto": "",
+    "fundo": "#4a4349"
+   }
+  ],
+  "som": {
+   "sfx": [
+    "whoosh",
+    "clique"
+   ]
+  },
+  "qualidade": "previa"
+ },
+ "relatorio": {
+  "saida": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0001_replica_16nov_2045.mp4",
+  "largura": 480,
+  "altura": 854,
+  "fps": 24,
+  "duracao_s": 15.04,
+  "quadros": 361,
+  "cenas": 5,
+  "placa_de_video": true,
+  "som": true,
+  "segundos": 2.74,
+  "qualidade": "previa"
+ },
+ "episodio_gep": "vida:ep_f3787afdb3367484",
+ "criado": "2026-11-16T20:45:32.141597",
+ "nota": null,
+ "defeitos": [],
+ "origem": "programa VID&A (fora do Nerael)",
+ "referencia": "429772853232195"
+}

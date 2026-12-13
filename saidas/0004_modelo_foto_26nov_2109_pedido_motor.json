@@ -1,0 +1,13 @@
+{
+ "modo": "i2v",
+ "prompt": "Create a video depicting a woman from a provided photograph brought to life. She should exhibit clear, continuous motion: initially smiling, then slowly turning her head to the side while her fur coat gently moves. The setting should be undefined, with soft, diffused lighting. Utilize a cinematic camera perspective for a smooth, captivating visual effect.",
+ "imagem": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\importados\\teste_look_1.png",
+ "saida": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\saidas\\0004_modelo_foto_26nov_2109.mp4",
+ "largura": 480,
+ "altura": 832,
+ "quadros": 49,
+ "passos": 30,
+ "guia": 5.0,
+ "semente": 42,
+ "fps": 24
+}

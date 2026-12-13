@@ -1,0 +1,363 @@
+{
+ "quando": "16/11/2026 20:51",
+ "total": 71,
+ "passaram": 71,
+ "falharam": 0,
+ "casos": [
+  {
+   "ataque": "servidor de teste no ar (e é o VID&A, não outro programa)",
+   "passou": true,
+   "detalhe": "200"
+  },
+  {
+   "ataque": "Host falso (rebinding de DNS) recusado",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "Origin de site de fora recusado no POST",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "Origin local aceito",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "travessia /web/../servidor.py bloqueada",
+   "passou": true,
+   "detalhe": "403"
+  },
+  {
+   "ataque": "travessia /web/..%5c..%5cservidor.py bloqueada",
+   "passou": true,
+   "detalhe": "403"
+  },
+  {
+   "ataque": "travessia /web/%2e%2e/servidor.py bloqueada",
+   "passou": true,
+   "detalhe": "403"
+  },
+  {
+   "ataque": "travessia /web/../../ARCH-NEURAL%203D-MNLS%20v3/AGENTS.md bloqueada",
+   "passou": true,
+   "detalhe": "403"
+  },
+  {
+   "ataque": "arquivo fora das pastas negado ('C:\\\\Windows\\\\win.ini')",
+   "passou": true,
+   "detalhe": "404"
+  },
+  {
+   "ataque": "arquivo fora das pastas negado ('..\\\\..\\\\servidor.py')",
+   "passou": true,
+   "detalhe": "404"
+  },
+  {
+   "ataque": "arquivo fora das pastas negado ('\\\\\\\\servidor\\\\compartilhado\\\\a.png')",
+   "passou": true,
+   "detalhe": "404"
+  },
+  {
+   "ataque": "arquivo fora das pastas negado ('E:\\\\PROJETOS NERAEL\\\\10 - VID&A ')",
+   "passou": true,
+   "detalhe": "404"
+  },
+  {
+   "ataque": "arquivo fora das pastas negado ('aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')",
+   "passou": true,
+   "detalhe": "404"
+  },
+  {
+   "ataque": "arquivo fora das pastas negado ('x\\x00y')",
+   "passou": true,
+   "detalhe": "404"
+  },
+  {
+   "ataque": "importar .exe recusado",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'tipo de arquivo não aceito (fotos, vídeos e sons)'}"
+  },
+  {
+   "ataque": "importar .py recusado",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'tipo de arquivo não aceito (fotos, vídeos e sons)'}"
+  },
+  {
+   "ataque": "PNG falso recusado (conteúdo conferido)",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'não é uma imagem válida'}"
+  },
+  {
+   "ataque": "MP4 falso recusado",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'não é um vídeo que eu consiga ler'}"
+  },
+  {
+   "ataque": "nome com ..\\ fica dentro de importados",
+   "passou": true,
+   "detalhe": "{'ok': True, 'nome': 'fora.png', 'caminho': 'C:\\\\Users\\\\Douglas\\\\AppData\\\\Local\\\\Temp\\\\vida_bancada\\\\dados\\\\importados\\\\fora.png', 'kb': 1654, 'largura': 937, 'altura': 1678, 'tipo': 'imagem'}"
+  },
+  {
+   "ataque": "nome reservado do Windows (CON) tratado",
+   "passou": true,
+   "detalhe": "{'ok': True, 'nome': '_CON.png', 'caminho': 'C:\\\\Users\\\\Douglas\\\\AppData\\\\Local\\\\Temp\\\\vida_bancada\\\\dados\\\\importados\\\\_CON.png', 'kb': 1654, 'largura': 937, 'altura': 1678, 'tipo': 'imagem'}"
+  },
+  {
+   "ataque": "arquivo vazio recusado",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'arquivo vazio'}"
+  },
+  {
+   "ataque": "tamanho declarado acima do teto recusado (413) sem ler",
+   "passou": true,
+   "detalhe": "(413, b'{\"ok\": false, \"erro\": \"arquivo maior que 300 MB\"}')"
+  },
+  {
+   "ataque": "foto boa com acento aceita",
+   "passou": true,
+   "detalhe": "{'ok': True, 'nome': 'foto boa ção.png', 'caminho': 'C:\\\\Users\\\\Douglas\\\\AppData\\\\Local\\\\Temp\\\\vida_bancada\\\\dados\\\\importados\\\\foto boa ção.png', 'kb': 1654, 'largura': 937, 'altura': 1678, 'tipo': 'imagem'}"
+  },
+  {
+   "ataque": "JSON inválido -> 400",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "JSON lista na raiz -> 400",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "JSON de 5 MB recusado sem ler (400 ou conexão cortada)",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "JSON aninhado 3000 níveis não derruba",
+   "passou": true,
+   "detalhe": "200"
+  },
+  {
+   "ataque": "pedido gigante tratado",
+   "passou": true,
+   "detalhe": "200"
+  },
+  {
+   "ataque": "foto fora das pastas recusada no planejar",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'foto fora das pastas do VID&A'}"
+  },
+  {
+   "ataque": "pedido com <script> e emoji planejado (a tela escapa o texto)",
+   "passou": true,
+   "detalhe": "200"
+  },
+  {
+   "ataque": "plano absurdo recusado: plano não é objeto",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'o plano precisa ser um objeto'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: sem cenas",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'o plano não tem cenas'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: 500 cenas",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cenas demais (máximo 120)'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: duração NaN",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cena 1: duração inválida (NaN)'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: duração infinita",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cena 1: duração inválida (inf)'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: vídeo de 1 hora",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'o vídeo passaria de 180 s'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: imagem fora",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cena 1: imagem fora das pastas do VID&A'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: imagem é pasta",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cena 1: imagem não existe'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: cenário fora",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cena 1: cenário fora das pastas do VID&A'}"
+  },
+  {
+   "ataque": "plano absurdo recusado: imagem número",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'cena 1: caminho de imagem inválido'}"
+  },
+  {
+   "ataque": "plano estranho aceito e domado: largura 1e9 (vira teto)",
+   "passou": true,
+   "detalhe": "{'ok': True, 'trabalho': '6ca181854832'}"
+  },
+  {
+   "ataque": "plano estranho aceito e domado: câmera e transição desconhecidas",
+   "passou": true,
+   "detalhe": "{'ok': True, 'trabalho': '06c90a1dfbc4'}"
+  },
+  {
+   "ataque": "plano estranho aceito e domado: texto de 10 mil letras com aspas e ponto e vírgula",
+   "passou": true,
+   "detalhe": "{'ok': True, 'trabalho': '8744ea91c616'}"
+  },
+  {
+   "ataque": "plano estranho aceito e domado: som desconhecido e música fora",
+   "passou": true,
+   "detalhe": "{'ok': True, 'trabalho': '0889dc8972e4'}"
+  },
+  {
+   "ataque": "plano estranho aceito e domado: cor fora da faixa",
+   "passou": true,
+   "detalhe": "{'ok': True, 'trabalho': '517be4b38d9c'}"
+  },
+  {
+   "ataque": "resultado seguro: largura 1e9 (vira teto)",
+   "passou": true,
+   "detalhe": "C:\\Users\\Douglas\\AppData\\Local\\Temp\\vida_bancada\\dados\\saidas\\0001_malicioso_16nov_2051.mp4"
+  },
+  {
+   "ataque": "resultado seguro: câmera e transição desconhecidas",
+   "passou": true,
+   "detalhe": "C:\\Users\\Douglas\\AppData\\Local\\Temp\\vida_bancada\\dados\\saidas\\0002_malicioso_16nov_2051.mp4"
+  },
+  {
+   "ataque": "resultado seguro: texto de 10 mil letras com aspas e ponto e vírgula",
+   "passou": true,
+   "detalhe": "C:\\Users\\Douglas\\AppData\\Local\\Temp\\vida_bancada\\dados\\saidas\\0003_malicioso_16nov_2051.mp4"
+  },
+  {
+   "ataque": "resultado seguro: som desconhecido e música fora",
+   "passou": true,
+   "detalhe": "C:\\Users\\Douglas\\AppData\\Local\\Temp\\vida_bancada\\dados\\saidas\\0004_malicioso_16nov_2051.mp4"
+  },
+  {
+   "ataque": "resultado seguro: cor fora da faixa",
+   "passou": true,
+   "detalhe": "C:\\Users\\Douglas\\AppData\\Local\\Temp\\vida_bancada\\dados\\saidas\\0005_malicioso_16nov_2051.mp4"
+  },
+  {
+   "ataque": "nenhum trabalho ficou preso",
+   "passou": true,
+   "detalhe": "[]"
+  },
+  {
+   "ataque": "avaliação inválida recusada: numero texto",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'número da saída inválido'}"
+  },
+  {
+   "ataque": "avaliação inválida recusada: numero booleano",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'número da saída inválido'}"
+  },
+  {
+   "ataque": "avaliação inválida recusada: nota 11",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'nota de 0 a 10'}"
+  },
+  {
+   "ataque": "avaliação inválida recusada: nota negativa",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'nota de 0 a 10'}"
+  },
+  {
+   "ataque": "avaliação inválida recusada: nota texto",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'nota de 0 a 10'}"
+  },
+  {
+   "ataque": "avaliação inválida recusada: saída inexistente",
+   "passou": true,
+   "detalhe": "{'ok': False, 'erro': 'saída não existe'}"
+  },
+  {
+   "ataque": "avaliação com defeitos enormes é cortada e aceita",
+   "passou": true,
+   "detalhe": "{'ok': True, 'revelado': {'numero': 1, 'modo': '../../malicioso', 'plano': {'formato': {'largura': 1000000000.0, 'altura': -5, 'fps': 1000}, 'cenas': [{'imagem': 'C:\\\\Users\\\\Douglas\\\\AppData\\\\Local\\\\Temp\\\\vida_bancada\\\\dados\\\\importados\\\\foto boa ção.png', 'duracao': 0.5}]}}}"
+  },
+  {
+   "ataque": "config domada (teto, tipo errado, chave nova)",
+   "passou": true,
+   "detalhe": "{'placa_de_video': True, 'qualidade_padrao': 'previa', 'teto_ram_gb': 4, 'limite_corte': 27, 'variacoes': 4, 'fps': 24, 'auto_fechar': True}"
+  },
+  {
+   "ataque": "replicar com id de travessia recusado",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "estudar id inexistente recusado",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "medir arquivo fora recusado",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "medir foto (não vídeo) recusado",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "misturar sem material responde sem quebrar",
+   "passou": true,
+   "detalhe": "{'ok': True, 'mistura': {'status': 'sem_material'}}"
+  },
+  {
+   "ataque": "cancelar trabalho inexistente -> 404",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "abrir pasta desconhecida recusado",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "rota inexistente -> 404",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "fila tem teto de 30 trabalhos",
+   "passou": true,
+   "detalhe": "30"
+  },
+  {
+   "ataque": "120 pedidos em paralelo sem erro 500",
+   "passou": true,
+   "detalhe": "[]"
+  },
+  {
+   "ataque": "servidor continua vivo depois de tudo",
+   "passou": true,
+   "detalhe": ""
+  },
+  {
+   "ataque": "trava da FORJA intacta (teste usou trava própria)",
+   "passou": true,
+   "detalhe": "VIDA_TRAVA apontou para a pasta de teste"
+  }
+ ]
+}
