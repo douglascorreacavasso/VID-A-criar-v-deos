@@ -1,0 +1,142 @@
+[
+ {
+  "duracao": 1.75,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#040408",
+   "#553a23",
+   "#6d5d4a"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.62,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#030306",
+   "#87897d",
+   "#9ea091"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 4.33,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#040408",
+   "#948c7b",
+   "#66513f"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.67,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0a0c0f",
+   "#4d5959",
+   "#392d27"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.96,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#04060b",
+   "#79827b",
+   "#9baaa4"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.71,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#040408",
+   "#676c66",
+   "#8d9489"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.5,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0c0b10",
+   "#6b4e34",
+   "#b2c3be"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.67,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#0f0f14",
+   "#4c3227",
+   "#2b4b5f"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.79,
+  "camera": "zoom_in",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#090c12",
+   "#53656f",
+   "#96a29c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.04,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#090d11",
+   "#1c242b",
+   "#96bec6"
+  ],
+  "texto": ""
+ }
+]

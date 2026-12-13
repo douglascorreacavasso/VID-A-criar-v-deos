@@ -1,0 +1,12 @@
+{"feed_id": "435796942466546", "quando": "2026-11-18 10:36:26", "pulado": "não é vídeo ou página sem ficha"}
+{"feed_id": "434725908366731", "quando": "2026-11-18 10:36:28", "pulado": "não é vídeo ou página sem ficha"}
+{"feed_id": "434555658374608", "quando": "2026-11-18 10:36:30", "pulado": "não é vídeo ou página sem ficha"}
+{"feed_id": "435796942466546", "quando": "2026-11-18 10:36:51", "erro": "PatternError: unterminated character set at position 11"}
+{"feed_id": "434725908366731", "quando": "2026-11-18 10:36:53", "erro": "PatternError: unterminated character set at position 11"}
+{"feed_id": "434555658374608", "quando": "2026-11-18 10:36:55", "erro": "PatternError: unterminated character set at position 11"}
+{"feed_id": "435796942466546", "quando": "2026-11-18 10:37:05", "erro": "PatternError: unterminated character set at position 11"}
+{"feed_id": "434725908366731", "quando": "2026-11-18 10:37:07", "erro": "PatternError: unterminated character set at position 11"}
+{"feed_id": "434555658374608", "quando": "2026-11-18 10:37:09", "erro": "PatternError: unterminated character set at position 11"}
+{"feed_id": "435796942466546", "quando": "2026-11-18 10:37:23", "titulo": "NEW QUEEN LOS SANTOS 👑", "pedido_chars": 7927, "segundos": 7.1, "trechos": 9, "nota_tempo": 0.762, "pecas": 9}
+{"feed_id": "434725908366731", "quando": "2026-11-18 10:37:32", "titulo": "Vice Goes West", "pedido_chars": 2570, "segundos": 10.0, "trechos": 7, "nota_tempo": 0.604, "pecas": 7}
+{"feed_id": "434555658374608", "quando": "2026-11-18 10:37:44", "titulo": "The Party Starts After Midnight", "pedido_chars": 3894, "segundos": 11.7, "trechos": 5, "nota_tempo": 0.822, "pecas": 5}

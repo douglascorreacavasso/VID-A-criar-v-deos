@@ -1,0 +1,26 @@
+{
+ "idioma": "zh",
+ "tamanho": 1803,
+ "formato": {
+  "duracao_s": 15
+ },
+ "referencias": {},
+ "trechos": [],
+ "secoes": [
+  "FORMAT",
+  "ENVIRONMENT",
+  "MOOD ARC"
+ ],
+ "camera": {},
+ "transicao": {
+  "flash": 2,
+  "match_cut": 1
+ },
+ "som": {
+  "musica": 2,
+  "sfx": 1
+ },
+ "estilo": {},
+ "negativos": [],
+ "resumo": "Formato: duracao_s 15. Transições: clarão, transformação. Som: musica, sfx."
+}

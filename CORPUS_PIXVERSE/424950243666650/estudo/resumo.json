@@ -1,0 +1,29 @@
+{
+ "pedido_resumo": "Formato: duracao_s 15. Transições: clarão, transformação. Som: musica, sfx.",
+ "idioma": "zh",
+ "trechos": 0,
+ "referencias": {},
+ "medido": {
+  "duracao_s": 15.04,
+  "proporcao": "16:9",
+  "cortes": 9,
+  "trocas_escondidas_s": [],
+  "cameras": [
+   "zoom_in",
+   "fixa",
+   "na_mao",
+   "na_mao",
+   "na_mao",
+   "fixa",
+   "fixa",
+   "na_mao",
+   "zoom_in",
+   "fixa"
+  ],
+  "cena_media_s": 1.5,
+  "som": true
+ },
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "pecas": 10
+}

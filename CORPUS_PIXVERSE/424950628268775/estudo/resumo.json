@@ -1,0 +1,28 @@
+{
+ "pedido_resumo": "Referências: @image1 = rosto/identidade; @image2 = referência. Câmera: close, girar em volta. Transições: transformação, sem cortes.",
+ "idioma": "zh",
+ "trechos": 0,
+ "referencias": {
+  "@image1": "identidade",
+  "@image2": "referencia"
+ },
+ "medido": {
+  "duracao_s": 15.04,
+  "proporcao": "9:16",
+  "cortes": 1,
+  "trocas_escondidas_s": [
+   1.58,
+   9.38,
+   11.46
+  ],
+  "cameras": [
+   "zoom_in",
+   "zoom_in"
+  ],
+  "cena_media_s": 7.52,
+  "som": true
+ },
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "pecas": 5
+}

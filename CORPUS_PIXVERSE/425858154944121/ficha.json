@@ -1,0 +1,22 @@
+{
+ "feed_id": "425858154944121",
+ "titulo": "Helicopter Diva",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "720p",
+ "prop": "9:16",
+ "dur": 29,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2Fa193661c-c0d4-48e3-a5a8-f1adb6669047.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [
+  "M/upload%2F2857300d-3e84-442b-96e2-03076ab7f975.mp3",
+  "M/upload%2Faf7f1756-3d41-45b1-a448-8c66e8ef3ebc.mp3"
+ ],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fbecf0291-8c0f-423f-b265-a8e306deecf5_seed0.mp4",
+ "primeiro": "M/upload%2Fadec8944-24a9-40d7-a8b4-2a5310ea346f.png",
+ "curt": 56
+}

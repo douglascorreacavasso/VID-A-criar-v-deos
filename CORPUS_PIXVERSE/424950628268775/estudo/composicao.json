@@ -1,0 +1,39 @@
+{
+ "idioma": "zh",
+ "tamanho": 976,
+ "formato": {},
+ "referencias": {
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {
+    "identidade": 3
+   },
+   "papel": "identidade"
+  },
+  "@image2": {
+   "tipo": "image",
+   "mencoes": 1,
+   "papeis": {},
+   "papel": "referencia"
+  }
+ },
+ "trechos": [],
+ "secoes": [],
+ "camera": {
+  "orbita": 1,
+  "close": 4
+ },
+ "transicao": {
+  "continua": 1,
+  "match_cut": 3
+ },
+ "som": {},
+ "estilo": {
+  "cinema": 4,
+  "realista": 2,
+  "retro": 1
+ },
+ "negativos": [],
+ "resumo": "Referências: @image1 = rosto/identidade; @image2 = referência. Câmera: close, girar em volta. Transições: transformação, sem cortes."
+}

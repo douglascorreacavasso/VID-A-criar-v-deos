@@ -1,0 +1,20 @@
+{
+ "feed_id": "424950628268775",
+ "titulo": "Infernal Snap",
+ "modelo": "seedance-2.0-standard",
+ "modo": "fusion",
+ "qual": "1080p",
+ "prop": "9:16",
+ "dur": 15,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/pixverse%2Fi2i%2Fori%2Fd814a4bb-a152-49d8-9697-a8b3382f9077.png",
+  "M/upload%2F94b64669-e306-485e-889e-24f549f85234.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fc782c7d9-76ab-461b-b0e5-ebcd3a5c3e8b_seed0.mp4",
+ "primeiro": "M/pixverse%2Fvideo%2Fframe%2F442af149-13cc-4f82-b386-290e3a1bc9d8.jpg",
+ "curt": 33
+}

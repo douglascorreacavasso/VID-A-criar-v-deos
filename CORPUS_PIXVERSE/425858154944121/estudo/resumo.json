@@ -1,0 +1,39 @@
+{
+ "pedido_resumo": "Formato: proporcao 9:16, duracao_s 47, fps 24. Referências: @audio1 = música; @audio2 = música; @image1 = rosto/identidade; @video1 = movimento. Linha do tempo em 8 trechos: 0–2.35s [@audio1] câmera na mão, plano geral, plano médio | 2.35–6.26s  close, girar em volta | 6.26–10.22s [@audio1] close, plano geral, acompanhar | 10.22–14.24s [@audio1,@video1] plano geral, plano médio, acompanhar | 0–3.2s [@audio1] plano geral, plano médio, acompanhar | 3.2–6.4s | 6.4–9.68s  close, câmera na mão, girar em volta | 9.68–14.24s  close, plano geral, acompanhar. Câmera: acompanhar, plano geral, close, plano médio, aproximar. Transições: corte seco, dissolver, algo passa na frente e esconde a troca. Som: dialogo, labial, musica, sfx.",
+ "idioma": "zh",
+ "trechos": 8,
+ "referencias": {
+  "@audio1": "musica",
+  "@audio2": "musica",
+  "@image1": "identidade",
+  "@video1": "movimento"
+ },
+ "medido": {
+  "duracao_s": 29.04,
+  "proporcao": "9:16",
+  "cortes": 8,
+  "trocas_escondidas_s": [
+   11.46,
+   13.25,
+   15.25,
+   17.83,
+   28.54
+  ],
+  "cameras": [
+   "fixa",
+   "zoom_in",
+   "zoom_out",
+   "na_mao",
+   "zoom_out",
+   "fixa",
+   "fixa",
+   "zoom_out",
+   "zoom_out"
+  ],
+  "cena_media_s": 3.23,
+  "som": true
+ },
+ "nota_tempo": 0.732,
+ "erro_medio_s": 0.4,
+ "pecas": 8
+}

@@ -1,0 +1,19 @@
+{
+ "feed_id": "424945272910859",
+ "titulo": "Kitchen Escape",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "720p",
+ "prop": "9:16",
+ "dur": 25,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/pixverse-preview%2Fi2i%2Fori%2F18de8f9f-88e1-4d37-909b-91b7c8fa88cd.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [],
+ "video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2Faffe2ca0-282d-41e5-ae4a-4620bf37afe4_seed0.mp4",
+ "primeiro": "M/pixverse-preview%2Fvideo%2Fframe%2F449684b0-9cf7-4c4b-9c28-4ce71e1bf2dd.jpg",
+ "curt": 63
+}

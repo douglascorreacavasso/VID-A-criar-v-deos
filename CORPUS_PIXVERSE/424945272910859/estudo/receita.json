@@ -1,0 +1,156 @@
+[
+ {
+  "duracao": 2.0,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#6c533b",
+   "#97785a",
+   "#ba9b7c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "travelling",
+  "camera_medida": "pan",
+  "transicao": "dissolver",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#524d41",
+   "#7a644c",
+   "#bf9d76"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.0,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#57442b",
+   "#866746",
+   "#b69471"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#443f2c",
+   "#2c2919",
+   "#95714e"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "zoom_out",
+  "camera_medida": "zoom_out",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#2e2918",
+   "#4c412c",
+   "#8b6a45"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "tilt",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#685c49",
+   "#524028",
+   "#38260d"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#5a5549",
+   "#867664",
+   "#bcac9d"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "dissolver",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#5a5549",
+   "#867664",
+   "#bcac9d"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.0,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#ccbba8",
+   "#bea991",
+   "#8f775c"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.0,
+  "camera": "travelling",
+  "camera_medida": "zoom_in",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#ddd2c7",
+   "#565246",
+   "#876f57"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 2.04,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#c2ab91",
+   "#5f3f26",
+   "#8d7359"
+  ],
+  "texto": ""
+ }
+]

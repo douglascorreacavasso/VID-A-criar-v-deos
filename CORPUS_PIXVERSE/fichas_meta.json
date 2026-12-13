@@ -1,0 +1,434 @@
+{
+"_sobre": "Fichas públicas do feed do PixVerse lidas pelo Claude em 16/11/2026 (navegando sem login). Dados pessoais dos autores retirados. M/ = https://media.pixverse.ai/ . O pedido completo (prompt) é baixado da página pública por baixar_corpus.py.",
+"fichas": [
+{
+"feed_id": "429772853232195",
+"titulo": "One Fan Swipe to Your Halloween",
+"modelo": "(não lido: a ficha deste veio da página, não do detalhe)",
+"modo": "fusion",
+"qual": "1080p",
+"prop": "9:16",
+"dur": 15,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2Fdefd5d24-edb7-4d4f-a1e5-d51283759c9f.png",
+"M/upload%2Fc9501858-91ca-46b9-8746-5186142e2b2a.png",
+"M/upload%2Fdb1bcf6f-fac5-407e-a194-81abdcb3ba93.png",
+"M/upload%2Fbd25b1d0-aa17-4bee-a95a-2ee4c4fc058c.png",
+"M/upload%2F1da7deba-b286-4f59-b38a-976d97ed51c6.png",
+"M/upload%2Fd1ae168b-d45a-44d4-b556-1ba0c6142c66.png",
+"M/pixverse%2Ft2i%2Fori%2F9a0af897-d17e-44c3-aac4-5866a525d2b3.png"
+],
+"videos_ref": [
+"(@video1, miniatura M/pixverse-preview%2Fvideo%2Fframe%2F5dca829f-8646-4d1d-a9bf-06410146af5f.jpg)"
+],
+"audios_ref": [],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F2ad995e0-ac0a-49a9-8523-7260112daa7b_seed0.mp4",
+"primeiro": "M/upload%2Fa849e221-b67b-4f4b-acb9-7fd5a83cc2a9.jpg",
+"curt": 73,
+"nota": "ordem das fotos conferida pelo Claude olhando as imagens contra o pedido (16/11). A 1a lida antes (urso na bateria) era de outro cartão da página."
+},
+{
+"feed_id": "434884625669242",
+"titulo": "Vice City Getaway",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 15,
+"som": 1,
+"tpl": "",
+"custo": 1125,
+"fotos": [
+"M/upload%2F9bb42a80-9977-4eac-bdbc-9192259f27f8.jpg"
+],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F3b63c1c3-4581-4e0d-b383-e93bfe575e53_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2Fed12e1bc-0359-48e6-a9ea-9b9b211403c0.jpg",
+"curt": 10
+},
+{
+"feed_id": "434541085700113",
+"titulo": "The Weight of Wings",
+"modelo": "seedance-2.5",
+"modo": "image_text",
+"qual": "720p",
+"prop": "",
+"dur": 6,
+"som": 1,
+"tpl": "",
+"custo": 450,
+"fotos": [],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F0a0e1100-9b5c-4896-a63b-9018ac9de342_seed0.mp4",
+"primeiro": "M/pixverse-preview%2Fvideo%2Fframe%2Fafb4db73-1012-4a59-bb24-ff3699e05511.jpg",
+"curt": 7
+},
+{
+"feed_id": "425866300958153",
+"titulo": "50s Diner Aesthetic",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 23,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2F8fdc00b4-e0cf-4df1-9931-f716694741c5.png"
+],
+"videos_ref": [],
+"audios_ref": [
+"M/upload%2F7a74a13f-30d2-40f3-9390-4cd693160918.mp3",
+"M/upload%2Fafa3c5ea-3b95-46c0-96cc-5707f711e6d9.mp3"
+],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F4d3d9108-987d-45de-b2f1-55aee5edcfd8_seed0.mp4",
+"primeiro": "M/upload%2F14036f69-e689-4a7f-bfd5-20419289619f.png",
+"curt": 75
+},
+{
+"feed_id": "429428518632643",
+"titulo": "POPSTAR MV",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "auto",
+"dur": 0,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/pixverse%2Fi2i%2Fori%2F4b3b9bfb-227a-4058-a6be-b8d208480f35.png",
+"M/pixverse%2Fi2i%2Fori%2Faf1ee22b-18da-48ef-a6a4-bc88b1926a24.png"
+],
+"videos_ref": [
+"M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fs-8169790b-cbea-4bd3-8d32-1f40f0158723_seed790917830.mp4"
+],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fed341ae0-9a31-4be7-aac5-9b57a53c25c9_seed0.mp4",
+"primeiro": "M/upload%2F9733f3f4-f2c6-4843-b900-e09d15fe077c.png",
+"curt": 15
+},
+{
+"feed_id": "430103055990691",
+"titulo": "Twilight Baseball",
+"modelo": "(efeito pronto)",
+"modo": "effect",
+"qual": "360p",
+"prop": "",
+"dur": 1,
+"som": 1,
+"tpl": "Baseball Chaos",
+"fotos": [],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Ftask-0c6f738e-a298-437a-b245-5f51b539f971_8e5dbe27-3570-42fe-a3b5-1485ca5d9aa2.mp4",
+"primeiro": "M/upload%2Fa93d2778-3a66-4bfe-8573-399305cf7152.jpeg",
+"curt": 14
+},
+{
+"feed_id": "428837209515766",
+"titulo": "Let your imagination wander.",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 30,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2Fa4431eed-7588-4f45-aab9-1c7b15382451.png",
+"M/upload%2Fde12ce21-8e2c-4737-ba5f-44358575701d.png"
+],
+"videos_ref": [],
+"audios_ref": [
+"M/upload%2F92dd3807-8dbf-4f0e-a1a1-0cf78a1f09f3.mp3"
+],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F14e10f20-ced1-4d25-a63e-d078498fd231_seed0.mp4",
+"primeiro": "M/upload%2F6cf0effb-23b6-4c0d-b8b0-4f09b6ce8876.png",
+"curt": 28
+},
+{
+"feed_id": "424950243666650",
+"titulo": "Same Day, Again",
+"modelo": "seedance-2.0-standard",
+"modo": "image_text",
+"qual": "720p",
+"prop": "16:9",
+"dur": 15,
+"som": 1,
+"tpl": "",
+"fotos": [],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Ffc0e5b02-bae1-43ca-8bc3-8b16c1b4963c_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2F9d741098-9a4c-4ae3-8851-5a7e13405e2a.jpg",
+"curt": 43
+},
+{
+"feed_id": "428844057404502",
+"titulo": "Spider-Sense - I am the GOAT",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "480p",
+"prop": "1:1",
+"dur": 23,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2F981afd50-9a38-4e38-9741-4b33562b8e3c.png"
+],
+"videos_ref": [
+"M/upload%2F7f40d857-3ed6-4e41-a598-bd01594bbef5.mp4"
+],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F5920c323-2ce3-424c-906c-8e28db3ac766_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2Fdd2058dd-e03f-44d1-9b83-d762c48b9d7a.jpg",
+"curt": 47
+},
+{
+"feed_id": "428848798299349",
+"titulo": "To shoot or to redeem?",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "480p",
+"prop": "9:16",
+"dur": 30,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2F91e7ee5f-b458-4ab0-9112-d9dfedf27c49.png"
+],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F8c17adef-031d-4d6e-b68f-2bddba0a5fb5_seed0.mp4",
+"primeiro": "M/upload%2F478e52ad-3c6e-4633-9369-ae888e7495f0.png",
+"curt": 106
+},
+{
+"feed_id": "425858154944121",
+"titulo": "Helicopter Diva",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 29,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2Fa193661c-c0d4-48e3-a5a8-f1adb6669047.png"
+],
+"videos_ref": [],
+"audios_ref": [
+"M/upload%2F2857300d-3e84-442b-96e2-03076ab7f975.mp3",
+"M/upload%2Faf7f1756-3d41-45b1-a448-8c66e8ef3ebc.mp3"
+],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fbecf0291-8c0f-423f-b265-a8e306deecf5_seed0.mp4",
+"primeiro": "M/upload%2Fadec8944-24a9-40d7-a8b4-2a5310ea346f.png",
+"curt": 56
+},
+{
+"feed_id": "428838188728025",
+"titulo": "A tiny escape from the everyday.",
+"modelo": "seedance-2.0-standard",
+"modo": "image_text",
+"qual": "720p",
+"prop": "",
+"dur": 10,
+"som": 0,
+"tpl": "",
+"fotos": [
+"M/upload%2F6a5a614b-a287-4388-8ef4-e281283f5271.png"
+],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2Fe611552a-3aab-4c63-8e15-827b26a4d74c_seed0.mp4",
+"primeiro": "M/pixverse-preview%2Fvideo%2Fframe%2Fed8312dc-563e-4252-8997-0978833d5624.jpg",
+"curt": 21
+},
+{
+"feed_id": "428851401989422",
+"titulo": "Mecha Girl",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "480p",
+"prop": "9:16",
+"dur": 30,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2F670e6b28-a78a-4073-be09-2464199ded0f.png"
+],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2F3d3d16bf-f004-4086-a50f-2c817f398edd_seed0.mp4",
+"primeiro": "M/upload%2Fa64d7444-81b9-424b-b912-4d51af1f6f8e.png",
+"curt": 59
+},
+{
+"feed_id": "425874114727226",
+"titulo": "NO SIGNAL | Y2K TRAP MV",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 28,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2Fb3abc44e-abb1-46f9-a23c-aa19311d1503.jpeg"
+],
+"videos_ref": [],
+"audios_ref": [
+"M/upload%2Fa71847e3-4e72-474c-b185-11468c8bd0b2.mp3",
+"M/upload%2F3e4e842e-03f7-43db-b694-1864479cf276.mp3"
+],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fe02901aa-7057-469e-8dcb-40e806b0300b_seed0.mp4",
+"primeiro": "M/upload%2Fc374f0c6-1d3e-4189-8a73-87b4137763ba.png",
+"curt": 88
+},
+{
+"feed_id": "426781474360706",
+"titulo": "Our Hotel Lobby AI moment",
+"modelo": "v6",
+"modo": "fusion (canvas)",
+"qual": "720p",
+"prop": "16:9",
+"dur": 0,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/upload%2F060faa45-9c24-44c8-b6f6-5fea4b301d9c.png",
+"M/upload%2F63b88a9c-f40c-4b37-a3a4-56b9a0e350c9.png"
+],
+"videos_ref": [
+"M/upload%2Fdc4dedbd-f19c-4745-a77a-4e2eb7b69b52.mp4"
+],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F76a457b9-2466-423d-b0d3-5093f0a442a7_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2Fc491adf9-84ce-469e-b310-b14e9f753b28.jpg",
+"curt": 60
+},
+{
+"feed_id": "426056732636406",
+"titulo": "Sweet Revenge: Not Your Angel",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 30,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/pixverse%2Fi2i%2Fori%2F9abc6fe5-f07b-4dd3-b60e-d765b8ae2d4b.png"
+],
+"videos_ref": [],
+"audios_ref": [
+"M/upload%2F6ca431c9-18a3-43e4-908b-cbaebb55d2c7.mp3",
+"M/upload%2F524a59af-348e-4487-9d46-5544a1d99ce8.mp3"
+],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F209c196c-4f75-447e-9cbf-950933eb55bb_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2F5ddb7e4e-834c-4111-a738-7599343cfdfb.jpg",
+"curt": 96
+},
+{
+"feed_id": "427286753865759",
+"titulo": "Raindance: You & Me",
+"modelo": "minimax-h3-max",
+"modo": "fusion",
+"qual": "1080p",
+"prop": "auto",
+"dur": 12,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/pixverse%2Ft2i%2Fori%2F17bb6462-59a9-43f4-9607-efcee7ccc64d.png",
+"M/pixverse%2Ft2i%2Fori%2F051f110b-4605-440c-8b63-1fb6fc225044.png"
+],
+"videos_ref": [
+"M/upload%2F148992ad-7a97-4a3c-b171-b92d37ede5eb.mp4"
+],
+"audios_ref": [
+"M/upload%2Faea0cc04-bebc-4896-a1c9-36bd074852ed.wav"
+],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F69eb6c99-ec2f-472f-9107-526147019e03_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2Ff4ec710e-be66-436e-bbd4-0f00e7a95e7a.jpg",
+"curt": 50
+},
+{
+"feed_id": "424945272910859",
+"titulo": "Kitchen Escape",
+"modelo": "seedance-2.5",
+"modo": "fusion",
+"qual": "720p",
+"prop": "9:16",
+"dur": 25,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/pixverse-preview%2Fi2i%2Fori%2F18de8f9f-88e1-4d37-909b-91b7c8fa88cd.png"
+],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse-preview%2Fmp4%2Fmedia%2Fweb%2Fori%2Faffe2ca0-282d-41e5-ae4a-4620bf37afe4_seed0.mp4",
+"primeiro": "M/pixverse-preview%2Fvideo%2Fframe%2F449684b0-9cf7-4c4b-9c28-4ce71e1bf2dd.jpg",
+"curt": 63
+},
+{
+"feed_id": "424950628268775",
+"titulo": "Infernal Snap",
+"modelo": "seedance-2.0-standard",
+"modo": "fusion",
+"qual": "1080p",
+"prop": "9:16",
+"dur": 15,
+"som": 1,
+"tpl": "",
+"fotos": [
+"M/pixverse%2Fi2i%2Fori%2Fd814a4bb-a152-49d8-9697-a8b3382f9077.png",
+"M/upload%2F94b64669-e306-485e-889e-24f549f85234.png"
+],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Fc782c7d9-76ab-461b-b0e5-ebcd3a5c3e8b_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2F442af149-13cc-4f82-b386-290e3a1bc9d8.jpg",
+"curt": 33
+},
+{
+"feed_id": "431889603037453",
+"titulo": "Halloween Clown Transformation",
+"modelo": "(efeito pronto)",
+"modo": "effect",
+"qual": "360p",
+"prop": "",
+"dur": 1,
+"som": 1,
+"tpl": "Halloween Clown Transformation",
+"fotos": [],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2Ftask-dea33fa8-698a-48b7-a870-73bf7f3a50c1_a2bac23f-c62c-4c19-82e8-d296c34c861c.mp4",
+"primeiro": "M/upload%2F7f438ec9-7a4e-4e64-8069-202be2e547de.jpeg",
+"curt": 40
+},
+{
+"feed_id": "431888570214794",
+"titulo": "Party Groove",
+"modelo": "(efeito pronto)",
+"modo": "effect",
+"qual": "360p",
+"prop": "",
+"dur": 1,
+"som": 1,
+"tpl": "Burning Bridges Trend",
+"fotos": [],
+"videos_ref": [],
+"audios_ref": [],
+"video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F7c40a585-970f-4c7b-833d-dcc00fc5f3d1_seed0.mp4",
+"primeiro": "M/pixverse%2Fvideo%2Fframe%2F184c5a6f-dc77-4041-87fd-1546358b6d9e.jpg",
+"curt": 8
+}
+]
+}

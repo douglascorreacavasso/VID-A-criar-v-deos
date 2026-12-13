@@ -1,0 +1,22 @@
+{
+ "feed_id": "425866300958153",
+ "titulo": "50s Diner Aesthetic",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "720p",
+ "prop": "9:16",
+ "dur": 23,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/upload%2F8fdc00b4-e0cf-4df1-9931-f716694741c5.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [
+  "M/upload%2F7a74a13f-30d2-40f3-9390-4cd693160918.mp3",
+  "M/upload%2Fafa3c5ea-3b95-46c0-96cc-5707f711e6d9.mp3"
+ ],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F4d3d9108-987d-45de-b2f1-55aee5edcfd8_seed0.mp4",
+ "primeiro": "M/upload%2F14036f69-e689-4a7f-bfd5-20419289619f.png",
+ "curt": 75
+}

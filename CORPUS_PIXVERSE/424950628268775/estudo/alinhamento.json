@@ -1,0 +1,18 @@
+{
+ "pares": [],
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "duracao_pedida_s": null,
+ "duracao_medida_s": 15.04,
+ "camera_pedida": [
+  "close",
+  "orbita"
+ ],
+ "camera_medida": [
+  "pan",
+  "zoom_in"
+ ],
+ "camera_em_comum": [],
+ "eventos_medidos": 5,
+ "marcas_pedidas": 0
+}
