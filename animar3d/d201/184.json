@@ -1,0 +1,18 @@
+{
+ "numero": 184,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\images (1).jpg",
+ "nome": "images (1).jpg",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "montagem",
+ "modo": "ilustracao",
+ "objetos": 26,
+ "largura": 640,
+ "altura": 358,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\184.mp4",
+ "explicacao": "os objetos chegam voando do fundo e se montam",
+ "segundos_para_fazer": 7.8,
+ "episodio_gep": "vida:ep_7fd1eebcaa92e70d"
+}

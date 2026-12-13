@@ -1,0 +1,18 @@
+{
+ "numero": 5,
+ "grupo": "c43",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\005.png",
+ "nome": "005.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "montagem",
+ "modo": "ilustracao",
+ "objetos": 10,
+ "largura": 640,
+ "altura": 628,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\c43\\005.mp4",
+ "explicacao": "os objetos chegam voando do fundo e se montam",
+ "segundos_para_fazer": 4.8,
+ "episodio_gep": "vida:ep_e48f3603df9ecd24"
+}

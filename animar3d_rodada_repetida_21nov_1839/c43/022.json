@@ -1,0 +1,18 @@
+{
+ "numero": 22,
+ "grupo": "c43",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\022.png",
+ "nome": "022.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "orbita",
+ "modo": "ilustracao",
+ "objetos": 16,
+ "largura": 596,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\c43\\022.mp4",
+ "explicacao": "a câmera gira em volta e as camadas se separam",
+ "segundos_para_fazer": 9.5,
+ "episodio_gep": "vida:ep_83abbbc37f26097d"
+}

@@ -1,0 +1,18 @@
+{
+ "numero": 30,
+ "grupo": "c43",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\030.png",
+ "nome": "030.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "onda",
+ "modo": "ilustracao",
+ "objetos": 26,
+ "largura": 612,
+ "altura": 638,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\c43\\030.mp4",
+ "explicacao": "uma onda passa e levanta os objetos para frente",
+ "segundos_para_fazer": 14.8,
+ "episodio_gep": "vida:ep_8c6fca4651be66cb"
+}
