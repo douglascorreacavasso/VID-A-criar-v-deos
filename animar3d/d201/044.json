@@ -1,0 +1,18 @@
+{
+ "numero": 44,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\044.png",
+ "nome": "044.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "orbita",
+ "modo": "foto",
+ "objetos": 1,
+ "largura": 640,
+ "altura": 480,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\044.mp4",
+ "explicacao": "a câmera gira em volta e as camadas se separam",
+ "segundos_para_fazer": 2.4,
+ "episodio_gep": "vida:ep_f9847c296524db86"
+}

@@ -1,0 +1,18 @@
+{
+ "numero": 48,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\10590612e4c0f28c37cef944cd2cd874.jpg",
+ "nome": "10590612e4c0f28c37cef944cd2cd874.jpg",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "flutuar",
+ "modo": "foto",
+ "objetos": 1,
+ "largura": 512,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\048.mp4",
+ "explicacao": "objetos flutuam e inclinam em profundidade, com sombra",
+ "segundos_para_fazer": 8.0,
+ "episodio_gep": "vida:ep_686e214f24fa74f9"
+}
