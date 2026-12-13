@@ -1,0 +1,18 @@
+{
+ "numero": 83,
+ "grupo": "d201",
+ "original": "C:\\Users\\Douglas\\Downloads\\DESAFIO IMAGENS\\MAIS DIFICIL\\Captura de tela 2026-03-15 151507.png",
+ "nome": "Captura de tela 2026-03-15 151507.png",
+ "origem": "programa VID&A, Animar 3D (fora do Nerael; sem modelo de fora)",
+ "roteiro": "giro3d",
+ "modo": "foto",
+ "objetos": 1,
+ "largura": 302,
+ "altura": 640,
+ "segundos": 6.0,
+ "placa": true,
+ "arquivo": "E:\\PROJETOS NERAEL\\10 - VID&A (videos)\\animar3d\\d201\\083.mp4",
+ "explicacao": "cada objeto gira em 3D, um depois do outro",
+ "segundos_para_fazer": 2.7,
+ "episodio_gep": "vida:ep_2909643e145aefdc"
+}
