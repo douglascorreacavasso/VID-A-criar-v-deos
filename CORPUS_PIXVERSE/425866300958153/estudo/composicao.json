@@ -1,0 +1,81 @@
+{
+ "idioma": "en",
+ "tamanho": 13633,
+ "formato": {
+  "proporcao": "9:16",
+  "duracao_s": 23
+ },
+ "referencias": {
+  "@audio1": {
+   "tipo": "audio",
+   "mencoes": 2,
+   "papeis": {
+    "movimento": 1
+   },
+   "papel": "musica"
+  },
+  "@audio2": {
+   "tipo": "audio",
+   "mencoes": 2,
+   "papeis": {
+    "movimento": 1
+   },
+   "papel": "musica"
+  }
+ },
+ "trechos": [],
+ "secoes": [
+  "VISUAL STYLE",
+  "CHARACTERS",
+  "A — LEAD SINGER / CENTER",
+  "B — TEAMMATE",
+  "C — TEAMMATE",
+  "OPENING — INSTRUMENTAL FASHION INTRO",
+  "JUKEBOX PERFORMANCE — VOCALS BEGIN",
+  "CHROME COUNTER — CLOSE PERFORMANCE AND INTERACTION",
+  "CHECKERBOARD DANCE BREAK",
+  "B — A — C",
+  "GRAPHICS FOLLOW PHYSICAL MOVEMENT",
+  "CHORUS / HIGH-ENERGY VOCAL SECTION",
+  "FINAL LOOP — RETURN TO THE OPENING WORLD",
+  "FINAL POSTER FREEZE",
+  "GRAPHIC LANGUAGE",
+  "AUDIO / LIP-SYNC — HIGHEST PRIORITY",
+  "CONTINUITY"
+ ],
+ "camera": {
+  "zoom_in": 1,
+  "orbita": 2,
+  "travelling": 8,
+  "plano_medio": 3
+ },
+ "transicao": {
+  "corte": 1,
+  "flash": 5,
+  "continua": 2,
+  "match_cut": 2
+ },
+ "som": {
+  "musica": 21,
+  "sfx": 5,
+  "labial": 23
+ },
+ "estilo": {
+  "cinema": 2,
+  "anime": 2,
+  "clipe": 6,
+  "anuncio": 3,
+  "realista": 3,
+  "retro": 24
+ },
+ "negativos": [
+  "Do not predict or pre-assign any lyrics or vocal timing from this prompt",
+  "Do not interrupt an active lyric for the photo",
+  "Do not suddenly teleport back to the booth",
+  "Do not force song-title typography or lyric captions",
+  "Do not let decorative graphics float randomly",
+  "Do not predefine or assume any lyrics in this prompt",
+  "No vocals / instrumental / musical pause:"
+ ],
+ "resumo": "Formato: proporcao 9:16, duracao_s 23. Referências: @audio1 = música; @audio2 = música. Câmera: acompanhar, plano médio, girar em volta, aproximar. Transições: clarão, sem cortes, transformação, corte seco. Som: labial, musica, sfx. 7 proibições (ex.: Do not predict or pre-assign any lyrics or vocal timing from this prompt)."
+}

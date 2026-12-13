@@ -1,0 +1,22 @@
+{
+ "feed_id": "426056732636406",
+ "titulo": "Sweet Revenge: Not Your Angel",
+ "modelo": "seedance-2.5",
+ "modo": "fusion",
+ "qual": "720p",
+ "prop": "9:16",
+ "dur": 30,
+ "som": 1,
+ "tpl": "",
+ "fotos": [
+  "M/pixverse%2Fi2i%2Fori%2F9abc6fe5-f07b-4dd3-b60e-d765b8ae2d4b.png"
+ ],
+ "videos_ref": [],
+ "audios_ref": [
+  "M/upload%2F6ca431c9-18a3-43e4-908b-cbaebb55d2c7.mp3",
+  "M/upload%2F524a59af-348e-4487-9d46-5544a1d99ce8.mp3"
+ ],
+ "video": "M/pixverse%2Fmp4%2Fmedia%2Fweb%2Fori%2F209c196c-4f75-447e-9cbf-950933eb55bb_seed0.mp4",
+ "primeiro": "M/pixverse%2Fvideo%2Fframe%2F5ddb7e4e-834c-4111-a738-7599343cfdfb.jpg",
+ "curt": 96
+}

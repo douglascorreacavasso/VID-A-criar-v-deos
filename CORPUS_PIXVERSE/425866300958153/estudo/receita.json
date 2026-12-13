@@ -1,0 +1,100 @@
+[
+ {
+  "duracao": 4.46,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#341510",
+   "#b08470",
+   "#815745"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 1.46,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#341510",
+   "#b08470",
+   "#815745"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 6.83,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#341510",
+   "#b08470",
+   "#815745"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.63,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#f7f3f3",
+   "#f8f5f5",
+   "#f9f7f7"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 5.95,
+  "camera": "na_mao",
+  "camera_medida": "na_mao",
+  "transicao": "cortina",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#f7f3f3",
+   "#f8f5f5",
+   "#f9f7f7"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 3.29,
+  "camera": "pan",
+  "camera_medida": "pan",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#ede8ea",
+   "#2f3336",
+   "#9b8086"
+  ],
+  "texto": ""
+ },
+ {
+  "duracao": 0.42,
+  "camera": "fixa",
+  "camera_medida": "fixa",
+  "transicao": "corte",
+  "refs": [],
+  "papeis": [],
+  "paleta": [
+   "#060607",
+   "#ad6150",
+   "#b7a296"
+  ],
+  "texto": ""
+ }
+]

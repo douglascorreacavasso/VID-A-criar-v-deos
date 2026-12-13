@@ -1,0 +1,54 @@
+{
+ "pedido_resumo": "Formato: proporcao 9:16, duracao_s 28. Referências: @audio1 = música; @audio2 = música; @image1 = rosto/identidade. Linha do tempo em 12 trechos: 0–2.2s [@audio1,@image1] close, plano geral, afastar | 2.2–4.54s  close, acompanhar | 4.54–6.52s  close, aproximar | 6.52–8.24s  câmera na mão, girar em volta, plano médio | 8.24–11.68s  close | 11.68–14.289s [@audio1] close | 14.289–16s [@audio2] close | 16–19.1s  close, plano geral, acompanhar | 19.1–22.02s  close | 22.02–24s  câmera na mão | 24–26.3s [@image1] close, plano médio, acompanhar | 26.3–27.899s [@audio1,@audio2,@image1] câmera lenta, close, plano geral. Câmera: close, acompanhar, plano geral, afastar, câmera na mão. Transições: corte seco, passar pelo preto, clarão, algo passa na frente e esconde a troca. Som: dialogo, labial, musica, sfx.",
+ "idioma": "zh",
+ "trechos": 12,
+ "referencias": {
+  "@audio1": "musica",
+  "@audio2": "musica",
+  "@image1": "identidade"
+ },
+ "medido": {
+  "duracao_s": 28.04,
+  "proporcao": "9:16",
+  "cortes": 27,
+  "trocas_escondidas_s": [
+   14.75,
+   26.58
+  ],
+  "cameras": [
+   "tilt",
+   "fixa",
+   "zoom_out",
+   "zoom_out",
+   "zoom_out",
+   "fixa",
+   "na_mao",
+   "pan",
+   "orbita",
+   "na_mao",
+   "zoom_out",
+   "orbita",
+   "na_mao",
+   "fixa",
+   "zoom_out",
+   "zoom_out",
+   "fixa",
+   "na_mao",
+   "pan",
+   "tilt",
+   "fixa",
+   "pan",
+   "pan",
+   "tilt",
+   "fixa",
+   "zoom_in",
+   "zoom_out",
+   "fixa"
+  ],
+  "cena_media_s": 1.0,
+  "som": true
+ },
+ "nota_tempo": 0.874,
+ "erro_medio_s": 0.19,
+ "pecas": 12
+}

@@ -1,0 +1,128 @@
+{
+ "pares": [
+  {
+   "pedido_s": 14.654,
+   "medido_s": 14.88,
+   "tipo": "corte",
+   "erro_s": 0.23
+  },
+  {
+   "pedido_s": 0.0,
+   "medido_s": 3.42,
+   "tipo": "corte",
+   "erro_s": 3.42
+  },
+  {
+   "pedido_s": 0.0,
+   "medido_s": 3.42,
+   "tipo": "corte",
+   "erro_s": 3.42
+  },
+  {
+   "pedido_s": 1.6,
+   "medido_s": 3.42,
+   "tipo": "corte",
+   "erro_s": 1.82
+  },
+  {
+   "pedido_s": 4.5,
+   "medido_s": 4.605,
+   "tipo": "dissolver",
+   "erro_s": 0.11
+  },
+  {
+   "pedido_s": 7.18,
+   "medido_s": 7.79,
+   "tipo": "troca",
+   "erro_s": 0.61
+  },
+  {
+   "pedido_s": 8.72,
+   "medido_s": 9.21,
+   "tipo": "corte",
+   "erro_s": 0.49
+  },
+  {
+   "pedido_s": 10.54,
+   "medido_s": 10.42,
+   "tipo": "corte",
+   "erro_s": -0.12
+  },
+  {
+   "pedido_s": 12.8,
+   "medido_s": 13.21,
+   "tipo": "corte",
+   "erro_s": 0.41
+  },
+  {
+   "pedido_s": 13.64,
+   "medido_s": 13.21,
+   "tipo": "corte",
+   "erro_s": -0.43
+  },
+  {
+   "pedido_s": 17.0,
+   "medido_s": 16.62,
+   "tipo": "corte",
+   "erro_s": -0.38
+  },
+  {
+   "pedido_s": 19.1,
+   "medido_s": 18.96,
+   "tipo": "corte",
+   "erro_s": -0.14
+  },
+  {
+   "pedido_s": 22.25,
+   "medido_s": 21.79,
+   "tipo": "corte",
+   "erro_s": -0.46
+  },
+  {
+   "pedido_s": 25.28,
+   "medido_s": 25.46,
+   "tipo": "corte",
+   "erro_s": 0.18
+  },
+  {
+   "pedido_s": 27.56,
+   "medido_s": 27.71,
+   "tipo": "corte",
+   "erro_s": 0.15
+  }
+ ],
+ "nota_tempo": 0.635,
+ "erro_medio_s": 0.82,
+ "duracao_pedida_s": 30,
+ "duracao_medida_s": 30.04,
+ "camera_pedida": [
+  "aerea",
+  "camera_lenta",
+  "close",
+  "fixa",
+  "orbita",
+  "plano_geral",
+  "plano_medio",
+  "primeira_pessoa",
+  "tilt",
+  "travelling",
+  "zoom_in"
+ ],
+ "camera_medida": [
+  "fixa",
+  "na_mao",
+  "orbita",
+  "pan",
+  "tilt",
+  "zoom_in",
+  "zoom_out"
+ ],
+ "camera_em_comum": [
+  "fixa",
+  "orbita",
+  "tilt",
+  "zoom_in"
+ ],
+ "eventos_medidos": 30,
+ "marcas_pedidas": 15
+}

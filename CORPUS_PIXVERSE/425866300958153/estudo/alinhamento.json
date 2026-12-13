@@ -1,0 +1,22 @@
+{
+ "pares": [],
+ "nota_tempo": null,
+ "erro_medio_s": null,
+ "duracao_pedida_s": 23,
+ "duracao_medida_s": 23.04,
+ "camera_pedida": [
+  "orbita",
+  "plano_medio",
+  "travelling",
+  "zoom_in"
+ ],
+ "camera_medida": [
+  "fixa",
+  "na_mao",
+  "pan",
+  "tilt"
+ ],
+ "camera_em_comum": [],
+ "eventos_medidos": 13,
+ "marcas_pedidas": 0
+}

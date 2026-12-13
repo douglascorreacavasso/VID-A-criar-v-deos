@@ -1,0 +1,284 @@
+{
+ "idioma": "zh",
+ "tamanho": 4052,
+ "formato": {
+  "proporcao": "9:16",
+  "duracao_s": 28
+ },
+ "referencias": {
+  "@audio1": {
+   "tipo": "audio",
+   "mencoes": 5,
+   "papeis": {
+    "identidade": 2,
+    "estilo": 1,
+    "objeto": 1
+   },
+   "papel": "musica"
+  },
+  "@audio2": {
+   "tipo": "audio",
+   "mencoes": 5,
+   "papeis": {
+    "estilo": 4,
+    "identidade": 2,
+    "objeto": 1
+   },
+   "papel": "musica"
+  },
+  "@image1": {
+   "tipo": "image",
+   "mencoes": 4,
+   "papeis": {
+    "identidade": 9,
+    "estilo": 3
+   },
+   "papel": "identidade"
+  }
+ },
+ "trechos": [
+  {
+   "t0": 0.0,
+   "t1": 2.2,
+   "titulo": "",
+   "refs": [
+    "@audio1",
+    "@image1"
+   ],
+   "camera": [
+    "close",
+    "plano_geral",
+    "zoom_out"
+   ],
+   "transicao": [
+    "cortina"
+   ],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|器乐起势\n运镜:固定超近景后突然拉远,电梯铁栅打开形成真实遮挡转场。\n景别:银色吊坠大特写转20mm低机位中全景。\n主体:@图片1主角站在老式货梯正中,两手插袋,头微低。\n动作:吊坠先随呼吸轻晃;栅门“哐”地打开,他抬眼直视镜头,右脚向前半步,朋友只在深处靠墙点头,不抢主体。\n光影:顶置冷白灯管,直闪瞬爆,金属内壁出现刺眼硬反光;第一记军鼓插2帧青白负片。\n音效:只保留@音频1与铁栅机械声;右下角弹出手拨吊坠的黑底小窗。\n镜头02|"
+  },
+  {
+   "t0": 2.2,
+   "t1": 4.54,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "travelling"
+   ],
+   "transicao": [
+    "flash"
+   ],
+   "som": [
+    "labial",
+    "musica",
+    "sfx"
+   ],
+   "texto": "|前奏至“Turn it up”\n运镜:贴地倒退跟拍,歌词出现时crash zoom到脸。\n景别:鞋部特写转低机位近景。\n主体:主角从雨后窄巷迎面走来,墨镜可在手中,不遮嘴。\n动作:球鞋踩入浅水坑,水滴向镜头飞;他顺势抬头,在可辨“Turn it up”处准确对口型,食指向上旋半圈再指镜头,动作收在强拍。\n光影:冷灰墙面、湿地直闪白斑、远处暗红尾灯;两次闪光间保持脸部清楚。\n音效:原歌曲优先,叠轻微水声;后期粗体贴纸“TURN IT UP”从墙后弹出半拍,不遮脸。\n镜头03|"
+  },
+  {
+   "t0": 4.54,
+   "t1": 6.52,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "zoom_in"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|“Ice on the bezel, boy talking baloney”\n运镜:黑幕棚内鱼眼快速推近,主镜持续,不碎切嘴型。\n景别:胸像近景。\n主体:主角正面对镜头演唱,银链、手表与Grillz成为高光点。\n动作:随每半拍压肩点头;唱到“Ice/bezel”抬腕靠近镜头,唱到句尾用拇指掠过下唇短暂露出Grillz,手立即放下保证嘴型可见。\n光影:吸光纯黑背景,正面硬闪,金属高光溢出,皮肤保留真实纹理。\n音效:只保留原唱;左上腕表微距、右下Grillz微距各闪半拍;军鼓触发0.1秒X-Ray。\n镜头04|"
+  },
+  {
+   "t0": 6.52,
+   "t1": 8.24,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "na_mao",
+    "orbita",
+    "plano_medio"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|“Step back... I walk with the trophy”\n运镜:24mm手持环绕约90度。\n景别:车库中景。\n主体:主角与两名黑衣同伴位于低趴黑色改装跑车前。\n动作:主角先随歌词后撤半步,紧接向镜头走两步;两位同伴自然让开形成通道,其中一人碰肩后指向他;“trophy”落点主角举起吊坠又放回胸口。\n光影:车库荧光灯、车漆冷银反射、大灯从背后勾轮廓,直闪冻结最后一步。\n音效:鞋底、水泥回声轻铺;“TROPHY”银色复印字在人物背后闪半拍。\n镜头05|"
+  },
+  {
+   "t0": 8.24,
+   "t1": 11.68,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close"
+   ],
+   "transicao": [
+    "corte"
+   ],
+   "som": [
+    "labial",
+    "musica",
+    "sfx"
+   ],
+   "texto": "|连续主歌\n运镜:同方向三次鼓点匹配切:车库车窗横移→电梯正面→黑幕侧前方;人物脸部大小与行进方向保持一致。\n景别:中近景为主,插入手部大特写。\n主体:始终为同一主角,连续准确对口型。\n动作:车内单手扶方向盘、另一手向下压拍;匹配切到电梯继续同一手势,再切黑幕扶一下墨镜后摊开双手。背景朋友只做点头、整理袖口和碰拳,互动松弛。\n光影:仪表盘冷蓝微光→电梯白灯→黑幕直闪;重拍做“正常画面/2帧负片/正常画面”。\n音效:严格保留歌词和呼吸;左侧竖窗插轮毂慢转、尾喉冷雾,不能盖住主画面嘴部。\n镜头06|"
+  },
+  {
+   "t0": 11.68,
+   "t1": 14.289,
+   "titulo": "",
+   "refs": [
+    "@audio1"
+   ],
+   "camera": [
+    "close"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|“Push on the pedal...rolling/Hold up”\n运镜:跑车侧面低位平移,随后手掌逼近镜头形成遮挡。\n景别:踏板特写→驾驶位近景→手掌大特写。\n主体:主角坐驾驶位。\n动作:“pedal”时鞋尖下压踏板但车辆只缓慢滑行;“rolling”时他看向后视镜并用手腕打拍;13.400秒附近“Hold up”猛然抬掌完全盖住镜头,动作停住。\n光影:车内冷暗、仪表与银链闪光,掌心遮挡后画面近黑。\n音效:发动机低鸣压低于原曲;@音频1最后一个音节完整保留。\n镜头07|"
+  },
+  {
+   "t0": 14.289,
+   "t1": 16.0,
+   "titulo": "",
+   "refs": [
+    "@audio2"
+   ],
+   "camera": [
+    "close"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|@音频2“Let’s get it/Look at the ring...”\n运镜:手掌向侧面甩开,遮挡后无缝进入铁丝网天台,低机位急推。\n景别:超广角中近景。\n主体:主角迎风站在铁网前,两名同伴分列远后方。\n动作:“Let’s get it”时甩开手掌并前倾;提到“ring”时抬手展示戒指,另一手拉住外套领口,眼睛持续锁定镜头。\n光影:深蓝灰城市暗影、冷白直闪、尾灯红扫过铁网;吊坠被风吹动。\n音效:@音频2无缝续上;右上小窗为戒指与吊坠微距,字幕“LET’S GET IT”只出现半拍。\n镜头08|"
+  },
+  {
+   "t0": 16.0,
+   "t1": 19.1,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close",
+    "plano_geral",
+    "travelling"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|“...whole city talking/see the way that I’m walking...”\n运镜:20mm正面倒退跟拍,经过桥柱时做两次自然遮挡匹配切。\n景别:全身中全景转胸像近景。\n主体:主角沿立交桥下白线走向镜头,同伴在后方错落跟随。\n动作:每两拍落一步,肩膀与手腕松弛压拍;唱到“walking”侧身半圈仍保持脸朝镜头,同伴自然碰肩、交换眼神,不做齐舞。\n光影:混凝土梁柱、冷钠灯、湿地反射;遮挡后分别短切窄巷与车库,但步伐连续。\n音效:原唱优先,脚步只在歌词缝隙可闻;底部横条弹出鞋、水面倒影与裤链三个插镜。\n镜头09|"
+  },
+  {
+   "t0": 19.1,
+   "t1": 22.02,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "close"
+   ],
+   "transicao": [],
+   "som": [
+    "dialogo",
+    "labial",
+    "sfx"
+   ],
+   "texto": "|中段快嘴连续句\n运镜:黑幕棚35mm近景,摄影机以小弧线绕行;只在强拍切同角度侧前方。\n景别:近景与极近景。\n主体:主角独自演唱,嘴部无遮挡。\n动作:右手从胸前横扫、左手扶链,接着身体微蹲再起;每个动作都完成后再切镜,不让手遮脸。句末露出克制冷笑与Grillz。\n光影:纯黑吞光背景,三次硬闪分别冻结手、链、眼神;彩色主画面中插1帧高反差复印肖像。\n音效:保持真实快嘴口型;无新增对白。\n镜头10|"
+  },
+  {
+   "t0": 22.02,
+   "t1": 24.0,
+   "titulo": "",
+   "refs": [],
+   "camera": [
+    "na_mao"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|“One single move...whole crowd screaming”\n运镜:手持穿过同伴肩膀进入车库群像,随后轻微抬升。\n景别:24mm中广角。\n主体:主角居中,四名街头同伴围绕但不复制、不抢唱。\n动作:主角做一个干脆的向下压手动作;同伴在下一拍才集体向前半步、举手回应,形成“主角动作→人群回应”,有人短暂把旧数码相机举到眼前拍他。\n光影:跑车大灯背光、机顶直闪连续三次,每次人物姿态自然变化;最后一次闪光切成红黑网点杂志页。\n音效:原曲“crowd screaming”位置叠极轻现场欢呼,不盖人声;背景大字“WHOLE CROWD”位于人物后方。\n镜头11|"
+  },
+  {
+   "t0": 24.0,
+   "t1": 26.3,
+   "titulo": "",
+   "refs": [
+    "@image1"
+   ],
+   "camera": [
+    "close",
+    "plano_medio",
+    "travelling"
+   ],
+   "transicao": [],
+   "som": [
+    "sfx"
+   ],
+   "texto": "|尾句与“crown”听辨段\n运镜:雨巷背后跟拍,主角回头时snap zoom。\n景别:背面中景转侧脸特写。\n主体:主角背对镜头走两步,参考@图片1背视图保持发辫、夹克背片与裤型一致。\n动作:唱到“crown”附近半侧身回头,食指轻点太阳穴,再抬下巴看镜头;同伴从巷口递来墨镜,他接住却不戴,顺手挂在领口,互动自然。\n光影:雨雾、硬闪轮廓光、水坑反射;闪光后短暂出现粗糙银色王冠涂鸦,绝不贴在头上。\n音效:原唱保持清楚;水滴、衣料声极轻。\n镜头12|"
+  },
+  {
+   "t0": 26.3,
+   "t1": 27.899,
+   "titulo": "",
+   "refs": [
+    "@audio1",
+    "@audio2",
+    "@image1"
+   ],
+   "camera": [
+    "camera_lenta",
+    "close",
+    "plano_geral",
+    "zoom_out"
+   ],
+   "transicao": [
+    "fade_preto",
+    "match_cut"
+   ],
+   "som": [
+    "musica",
+    "sfx"
+   ],
+   "texto": "|尾音“Yeah”与收束\n运镜:从侧脸极速后拉,经电梯铁栅退到走廊,栅门合拢。\n景别:近景退至远景。\n主体:主角站在电梯深处,最后仍直视镜头。\n动作:尾音时他抬手轻敲胸前吊坠;栅门合拢瞬间四角弹出跑车尾灯、Grillz、鞋踩水、天台剪影四个小窗;最后一拍所有窗口收拢成一张数码相机联系表快照。\n光影:冷白灯被铁栅切成条纹,最后一次硬闪过曝后跌入深黑;保留日期码“09 22”与红色“NO SIGNAL”贴纸,其他随机文字禁止出现。\n音效:歌曲自然结束,不截尾;栅门声与机械快门落在最后瞬态,随后立即黑场。\n统一约束:全片同一人物、同一发型、同一主服装、同一饰品逻辑;脸部、肤色、辫发长度稳定,五官不漂移,嘴型优先匹配@音频1与@音频2;手指数量正常,人体结构正确,车辆不变形,同伴数量稳定,不凭空出现或复制。禁止现代干净商业广告感、K-pop齐舞、赛博朋克未来城市、柔焦磨皮、塑料皮肤、慢动作滥用、无意义旋转、长时间glitch、字幕遮嘴、随机乱码、品牌LOGO与水印。真实摄影始终是底,负片、复印、贴纸、画中画只在重拍短暂出现。 @image1"
+  }
+ ],
+ "secoes": [],
+ "camera": {
+  "zoom_in": 1,
+  "zoom_out": 2,
+  "orbita": 1,
+  "travelling": 4,
+  "na_mao": 2,
+  "close": 17,
+  "plano_geral": 3,
+  "plano_medio": 2,
+  "camera_lenta": 1
+ },
+ "transicao": {
+  "corte": 1,
+  "fade_preto": 1,
+  "flash": 1,
+  "cortina": 1,
+  "match_cut": 1
+ },
+ "som": {
+  "musica": 3,
+  "dialogo": 1,
+  "sfx": 13,
+  "labial": 4
+ },
+ "estilo": {
+  "clipe": 3,
+  "anuncio": 1,
+  "realista": 2,
+  "retro": 1
+ },
+ "negativos": [],
+ "resumo": "Formato: proporcao 9:16, duracao_s 28. Referências: @audio1 = música; @audio2 = música; @image1 = rosto/identidade. Linha do tempo em 12 trechos: 0–2.2s [@audio1,@image1] close, plano geral, afastar | 2.2–4.54s  close, acompanhar | 4.54–6.52s  close, aproximar | 6.52–8.24s  câmera na mão, girar em volta, plano médio | 8.24–11.68s  close | 11.68–14.289s [@audio1] close | 14.289–16s [@audio2] close | 16–19.1s  close, plano geral, acompanhar | 19.1–22.02s  close | 22.02–24s  câmera na mão | 24–26.3s [@image1] close, plano médio, acompanhar | 26.3–27.899s [@audio1,@audio2,@image1] câmera lenta, close, plano geral. Câmera: close, acompanhar, plano geral, afastar, câmera na mão. Transições: corte seco, passar pelo preto, clarão, algo passa na frente e esconde a troca. Som: dialogo, labial, musica, sfx."
+}

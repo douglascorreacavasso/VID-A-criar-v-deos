@@ -1,0 +1,215 @@
+Seedance 2.5 | American Retro Diner × Vintage Girl Group MV
+Create a vertical 9:16 music video, approximately 23 seconds long, in a 1950s–60s American Retro Diner × Rockabilly Pop × Vintage Girl Group style.
+Strictly follow the actual timing, vocals, instrumental sections, pauses, drum hits, transitions, and energy changes of @audio1 and @audio2. The uploaded audio is the only soundtrack.
+Do not predict or pre-assign any lyrics or vocal timing from this prompt.
+Whenever real vocals are present in the uploaded audio, Singer A must perform accurate audio-driven lip sync. During instrumental intros, breaks, pauses, or dance sections, Singer A must stop lip-syncing naturally and the visuals should shift toward choreography, character interaction, props, camera movement, and graphic animation.
+VISUAL STYLE
+Cherry red × cream white × mint green × soft pink × chrome silver.
+A single connected vintage American diner featuring red leather booths, chrome counters, black-and-white checkerboard flooring, a glowing vintage jukebox, glass milkshake cups, cherry motifs, warm pink neon reflections, chrome furniture, and nostalgic diner lighting.
+35mm film grain, soft halation, occasional direct flash, subtle wide-angle fisheye distortion, glossy vintage advertising photography, and 1950s–60s teen-pop magazine aesthetics.
+The entire MV takes place inside the same diner:
+Red Booth → Jukebox → Chrome Counter → Checkerboard Dance Floor → back toward the Jukebox / Booth.
+All locations must feel physically connected. Characters move naturally between them instead of suddenly appearing in new places.
+CHARACTERS
+A — LEAD SINGER / CENTER
+Adult fair-skinned Western woman inspired by the uploaded reference image. Voluminous long blonde curls, small white bow hair accessories, light-colored eyes, refined retro makeup.
+Cream fitted short-sleeve top with a cherry graphic, red plaid pleated skirt, white socks, vintage red-and-white shoes, silver heart necklace.
+A is the only lead singer.
+B — TEAMMATE
+Adult woman with copper-red curls, mint-green vintage knit top, cream high-waisted skirt, vintage shoes.
+Playful personality, expressive reactions, finger snaps, skirt movement, and natural interaction with A.
+C — TEAMMATE
+Adult woman with a dark-brown high ponytail, pink-and-cream retro top, red high-waisted bottoms, white vintage shoes.
+More rhythmic and energetic, often initiating prop interactions, camera play, and choreography.
+A performs all lead-vocal lip sync. B and C mainly perform choreography, reactions, playful interactions, and groove. They only join vocally if the uploaded audio clearly contains group vocals, backing vocals, or crowd-style chants.
+OPENING — INSTRUMENTAL FASHION INTRO
+If the beginning of the uploaded audio is instrumental, all three women keep natural relaxed mouths and do not lip-sync.
+Open on a polished 1960s diner fashion portrait.
+A sits in the center of a red leather booth with her legs naturally crossed, holding a tall cherry milkshake.
+B sits slightly behind her on the left edge of the neighboring booth.
+C stands farther back on the right beside a chrome table.
+Use a 20mm subtle fisheye lens.
+Build clear visual depth:
+milkshake in foreground → A in center → B and C at different depths → jukebox and checkerboard floor in background.
+On the first beats, A looks through the striped straw toward the camera.
+Eyes lift first → subtle eyebrow raise → fingers rotate the straw → small shoulder groove.
+The curved glass of the milkshake briefly refracts one of her eyes like a playful vintage beauty advertisement.
+A cream hand-drawn line traces half of the glass rim, then disappears.
+On the next beats, B reaches from behind as if trying to steal A’s milkshake.
+A smoothly moves the glass away.
+C laughs and lightly taps B’s hand.
+A removes the decorative cherry from the milkshake.
+She briefly holds it beside one eye for a playful fashion pose.
+B and C lean slightly closer, creating a layered triangular composition around A.
+A suddenly moves the real cherry toward the fisheye lens.
+As it approaches:
+black hand-drawn outline → small white sparkle → short yellow motion lines.
+The real cherry fills the entire frame.
+CHERRY → JUKEBOX MATCH CUT
+The red circular shape shrinks and becomes a red selection button on the vintage jukebox.
+C’s finger is already beside the button.
+She presses it.
+The camera quickly travels upward along the jukebox chrome trim.
+The jukebox lights react to the actual musical beat:
+cherry red → cream yellow → mint green.
+Short cream-colored animated outlines trace different sections of the jukebox as the lights activate.
+A, B, and C have naturally moved from the booth to the jukebox through the visible diner aisle.
+If the music is still instrumental, perform a short dance tease:
+A: heel tap → hip bounce → shoulder roll.
+B: finger snap → side step → small skirt flick.
+C: cross step → shoulder bounce → return to neutral.
+The camera slowly pushes toward A.
+On the exact frame when the first real vocal begins in the uploaded audio, A begins lip-syncing for the first time.
+JUKEBOX PERFORMANCE — VOCALS BEGIN
+Once vocals begin, A becomes the clear visual center.
+Use a 35mm frontal tracking shot.
+A moves away from the jukebox toward the camera while maintaining precise lip sync.
+Her performance combines:
+two forward steps → heel tap → hip shift → shoulder bounce → finger snap → quarter turn → return to camera.
+B and C remain layered behind her.
+B grooves beside the jukebox with two shoulder accents.
+C slides her fingers along a chrome edge, turns, and follows.
+If A picks up the milkshake again, she keeps it around chest or waist level so her mouth remains visible.
+She may only take a quick sip during a genuine vocal pause or instrumental gap.
+A can bring a cherry close to the camera on a strong beat.
+A tiny animated cherry briefly bounces beside the real cherry and immediately disappears.
+The camera tracks the trio naturally toward the adjacent chrome counter.
+CHROME COUNTER — CLOSE PERFORMANCE AND INTERACTION
+Track smoothly along the chrome counter.
+A naturally sits on a metal barstool and rotates only about one quarter turn toward the camera.
+Whenever vocals continue, A maintains clear frontal or three-quarter lip sync.
+Performance:
+toe tap → shoulder accent → lean left → return upright → tap fingers twice on the chrome counter.
+B approaches from the left holding a french fry playfully near A.
+A keeps singing, glances sideways at B, gently pushes B’s hand away, then immediately reconnects with the camera.
+C prepares a vintage instant camera on the right.
+Do not interrupt an active lyric for the photo.
+Wait for a genuine phrase ending, pause, or strong drum accent in the uploaded music.
+Then C presses the shutter.
+POLAROID FLASH.
+The frame briefly becomes a cream-colored Polaroid composition.
+A, B, and C continue moving inside the Polaroid rather than becoming completely static.
+Add a tiny cherry sticker, subtle red halftone texture, and one chrome sparkle around the border.
+The Polaroid slides out in the same direction as the camera movement and reveals the live-action scene underneath.
+CHECKERBOARD DANCE BREAK
+Whenever the real audio enters an instrumental break or obvious dance section, A naturally stops lead-vocal mouth movement.
+The trio moves from the chrome counter through the visible diner floor onto the central black-and-white checkerboard area.
+Use a low 24mm full-body shot.
+Formation:
+B — A — C
+First choreography phrase:
+side step → heel tap → finger snap → opposite side step → hip accent → half turn → return front.
+Second phrase:
+cross step → small kick → skirt turn → clap → shoulder bounce → three women step forward together.
+The movement should feel elastic, playful, and authentically Rockabilly × 1960s Girl Group, not sharp modern K-pop choreography.
+The camera tracks backward and gradually performs a smooth 60-degree orbit.
+Hair and skirts move naturally during turns.
+GRAPHICS FOLLOW PHYSICAL MOVEMENT:
+Heel tap → one tiny cherry bounces beside the shoe.
+Clap → quick white starburst.
+Skirt turn → two yellow hand-drawn motion arcs.
+Forward step → short red speed lines appear along the checkerboard edge.
+Every graphic lasts only a few frames.
+If the instrumental break is shorter than expected, reduce the choreography immediately rather than delaying the next vocal.
+When real vocals return, immediately return visual priority to A and resume accurate lip sync.
+CHORUS / HIGH-ENERGY VOCAL SECTION
+During the strongest vocal section, combine singing and moving choreography.
+A remains Center.
+First movement:
+hands open outward beside the face → heel tap → hip bounce → return center.
+B and C synchronize with slightly smaller movements.
+On the next phrase, A steps forward while B and C open diagonally backward, creating a shallow V formation.
+The camera tracks backward from a low angle.
+The trio then travels in a continuous curved path across the checkerboard floor.
+A remains frontal or three-quarter to the camera and keeps singing.
+B briefly uses a chrome pillar to make a natural half-turn.
+C circles around A’s outer side and changes position.
+A turns with the formation and quickly returns her face toward the camera.
+B and C move back toward A.
+B briefly places a hand on A’s shoulder.
+C approaches from the opposite side.
+The three continue moving:
+shoulder bounce → side step → glance at each other → smile → return eyes to camera.
+If the real audio contains a strong beat drop, A points downward.
+The camera follows the gesture rapidly toward floor level.
+All three perform:
+strong right-foot accent → knee bounce → return upright.
+On the beat:
+DIRECT FLASH → 2–3 frames of black-and-white vintage television texture → immediate return to full color.
+FINAL LOOP — RETURN TO THE OPENING WORLD
+Do not suddenly teleport back to the booth.
+The trio continues along the same curved dance route until the jukebox and original red booth naturally re-enter the background.
+The camera tracks backward in front of them.
+If vocals are still present, A continues precise lip sync.
+B and C gradually move closer from both sides.
+As A passes the original table, she naturally picks up the same cherry milkshake from the opening.
+She keeps the glass away from her mouth until the final vocal phrase has completely finished.
+At the final vocal ending or final strong musical accent, A gently raises the milkshake toward the camera.
+B and C lean toward her shoulders.
+Fast push-in into a tight three-person hero composition.
+FINAL POSTER FREEZE
+On the final musical hit:
+FREEZE FRAME.
+Keep all three women in realistic full color.
+Transform the background into a premium 1950s–60s American diner advertising poster:
+cream paper texture,
+red halftone,
+mint geometric shapes,
+chrome sparkle.
+Add a thin cream hand-drawn outline around the three women.
+Surround them with a controlled amount of:
+cherry illustrations,
+milkshake illustration,
+small starbursts,
+jukebox music lines,
+yellow motion arcs.
+Do not force song-title typography or lyric captions.
+After the freeze, briefly return to live action for approximately 0.15 seconds.
+A gives a subtle wink.
+B and C look toward A and smile.
+FILM FLASH → CUT TO BLACK.
+GRAPHIC LANGUAGE
+Use one consistent visual system throughout the MV:
+Cherry Red Circle — main visual motif.
+Cream Hand-Drawn Outline — character and prop emphasis.
+White Starburst — snaps, claps, and snare accents.
+Yellow Motion Line — fast physical movement.
+Red Halftone — freeze and flash moments.
+Polaroid Frame — playful trio interaction.
+Every animated graphic must be triggered by a real movement or musical accent.
+Do not let decorative graphics float randomly.
+Keep the overall balance approximately:
+80% live-action retro diner fashion MV
+20% graphic animation and editorial treatment.
+AUDIO / LIP-SYNC — HIGHEST PRIORITY
+Do not predefine or assume any lyrics in this prompt.
+Read @audio1 and @audio2 directly.
+Real vocals present:
+A performs precise audio-driven lip sync.
+No vocals / instrumental / musical pause:
+A naturally stops singing and the visual focus moves to choreography, interaction, props, camera movement, and graphics.
+Vocals return:
+immediately return to a clear frontal or three-quarter view of A and resume lip sync.
+B and C never perform the main lead vocal.
+Every continuous vocal passage must contain at least one clearly visible shot of A singing.
+Props must never obscure A’s mouth during active vocals.
+Prioritize cuts on:
+phrase endings,
+breaths,
+kick drums,
+snare hits,
+beat drops,
+instrumental transitions.
+Music always has priority over the planned choreography.
+If an actual musical section is shorter than expected, shorten the action rather than changing or delaying the lip sync.
+CONTINUITY
+A, B, and C are present from the first shot and remain the same three people throughout.
+Keep faces, hairstyles, outfits, and body proportions consistent.
+Physical route:
+Red Booth → Jukebox → Chrome Counter → Checkerboard Floor → Jukebox / Red Booth.
+Every transition must come from a real movement:
+Cherry Match Cut → Jukebox.
+Tracking movement → Chrome Counter.
+Polaroid transition → Dance Floor.
+Moving chorus choreography → return to opening area.
+The final result should feel like a genuinely audio-driven vintage girl-group music video: the instrumental intro establishes the girls, cherries, milkshake, and jukebox without premature lip sync; the moment real vocals begin, the camera prioritizes Singer A; instrumental sections naturally open into choreography and playful interactions; and the entire visual language remains consistent, polished, colorful, and unmistakably 1950s–60s American retro diner pop.
