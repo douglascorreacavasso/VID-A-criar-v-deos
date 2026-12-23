@@ -1,0 +1,24 @@
+{
+  "vida_pin": "4e3e43ee9fd555350aa89119f62b8ecec389be39",
+  "motor_medidor_proof": "3d559cf7d5604ce37b8b97440aa4adf32f6776a6",
+  "motor_criticos_proof": "afb471d123993f44cd9a1ca7d9155d3d2374cd0d",
+  "files": {
+    "medidor/motor.py": {
+      "original": "d930f1f896105cbeea6ef68b521535b7c9522e60ff08222af82bf8aad119ad9a",
+      "candidate": "486372b8ed341032bffbb498d1403d899926953865ef94265c18cbb738632174"
+    },
+    "medidor/criticos_puros.py": {
+      "original": "d1b4d5ea3df0cf420e503e729900a7e5512ee6806e3115a1a517edc506a1eed4",
+      "candidate": "d1b4d5ea3df0cf420e503e729900a7e5512ee6806e3115a1a517edc506a1eed4"
+    },
+    "criticos/motor.py": {
+      "original": "dec5d6b2418808ea9df7658aa0278d9a0d9bec704369eb7fcbe8e36216dafaa3",
+      "candidate": "0c24ca19bb75fafbabce15f2638dda22a9ef5b9c1ccf5644c31333921e063636"
+    },
+    "criticos/criticos_puros.py": {
+      "original": "ed666fdfe8d0a0ae69b07e07fcaea43c309a41da52a6ec2f61f223e1f037e534",
+      "candidate": "ed666fdfe8d0a0ae69b07e07fcaea43c309a41da52a6ec2f61f223e1f037e534"
+    }
+  },
+  "scope": "synthetic temporal metrics only; relative imports qualified"
+}

@@ -1,0 +1,547 @@
+{
+  "schema": "vida.motriz.temporal.ab.v1",
+  "predeclared": {
+    "match_tolerance_s": 0.35,
+    "review_threshold": 0.8,
+    "max_candidate_mae": 1e-12,
+    "minimum_false_accept_reduction": 2,
+    "holdout_seeds": [
+      442,
+      773
+    ]
+  },
+  "summary": {
+    "train": {
+      "cases": 8,
+      "abstained": 1,
+      "baseline": {
+        "f1_mae": 0.25,
+        "false_accept": 4,
+        "false_review": 0
+      },
+      "candidate": {
+        "f1_mae": 0.0,
+        "false_accept": 0,
+        "false_review": 0
+      }
+    },
+    "holdout": {
+      "cases": 16,
+      "abstained": 2,
+      "baseline": {
+        "f1_mae": 0.25,
+        "false_accept": 8,
+        "false_review": 0
+      },
+      "candidate": {
+        "f1_mae": 0.0,
+        "false_accept": 0,
+        "false_review": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "cluster_forward",
+      "target_events": [
+        0.5,
+        0.8,
+        2.1
+      ],
+      "candidate_events": [
+        0.7,
+        2.0,
+        2.3
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "cluster_reverse",
+      "target_events": [
+        0.5,
+        1.8,
+        2.2
+      ],
+      "candidate_events": [
+        0.6,
+        0.8,
+        2.0
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "valid",
+      "target_events": [
+        0.5,
+        1.4,
+        2.2
+      ],
+      "candidate_events": [
+        0.6,
+        1.5,
+        2.3
+      ],
+      "truth_f1": 1.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "timing_measured",
+      "advisory_refazer": false
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "missing",
+      "target_events": [
+        0.5,
+        1.4,
+        2.2
+      ],
+      "candidate_events": [
+        1.4
+      ],
+      "truth_f1": 0.5,
+      "baseline_f1": 0.5,
+      "candidate_f1": 0.5,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "extra",
+      "target_events": [
+        0.6,
+        2.2
+      ],
+      "candidate_events": [
+        0.5,
+        0.7,
+        2.0,
+        2.3
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "unplanned",
+      "target_events": [],
+      "candidate_events": [
+        0.8,
+        1.9
+      ],
+      "truth_f1": 0.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.0,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "empty",
+      "target_events": [],
+      "candidate_events": [],
+      "truth_f1": null,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "abster",
+      "advisory_refazer": false
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "disjoint",
+      "target_events": [
+        0.4,
+        0.6
+      ],
+      "candidate_events": [
+        1.8,
+        2.1
+      ],
+      "truth_f1": 0.0,
+      "baseline_f1": 0.0,
+      "candidate_f1": 0.0,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 211,
+      "split": "train",
+      "family": "duration",
+      "target_events": [
+        0.5,
+        1.4,
+        2.2
+      ],
+      "candidate_events": [
+        0.6,
+        1.5,
+        2.3
+      ],
+      "truth_f1": 1.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "timing_measured",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "cluster_forward",
+      "target_events": [
+        0.3333333333333333,
+        0.5833333333333334,
+        1.6666666666666667
+      ],
+      "candidate_events": [
+        0.5,
+        1.5833333333333333,
+        1.8333333333333333
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "cluster_reverse",
+      "target_events": [
+        0.3333333333333333,
+        1.4166666666666667,
+        1.75
+      ],
+      "candidate_events": [
+        0.4166666666666667,
+        0.5833333333333334,
+        1.5833333333333333
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "valid",
+      "target_events": [
+        0.3333333333333333,
+        1.0833333333333333,
+        1.75
+      ],
+      "candidate_events": [
+        0.4166666666666667,
+        1.1666666666666667,
+        1.8333333333333333
+      ],
+      "truth_f1": 1.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "timing_measured",
+      "advisory_refazer": false
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "missing",
+      "target_events": [
+        0.3333333333333333,
+        1.0833333333333333,
+        1.75
+      ],
+      "candidate_events": [
+        1.0833333333333333
+      ],
+      "truth_f1": 0.5,
+      "baseline_f1": 0.5,
+      "candidate_f1": 0.5,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "extra",
+      "target_events": [
+        0.4166666666666667,
+        1.75
+      ],
+      "candidate_events": [
+        0.3333333333333333,
+        0.5,
+        1.5833333333333333,
+        1.8333333333333333
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "unplanned",
+      "target_events": [],
+      "candidate_events": [
+        0.5833333333333334,
+        1.5
+      ],
+      "truth_f1": 0.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.0,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "empty",
+      "target_events": [],
+      "candidate_events": [],
+      "truth_f1": null,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "abster",
+      "advisory_refazer": false
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "disjoint",
+      "target_events": [
+        0.25,
+        0.4166666666666667
+      ],
+      "candidate_events": [
+        1.4166666666666667,
+        1.6666666666666667
+      ],
+      "truth_f1": 0.0,
+      "baseline_f1": 0.0,
+      "candidate_f1": 0.0,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 442,
+      "split": "holdout",
+      "family": "duration",
+      "target_events": [
+        0.3333333333333333,
+        1.0833333333333333,
+        1.75
+      ],
+      "candidate_events": [
+        0.4166666666666667,
+        1.1666666666666667,
+        1.8333333333333333
+      ],
+      "truth_f1": 1.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "timing_measured",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "cluster_forward",
+      "target_events": [
+        0.5,
+        0.8,
+        2.1
+      ],
+      "candidate_events": [
+        0.7,
+        2.0,
+        2.3
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "cluster_reverse",
+      "target_events": [
+        0.5,
+        1.8,
+        2.2
+      ],
+      "candidate_events": [
+        0.6,
+        0.8,
+        2.0
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "valid",
+      "target_events": [
+        0.5,
+        1.4,
+        2.2
+      ],
+      "candidate_events": [
+        0.6,
+        1.5,
+        2.3
+      ],
+      "truth_f1": 1.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "timing_measured",
+      "advisory_refazer": false
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "missing",
+      "target_events": [
+        0.5,
+        1.4,
+        2.2
+      ],
+      "candidate_events": [
+        1.4
+      ],
+      "truth_f1": 0.5,
+      "baseline_f1": 0.5,
+      "candidate_f1": 0.5,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "extra",
+      "target_events": [
+        0.6,
+        2.2
+      ],
+      "candidate_events": [
+        0.5,
+        0.7,
+        2.0,
+        2.3
+      ],
+      "truth_f1": 0.6666666666666666,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.6666666666666666,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "unplanned",
+      "target_events": [],
+      "candidate_events": [
+        0.8,
+        1.9
+      ],
+      "truth_f1": 0.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 0.0,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "empty",
+      "target_events": [],
+      "candidate_events": [],
+      "truth_f1": null,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "abster",
+      "advisory_refazer": false
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "disjoint",
+      "target_events": [
+        0.4,
+        0.6
+      ],
+      "candidate_events": [
+        1.8,
+        2.1
+      ],
+      "truth_f1": 0.0,
+      "baseline_f1": 0.0,
+      "candidate_f1": 0.0,
+      "state": "review_required",
+      "advisory_refazer": true
+    },
+    {
+      "seed": 773,
+      "split": "holdout",
+      "family": "duration",
+      "target_events": [
+        0.5,
+        1.4,
+        2.2
+      ],
+      "candidate_events": [
+        0.6,
+        1.5,
+        2.3
+      ],
+      "truth_f1": 1.0,
+      "baseline_f1": 1.0,
+      "candidate_f1": 1.0,
+      "state": "timing_measured",
+      "advisory_refazer": true
+    }
+  ],
+  "default_unchanged": true,
+  "native_banca_regression": true,
+  "native_registry_21": true,
+  "cli_parity": true,
+  "invalid_guards": 3,
+  "gate": true,
+  "limits": [
+    "virtual staged grayscale clips, 2..30 frames",
+    "timing only; no creative quality",
+    "cut detector may fail on fades/noise",
+    "no actions executed",
+    "empty video timing abstained"
+  ]
+}

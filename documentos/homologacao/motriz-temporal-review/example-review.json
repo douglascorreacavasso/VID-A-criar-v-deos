@@ -1,0 +1,71 @@
+{
+  "schema": "vida.temporal-result/1",
+  "baseline": {
+    "nota": 1.0,
+    "media": 1.0,
+    "pior": {
+      "critico": "tempo das trocas",
+      "nota": 1.0,
+      "critica": "trocas no tempo certo",
+      "peso": 2
+    },
+    "criticas": [
+      {
+        "critico": "tempo das trocas",
+        "nota": 1.0,
+        "critica": "trocas no tempo certo",
+        "peso": 2
+      },
+      {
+        "critico": "cortes",
+        "nota": 1.0,
+        "critica": "3 cortes, igual ao alvo",
+        "peso": 1
+      },
+      {
+        "critico": "duracao",
+        "nota": 1.0,
+        "critica": "dura\u00e7\u00e3o 2.3 s contra 2.3 s",
+        "peso": 1
+      },
+      {
+        "critico": "movimento total",
+        "nota": 1.0,
+        "critica": "movimento na medida (16.4 contra 16.4)",
+        "peso": 1
+      }
+    ]
+  },
+  "tempo_baseline": 1.0,
+  "eventos": {
+    "alvo": [
+      0.3333333333333333,
+      0.5833333333333334,
+      1.6666666666666667
+    ],
+    "saida": [
+      0.5,
+      1.5833333333333333,
+      1.8333333333333333
+    ]
+  },
+  "scope": "recorte temporal de 4 cr\u00edticos; n\u00e3o avalia criatividade, \u00e1udio ou apar\u00eancia",
+  "homologado": false,
+  "action_executed": false,
+  "motriz": {
+    "estado": "review_required",
+    "reason": "tempos de cortes sem pareamento um-para-um suficiente",
+    "tempo_f1": 0.6666666666666666,
+    "scores": {
+      "c_cortes": 1.0,
+      "c_duracao": 1.0,
+      "c_movimento_total": 1.0,
+      "c_tempo_trocas": 0.6666666666666666
+    },
+    "advisory_refazer": true,
+    "threshold_status": "unvalidated_proposal",
+    "homologado": false,
+    "action_executed": false,
+    "metric_parity": true
+  }
+}
