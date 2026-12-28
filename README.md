@@ -18,3 +18,6 @@ Video composition and animation research; no validated end-user installer.
 - Auditor estático de estrutura: `scripts/auditar_protocolos.py` (ferramenta de desenvolvimento, não instalador).
 
 Estado: documentação inicial de adequação, 15/12/2026. Nenhuma homologação completa presumida. Versão, licença e plataformas finais devem ser verificadas antes de distribuir.
+
+## Candidato 1.1 — CAIN R24
+[Integração do editor de vídeo](ORIGEM_E/VIDA%20-%20Criar%20Videos/CAIN-R24.md). Candidato de fonte, sem instalador ou programa físico localizado. Não reativa os processos de geração ou corpus.

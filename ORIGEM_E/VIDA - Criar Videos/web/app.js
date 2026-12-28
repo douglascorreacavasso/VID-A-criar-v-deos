@@ -294,7 +294,7 @@ TELAS.editar = c => {
   $('#final').onclick = tentar(() => criar(E.plano, 'final', E.modo || 'do_zero'));
   $('#variar').onclick = tentar(async () => {
     const r = await api('/api/variacoes', {plano: E.plano, n: 4});
-    $('#variacoes').innerHTML = r.variacoes.length ? r.variacoes.map((v, i) => `<div class="item-fila"><span><b>Variação ${i + 1}</b> · novidade ${v.novidade}<br><span class="peq">${v.pecas.map(p => esc(CAMS[p.camera] || p.camera)).join(' → ')}</span></span><button class="btn s p" data-v="${i}">usar</button></div>`).join('') + '<div class="peq">Hipóteses da criatividade (Construtor por restrições aprendido das receitas do corpus). Só viram peso no grafo depois da sua nota.</div>' : '<div class="vazio">A criatividade ainda não tem receitas estudadas suficientes.</div>';
+    $('#variacoes').innerHTML = r.variacoes.length ? r.variacoes.map((v, i) => `<div class="item-fila"><span><b>Variação ${i + 1} · ${esc(v.tipo || "criatividade")}</b> · novidade ${v.novidade}<br><span class="peq">${v.pecas.map(p => esc(CAMS[p.camera] || p.camera)).join(' → ')}</span></span><button class="btn s p" data-v="${i}">usar</button></div>`).join('') + '<div class="peq">Hipóteses do gerador conhecido; CAIN R24 completa as alternativas que faltarem. Só viram peso no grafo depois da sua nota.</div>' : '<div class="vazio">A criatividade ainda não tem receitas estudadas suficientes.</div>';
     $$('#variacoes [data-v]').forEach(b => b.onclick = () => { E.plano = r.variacoes[+b.dataset.v].plano; E.modo = 'variacao'; guardar(); ir('editar'); aviso('Variação aplicada. Faça a prévia para ver.'); });
   });
 };

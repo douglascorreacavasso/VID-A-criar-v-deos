@@ -42,12 +42,13 @@ def _modulo(nome, pastas):
     return None
 
 
-criativa = _modulo('programas4', [CRIATIVA, RESERVA])
-gep_mod = _modulo('gep', [GEP_DIR, RESERVA])
+ISOLADO = os.environ.get('VIDA_PECAS_ISOLADAS') == '1'
+criativa = _modulo('programas4', [RESERVA] if ISOLADO else [CRIATIVA, RESERVA])
+gep_mod = _modulo('gep', [RESERVA] if ISOLADO else [GEP_DIR, RESERVA])
 GEP = getattr(gep_mod, 'GEP', None)
 
 sinais = None
-for _p in (MCR_DIR, os.path.join(RESERVA, 'mcr')):
+for _p in ((os.path.join(RESERVA, 'mcr'),) if ISOLADO else (MCR_DIR, os.path.join(RESERVA, 'mcr'))):
     if os.path.isdir(os.path.join(_p, 'mcrmeta')):
         if _p not in sys.path:
             sys.path.insert(0, _p)
