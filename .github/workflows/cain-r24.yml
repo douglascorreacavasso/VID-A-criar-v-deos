@@ -1,0 +1,25 @@
+name: VID&A CAIN R24 contracts
+on:
+  push:
+    branches: ['candidate/vida-cain-r24']
+  pull_request:
+    paths:
+      - 'ORIGEM_E/VIDA - Criar Videos/**'
+      - '.github/workflows/cain-r24.yml'
+jobs:
+  native-contract:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            ORIGEM_E/VIDA - Criar Videos/nucleo
+            ORIGEM_E/VIDA - Criar Videos/testes
+            ORIGEM_E/VIDA - Criar Videos/web
+          sparse-checkout-cone-mode: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install "opencv-python>=4.8,<5" numpy
+      - run: python "ORIGEM_E/VIDA - Criar Videos/testes/test_cain_r24.py"
+      - run: node --check "ORIGEM_E/VIDA - Criar Videos/web/app.js"

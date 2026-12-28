@@ -187,6 +187,12 @@ def _executar(tid, tipo, args):
             ficha = {'numero': n, 'arquivo': saida, 'modo': args.get('modo'), 'entrada': args.get('entrada', '')[:2000], 'plano': plano,
                      'relatorio': rel, 'episodio_gep': ep, 'criado': dt.datetime.now().isoformat(), 'nota': None, 'defeitos': [],
                      'origem': 'programa VID&A (fora do Nerael)', 'referencia': args.get('referencia')}
+            if plano.get('cain_receipt'):
+                try:
+                    from nucleo import cain_edit
+                    ficha['cain_receipt']=cain_edit.rendered(DADOS,plano,permitidas(),saida,rel)
+                except (ValueError,OSError) as ex:
+                    rel['aviso_cain']=str(ex)[:120]
             gravar_json(saida[:-4] + '.json', ficha)
             if t.get('aviso'):
                 rel['aviso_vaga'] = t['aviso']
@@ -528,13 +534,24 @@ class H(BaseHTTPRequestHandler):
                 n = max(1, min(int(b.get('n') or config()['variacoes']), 8))
                 seqs = CRIATIVO.sequencias(len(plano['cenas']), quantas=n)
                 out = []
+                seen_variacoes = {json.dumps(plano,sort_keys=True)}
                 for s in seqs:
                     p2 = json.loads(json.dumps(b.get('plano')))
                     for c, pc in zip(p2['cenas'], s['pecas']):
                         c['camera'] = pc['camera']
                         c['transicao'] = pc['transicao']
                     p2['cenas'][0]['transicao'] = 'corte'
+                    check=motor.validar(p2,permitidas())
+                    signature=json.dumps(check,sort_keys=True)
+                    if signature in seen_variacoes:continue
+                    seen_variacoes.add(signature)
                     out.append({'plano': p2, 'novidade': s['novidade'], 'pecas': s['pecas'], 'tipo': 'hipótese da criatividade'})
+                if len(out) < n:
+                    try:
+                        from nucleo import cain_edit
+                        out.extend(cain_edit.alternatives(DADOS,b.get('plano'),permitidas(),out,n-len(out)))
+                    except (ValueError, OSError, subprocess.SubprocessError) as ex:
+                        log('CAIN R24 indisponível:',str(ex)[:100])
                 return self._resp(200, {'ok': True, 'variacoes': out, 'criatividade': CRIATIVO.estado()})
             if u.path == '/api/replicar':
                 id_ = str(b.get('id', ''))
@@ -608,6 +625,9 @@ class H(BaseHTTPRequestHandler):
                 alvo['comentario'] = str(b.get('texto', ''))[:600]
                 alvo['avaliado'] = dt.datetime.now().isoformat()
                 gravar_json(alvo['arquivo'][:-4] + '.json', alvo)
+                if alvo.get('cain_receipt'):
+                    from nucleo import cain_edit
+                    cain_edit.feedback(DADOS,alvo['cain_receipt'],nota)
                 if alvo.get('episodio_gep') and GRAFO.ok:
                     GRAFO.avaliar(alvo['episodio_gep'], nota / 10, alvo['comentario'], defe)
                 return self._resp(200, {'ok': True, 'revelado': {'numero': num, 'modo': alvo.get('modo'), 'plano': alvo.get('plano')}})
